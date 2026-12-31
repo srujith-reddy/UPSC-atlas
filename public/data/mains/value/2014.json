@@ -7101,224 +7101,159 @@
  ],
  "cse-mains-2014-gs1-17": [
   {
-   "k": "data",
-   "h": "Why at the margins",
-   "t": "Mountains rise where plates meet, and many plate edges lie along the coast (our wording).",
+   "k": "Process",
+   "h": "Plates meet",
+   "t": "The heavier ocean plate sinks below the continent, and sediments fold at the edge.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Sea plate under land",
-   "t": "Andes and Rockies: thick sea mud and rock are folded up. (standard text)",
+   "k": "Process",
+   "h": "Three kinds of meeting",
+   "t": "Ocean and continent, ocean and ocean, continent and continent.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Land against land",
-   "t": "The Himalaya lies inland now, but was the edge of India and the Tethys Sea. (standard text)",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Link: quakes",
-   "t": "Plates lock and slip here. About 90% of quakes are around the Pacific.",
-   "s": [
-    [
-     "Drishti IAS: Pacific Ring of Fire",
-     "https://www.drishtiias.com/to-the-points/paper1/pacific-ring-of-fire"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Link: volcanoes",
-   "t": "The sinking plate melts and feeds volcanoes. 75% are in the Ring of Fire.",
-   "s": [
-    [
-     "Drishti IAS: Pacific Ring of Fire",
-     "https://www.drishtiias.com/to-the-points/paper1/pacific-ring-of-fire"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Second belt",
-   "t": "Alps to Himalaya: many quakes but few volcanoes (standard text).",
-   "s": [
-    [
-     "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "An exception",
-   "t": "Volcanoes inside plates, like Hawaii, come from hot spots.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Old fold mountains",
-   "t": "Aravallis and Urals are far from today’s edges, and are quiet (standard text).",
+   "k": "Cases to mark on a map",
+   "h": "Andes",
+   "t": "The Nazca plate sinks under South America. Volcanoes and strong earthquakes.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Cases to mark on a map",
+   "h": "Himalaya",
+   "t": "Two continents met about 40 to 50 million years ago. Earthquakes, but no active volcanoes.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Cases to mark on a map",
+   "h": "Rockies and Japan",
+   "t": "Mountains, trenches and volcanoes lie side by side around the Pacific.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How the three are linked",
+   "h": "Same line on the map",
+   "t": "Melting of the sinking plate gives volcanoes. Locked plates that slip give earthquakes (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How the three are linked",
+   "h": "An exception",
+   "t": "Old folds such as the Appalachians and Aravalis are away from today’s active edges (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   }
  ],
  "cse-mains-2014-gs1-18": [
   {
-   "k": "data",
-   "h": "Setting",
-   "t": "Many plates meet here: Indo-Australian, Eurasian and Pacific or Philippine Sea.",
-   "s": [
-    [
-     "Wikipedia: Subduction in the Philippines",
-     "https://en.wikipedia.org/wiki/Subduction_tectonics_of_the_Philippines"
-    ],
-    [
-     "GKToday: Islands of Indonesia and the Philippines",
-     "https://www.gktoday.in/explain-the-formation-of-thousands-of-islands-in-i/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Step 1",
-   "t": "A sea plate sinks under another, and a trench forms.",
-   "s": [
-    [
-     "Wikipedia: Subduction in the Philippines",
-     "https://en.wikipedia.org/wiki/Subduction_tectonics_of_the_Philippines"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Step 2",
-   "t": "The melt rises and builds volcanoes on the sea floor.",
-   "s": [
-    [
-     "GKToday: Islands of Indonesia and the Philippines",
-     "https://www.gktoday.in/explain-the-formation-of-thousands-of-islands-in-i/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Step 3",
-   "t": "They grow above the sea as a curved chain, called an island arc.",
-   "s": [
-    [
-     "GKToday: Islands of Indonesia and the Philippines",
-     "https://www.gktoday.in/explain-the-formation-of-thousands-of-islands-in-i/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Philippines",
-   "t": "Plates sink from both sides, at the Philippine Trench and the Manila Trench.",
-   "s": [
-    [
-     "Wikipedia: Subduction in the Philippines",
-     "https://en.wikipedia.org/wiki/Subduction_tectonics_of_the_Philippines"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Indonesia",
-   "t": "The Indo-Australian plate sinks along the Java Trench. Indonesia has about 130 active volcanoes.",
+   "k": "How islands form",
+   "h": "Volcanic arcs",
+   "t": "Where one ocean plate sinks below another, a curved line of volcanic islands rises.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ],
-    [
-     "Drishti IAS: Mount Merapi",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mt-merapi-of-indonesia"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Sea level",
-   "t": "After the ice age the sea rose and cut low land into islands (standard text).",
+   "k": "How islands form",
+   "h": "Meeting of plates",
+   "t": "Indo-Australian, Eurasian, Pacific and Philippine plates meet here.",
    "s": [
     [
-     "GKToday: Islands of Indonesia and the Philippines",
-     "https://www.gktoday.in/explain-the-formation-of-thousands-of-islands-in-i/"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How islands form",
+   "h": "Rising seas",
+   "t": "After the ice age the sea covered low land of the Sunda shelf and left high parts as islands (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How islands form",
+   "h": "Corals",
+   "t": "Reefs grow around old volcanoes in warm shallow water.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Coral",
-   "t": "Reefs grew on the edges and made small islands (standard text).",
+   "k": "Diagram and map",
+   "h": "Draw",
+   "t": "Trench, sinking plate, magma rising, volcanic island. Mark the Java Trench and the Philippine Trench (our suggestion).",
    "s": [
     [
-     "GKToday: Islands of Indonesia and the Philippines",
-     "https://www.gktoday.in/explain-the-formation-of-thousands-of-islands-in-i/"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Count",
-   "t": "Over 17,000 islands in Indonesia and over 7,000 in the Philippines (standard text).",
+   "k": "Signs that it goes on",
+   "h": "Eruptions of 2021",
+   "t": "Semeru in Java killed at least 43 people. Taal in the Philippines forced evacuations.",
    "s": [
     [
-     "GKToday: Islands of Indonesia and the Philippines",
-     "https://www.gktoday.in/explain-the-formation-of-thousands-of-islands-in-i/"
+     "Volcanologist Erik Klemetti on 2021 eruptions, Discover",
+     "https://www.discovermagazine.com/looking-back-at-an-eventful-2021-in-volcanic-eruptions-43173"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Price paid",
-   "t": "Merapi’s eruption in 2010 killed more than 300 people.",
-   "s": [
-    [
-     "Drishti IAS: Mount Merapi",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mt-merapi-of-indonesia"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ]
 }

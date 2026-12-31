@@ -6970,111 +6970,85 @@
  ],
  "cse-mains-2015-gs1-14": [
   {
-   "k": "data",
-   "h": "Origin: first push",
-   "t": "Sun’s heat, wind, gravity and the Coriolis force.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Origin: later changes",
-   "t": "Salt, density and the shape of land.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Climate: warmth",
-   "t": "The North Atlantic Drift keeps west Europe mild and its ports free of ice (last part is standard text).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Climate: deserts and fog",
-   "t": "Cold currents dry the Namib coast. Mixing gives fog off Newfoundland.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Fishing",
-   "t": "Best grounds are where warm and cold mix, such as Newfoundland and Japan.",
+   "k": "Forces",
+   "h": "Primary",
+   "t": "Heat of the sun, wind, gravity and the Coriolis force. Water at the equator stands about 8 cm higher.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ],
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Navigation: speed",
-   "t": "Ships save fuel by moving with the current (standard text).",
+   "k": "Forces",
+   "h": "Secondary",
+   "t": "Differences in density, from salt and cold, move water up and down.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Navigation: danger",
-   "t": "The Labrador current brings icebergs and fog. (standard text)",
-   "s": [
-    [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Indian Ocean",
-   "t": "Currents turn round with the monsoon, unlike in other oceans (standard text).",
+   "k": "Regional climate",
+   "h": "Warm",
+   "t": "Gulf Stream and North Atlantic Drift keep western Europe mild.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "A present risk",
-   "t": "Melting ice may slow deep flow from Antarctica by 40% by 2050.",
+   "k": "Regional climate",
+   "h": "Cold",
+   "t": "Cold currents beside dry coasts, such as Peru and Namibia, help deserts form (standard text).",
    "s": [
     [
-     "Drishti IAS: Antarctic ice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rapidly-melting-antarctic-ice"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Fishing and navigation",
+   "h": "Mixing zones",
+   "t": "The best fishing grounds are where warm and cold currents meet, as off Newfoundland and Japan.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Fishing and navigation",
+   "h": "Ships",
+   "t": "Ships save fuel by going with a current. Labrador Current brings icebergs and fog (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Fishing and navigation",
+   "h": "India",
+   "t": "INCOIS tells fishermen where fish are likely, from sea temperature and chlorophyll.",
+   "s": [
+    [
+     "PIB on INCOIS services for fishermen, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247541"
     ]
    ]
   }

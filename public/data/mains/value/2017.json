@@ -6597,118 +6597,107 @@
  ],
  "cse-mains-2017-gs1-14": [
   {
-   "k": "data",
-   "h": "Normal range",
-   "t": "33 to 37 parts in a thousand.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-1-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "High in the tropics",
-   "t": "About 37, due to clear sky, heat and dry trade winds.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-1-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Lower at the equator",
-   "t": "About 35, due to heavy rain.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-1-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Lowest near the poles",
-   "t": "20 to 32, due to melting ice and little evaporation.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-1-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Closed seas",
-   "t": "The Red Sea is very salty and the Baltic is almost fresh. The Bay of Bengal is less salty than the Arabian Sea, due to rivers. (standard text)",
+   "k": "Causes of variation",
+   "h": "Evaporation and rain",
+   "t": "High evaporation raises salt. Heavy rain near the equator lowers it.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect: drives deep currents",
-   "t": "Cold salty water near Greenland sinks and moves the ocean belt.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-1-2017"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Effect: life",
-   "t": "Each fish and coral needs its own range of salt.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-1-2017"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Effect: weather",
-   "t": "A fresh top layer in the Bay of Bengal keeps heat near the surface and helps cyclones (standard text).",
+   "k": "Causes of variation",
+   "h": "Rivers and ice",
+   "t": "River water and melting ice dilute the sea. Freezing leaves salt behind.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes of variation",
+   "h": "Winds and currents",
+   "t": "They carry salty water. The North Sea is saltier because of the North Atlantic Drift.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Effect: people",
-   "t": "Salt pans, desalination and rust on ships (our point).",
+   "k": "Figures to quote",
+   "h": "Open ocean",
+   "t": "33 to 37 parts per thousand.",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-1-2017"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Figures to quote",
+   "h": "Extremes",
+   "t": "Lake Van 330, Dead Sea 238, Great Salt Lake 220. The Baltic is low because of rivers.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Figures to quote",
+   "h": "India",
+   "t": "The Bay of Bengal is less salty than the Arabian Sea, because of its large rivers.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effects",
+   "h": "Deep currents",
+   "t": "Cold, salty water sinks near the poles and drives deep flow.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effects",
+   "h": "Life and people",
+   "t": "Mangroves, corals and prawns need a set range. Salt also gives livelihood in Kachchh (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "A change",
-   "t": "NASA studies found polar seas getting fresher and subtropical seas saltier.",
+   "k": "Effects",
+   "h": "Cyclones",
+   "t": "A fresh, warm top layer in the Bay of Bengal helps storms grow (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-1-2017"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   }

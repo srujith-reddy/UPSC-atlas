@@ -8105,229 +8105,212 @@
  ],
  "cse-mains-2013-gs1-19": [
   {
-   "k": "data",
-   "h": "(a) The theory",
-   "t": "Alfred Wegener, 1912: all land was once one mass, Pangaea, which later broke.",
+   "k": "Continental drift: the idea",
+   "h": "Wegener, 1912",
+   "t": "One land, Pangaea, with one ocean, Panthalassa, broke and its parts moved.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(a) Proof: fit of coasts",
-   "t": "South America and Africa match like a jigsaw.",
+   "k": "Continental drift: the idea",
+   "h": "Earlier hint",
+   "t": "Abraham Ortelius noticed matching coasts in 1596.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(a) Proof: rocks",
-   "t": "A belt 2,000 million years old runs from Brazil to West Africa.",
-   "s": [
-    [
-     "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(a) Proof: old ice",
-   "t": "Gondwana glacier beds in India, Africa, Antarctica and Australia.",
-   "s": [
-    [
-     "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(a) Proof: gold and fossils",
-   "t": "Ghana’s gold came from Brazil’s rocks. Lemurs live in both Madagascar and India. (last line is standard text)",
-   "s": [
-    [
-     "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "(a) Weak point",
-   "t": "His forces, tides and the earth’s spin, were too weak. Plate theory solved this.",
+   "k": "Proof",
+   "h": "Coasts fit",
+   "t": "Bullard’s computer map of 1964 matched the Atlantic edges at 1,000 fathoms depth.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "(b) Who names",
-   "t": "Regional centres give names from a list made by countries of the area.",
-   "s": [
-    [
-     "Drishti IAS: Names of cyclones",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-list-of-names-of-tropical-cyclones"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(b) North Indian Ocean",
-   "t": "Naming began in 2004. Now 13 countries give 13 names each, 169 in all.",
+   "k": "Proof",
+   "h": "Same rocks",
+   "t": "A belt of 2,000 million year old rocks in Brazil matches one in western Africa.",
    "s": [
     [
-     "Drishti IAS: Names of cyclones",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-list-of-names-of-tropical-cyclones"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "(b) Phailin, 2013",
-   "t": "The name was given by Thailand. It means sapphire. (standard text)",
+   "k": "Proof",
+   "h": "Same ice deposits",
+   "t": "Gondwana tillite is found in India, Africa, Madagascar, Antarctica, Australia and Falkland Islands.",
    "s": [
     [
-     "Drishti IAS: Names of cyclones",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-list-of-names-of-tropical-cyclones"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof",
+   "h": "Same fossils",
+   "t": "Mesosaurus is found only in South Africa and Brazil.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Naming cyclones",
+   "h": "Who names",
+   "t": "IMD New Delhi names those in the north Indian Ocean, from lists given by 13 countries. It began in September 2004.",
+   "s": [
+    [
+     "PIB on cyclone names, April 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1619051"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Naming cyclones",
+   "h": "Six world centres",
+   "t": "Each region has its own centre and its own list.",
+   "s": [
+    [
+     "PIB on cyclone names, April 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1619051"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "(b) Elsewhere",
-   "t": "Atlantic lists are used again every six years. Names of deadly storms are dropped. (standard text)",
+   "k": "Naming cyclones",
+   "h": "Phailin",
+   "t": "The 2013 name came from Thailand and means sapphire (standard text).",
    "s": [
     [
-     "Drishti IAS: Names of cyclones",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-list-of-names-of-tropical-cyclones"
+     "PIB on cyclone names, April 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1619051"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs1-22": [
   {
-   "k": "data",
-   "h": "(a) Numbers",
-   "t": "About 85% of mapped slides are in the Himalaya and 14.7% in the Western Ghats.",
+   "k": "Himalaya: more landslides",
+   "h": "Still moving",
+   "t": "Young mountains in an active zone, with frequent earthquakes.",
    "s": [
     [
-     "Drishti IAS: Landslide Atlas",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-atlas-of-india"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(a) Age and quakes",
-   "t": "The Himalaya is young, broken and shaken by quakes. The Ghats are old and stable. (last line is standard text)",
+   "k": "Himalaya: more landslides",
+   "h": "Weak rock",
+   "t": "Mostly sedimentary rocks and loose deposits on very steep slopes.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(a) Rivers and ice",
-   "t": "Himalayan rivers cut deep, and thaw loosens rock.",
+   "k": "Himalaya: more landslides",
+   "h": "Cutting by rivers and roads",
+   "t": "Deep river cutting and road work remove the foot of the slope (standard text).",
    "s": [
     [
-     "Drishti IAS: Himalayan ice risks, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/cryospheric-risks-and-transboundary-resilience"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(a) Human hand",
-   "t": "Road cutting, tunnels and dams in fragile land.",
-   "s": [
-    [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "(b) Short and steep",
-   "t": "West-flowing rivers fall fast to a sea only 30 to 50 km away.",
+   "k": "Western Ghats: fewer",
+   "h": "Stable block",
+   "t": "They lie on the old, rigid Peninsular block of hard rock.",
    "s": [
     [
-     "Drishti IAS: Western Ghats",
-     "https://www.drishtiias.com/to-the-points/paper1/western-ghats-4"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(b) Little silt",
-   "t": "Hard old rock gives little mud, and the rivers have few tributaries (standard text).",
-   "s": [
-    [
-     "NCERT Class 11, India: Physical Environment",
-     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "(b) Strong sea",
-   "t": "Waves and tides wash the mud away (standard text).",
-   "s": [
-    [
-     "NCERT Class 11, India: Physical Environment",
-     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "(b) Result: estuaries",
-   "t": "Narmada has a 27 km wide estuary. Tapi has one too.",
-   "s": [
-    [
-     "NCERT Class 11, India: Physical Environment",
-     "https://www.drishtiias.com/images/pdf/India%20Physical%20Environment%20(Class%20XI)%202.pdf"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ],
     [
-     "Drishti IAS: Landforms and rivers",
-     "https://www.drishtiias.com/mains-practice-question/question-8724"
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "(b) A sunk coast",
-   "t": "Sinking of the west coast also helped to form deep river mouths.",
+   "k": "Western Ghats: fewer",
+   "h": "But rain can bring slides",
+   "t": "Steep western slopes with heavy rain still fail, mostly as debris flows.",
    "s": [
     [
-     "Drishti IAS: Landforms and rivers",
-     "https://www.drishtiias.com/mains-practice-question/question-8724"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ],
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why no deltas on the west coast",
+   "h": "Fast rivers",
+   "t": "Short, steep rivers over hard rock carry little silt.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why no deltas on the west coast",
+   "h": "Estuaries",
+   "t": "Narmada and Tapi flow in rift valleys and end in estuaries.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why no deltas on the west coast",
+   "h": "Sunken coast",
+   "t": "The narrow western coast has sunk, so silt is lost in deep water. Mahanadi, Godavari, Krishna and Kaveri build deltas in the east.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ]
   }

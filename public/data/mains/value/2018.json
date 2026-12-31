@@ -6618,242 +6618,172 @@
  ],
  "cse-mains-2018-gs1-07": [
   {
-   "k": "data",
-   "h": "What they are",
-   "t": "Sea areas with too little oxygen for most life.",
+   "k": "What and why",
+   "h": "Measure",
+   "t": "Oxygen of 2 mg a litre or less near the sea floor.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "NOAA on dead zones",
+     "https://oceanservice.noaa.gov/hazards/hypoxia/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How many",
-   "t": "Over 415 have been found.",
-   "s": [
-    [
-     "Drishti IAS: Dead zones",
-     "https://www.drishtiias.com/mains-practice-question/question-9064"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "What and why",
    "h": "Cause",
-   "t": "Farm fertiliser and sewage feed algae. When algae rot, they use up the oxygen. (standard text)",
+   "t": "Fertiliser and sewage feed algae. When they rot, oxygen is used up.",
    "s": [
     [
-     "Drishti IAS: Dead zones",
-     "https://www.drishtiias.com/mains-practice-question/question-9064"
+     "NOAA on dead zones",
+     "https://oceanservice.noaa.gov/hazards/hypoxia/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Effects",
+   "h": "Mass deaths",
+   "t": "Fish, shellfish, corals and sea plants die, or move away.",
+   "s": [
+    [
+     "NOAA on dead zones",
+     "https://oceanservice.noaa.gov/hazards/hypoxia/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effects",
+   "h": "Food chain and income",
+   "t": "Bottom animals go first, and fishers must travel further (standard text).",
+   "s": [
+    [
+     "NOAA on dead zones",
+     "https://oceanservice.noaa.gov/hazards/hypoxia/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effects",
+   "h": "Gases",
+   "t": "Low oxygen makes some microbes release nitrous oxide, a greenhouse gas (standard text).",
+   "s": [
+    [
+     "NOAA on dead zones",
+     "https://oceanservice.noaa.gov/hazards/hypoxia/"
+    ]
+   ]
+  },
+  {
+   "k": "Case",
    "h": "Gulf of Mexico",
-   "t": "Farm waste from the Mississippi makes a dead zone every summer.",
+   "t": "4,402 square miles in 2025, but only 1,332 in July 2026, the second smallest in 40 years.",
    "s": [
     [
-     "Drishti IAS: Dead zones",
-     "https://www.drishtiias.com/mains-practice-question/question-9064"
+     "NOAA on dead zones",
+     "https://oceanservice.noaa.gov/hazards/hypoxia/"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Baltic Sea",
-   "t": "Cod fell sharply.",
-   "s": [
-    [
-     "Drishti IAS: Dead zones",
-     "https://www.drishtiias.com/mains-practice-question/question-9064"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Slow animals die first",
-   "t": "Clams, lobsters and oysters cannot run away.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Fewer young",
-   "t": "Less oxygen means fewer eggs and less spawning.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Crowding elsewhere",
-   "t": "Fast fish flee and upset the balance of new areas.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "People",
-   "t": "Fishers lose catch, and algal poison can reach food.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Can be reversed: Black Sea",
-   "t": "It improved in the 1990s when farms used less fertiliser (standard text).",
-   "s": [
-    [
-     "Drishti IAS: Dead zones",
-     "https://www.drishtiias.com/mains-practice-question/question-9064"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Green strips on river banks",
-   "t": "Plant 10 metre belts along Ganga and Godavari farms to catch fertiliser (our suggestion).",
+   "h": "Fertiliser near rivers",
+   "t": "Buffer strips and measured doses in delta districts (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Dead zones",
-     "https://www.drishtiias.com/mains-practice-question/question-9064"
+     "NOAA on dead zones",
+     "https://oceanservice.noaa.gov/hazards/hypoxia/"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs1-06": [
   {
-   "k": "data",
+   "k": "Definition and diagram",
    "h": "Meaning",
-   "t": "A narrow column of very hot rock rising from near the earth’s core.",
+   "t": "A column of very hot rock rising from deep in the mantle. It makes a hotspot at the surface.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "US Geological Survey on hotspots",
+     "https://pubs.usgs.gov/gip/dynamic/hotspots.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What it does at the top",
-   "t": "It spreads out, lifts the plate and melts it.",
+   "k": "Definition and diagram",
+   "h": "Draw",
+   "t": "Broad head, thin tail, plate moving above, and a line of volcanoes that get older (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "US Geological Survey on hotspots",
+     "https://pubs.usgs.gov/gip/dynamic/hotspots.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role: chains of volcanoes",
-   "t": "The plume stays still while the plate moves over it.",
+   "k": "Role",
+   "h": "Volcanoes far from plate edges",
+   "t": "J. Tuzo Wilson explained Hawaii this way in 1963.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "US Geological Survey on hotspots",
+     "https://pubs.usgs.gov/gip/dynamic/hotspots.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Hawaii",
-   "t": "The Hawaiian and Emperor chain lies in the middle of a plate, far from its edge.",
+   "k": "Role",
+   "h": "Shows plate movement",
+   "t": "Rocks of Kauai are about 5.5 million years old, but those of the Big Island are under 0.7 million.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "US Geological Survey on hotspots",
+     "https://pubs.usgs.gov/gip/dynamic/hotspots.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role: breaks continents",
-   "t": "Heat and doming can help split land.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Role: floods of lava",
+   "k": "Role",
+   "h": "Flood basalts and breaking of land",
    "t": "The Deccan Traps are linked to the Réunion plume (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ],
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Role: helps push plates",
-   "t": "It adds to the forces that move them.",
+   "k": "Role",
+   "h": "Many of them",
+   "t": "Over 100 hotspots were active in the past 10 million years, such as Iceland and Yellowstone.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "US Geological Survey on hotspots",
+     "https://pubs.usgs.gov/gip/dynamic/hotspots.html"
     ]
    ]
   },
   {
-   "k": "case",
-   "h": "Others",
-   "t": "Iceland and Yellowstone (standard text).",
+   "k": "Doubt",
+   "h": "Not fully settled",
+   "t": "Newer studies say that some hotspots may be neither deep nor fixed.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "US Geological Survey on hotspots",
+     "https://pubs.usgs.gov/gip/dynamic/hotspots.html"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Still debated",
-   "t": "Some scientists doubt how deep plumes start (standard text).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2018 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ]
 }

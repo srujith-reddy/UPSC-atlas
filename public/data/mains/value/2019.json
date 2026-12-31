@@ -6410,238 +6410,176 @@
  ],
  "cse-mains-2019-gs1-04": [
   {
-   "k": "data",
-   "h": "Why corals matter",
-   "t": "Under 0.2% of the sea floor, but home to at least 25% of sea species.",
+   "k": "Process",
+   "h": "Bleaching",
+   "t": "In warm water corals throw out the algae that feed them, and turn white.",
    "s": [
     [
-     "Mongabay: World coral report, Sept 2026",
-     "https://news.mongabay.com/2026/09/global-coral-reefs-get-less-time-to-recover-as-oceans-heat-up-report-finds/"
+     "PIB, CMFRI survey of Lakshadweep corals, May 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2019700"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "World loss",
-   "t": "Hard coral fell from 30.2% of reef area (1980 to 2009) to 25.8% in 2024.",
+   "k": "Process",
+   "h": "Acid water",
+   "t": "More carbon dioxide makes it hard for corals to build skeletons (standard text).",
    "s": [
     [
-     "Mongabay: World coral report, Sept 2026",
-     "https://news.mongabay.com/2026/09/global-coral-reefs-get-less-time-to-recover-as-oceans-heat-up-report-finds/"
+     "PIB, CMFRI survey of Lakshadweep corals, May 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2019700"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bleaching comes too often",
-   "t": "Every 4 to 6 years now, against about once in ten years before.",
+   "k": "Examples",
+   "h": "Lakshadweep, 2024",
+   "t": "Widespread bleaching, with heat stress above 4 degree-weeks.",
    "s": [
     [
-     "Mongabay: World coral report, Sept 2026",
-     "https://news.mongabay.com/2026/09/global-coral-reefs-get-less-time-to-recover-as-oceans-heat-up-report-finds/"
+     "PIB on the 2024 coral bleaching",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080596"
+    ],
+    [
+     "PIB, CMFRI survey of Lakshadweep corals, May 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2019700"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Fourth world bleaching, 2023 to 2025",
-   "t": "The worst on record. It touched about 84% of reefs.",
+   "k": "Examples",
+   "h": "Other Indian reefs",
+   "t": "Small-scale bleaching in Gulf of Mannar and South Andaman in the same event.",
    "s": [
     [
-     "CBS News: Worst coral bleaching on record",
-     "https://www.cbsnews.com/news/latest-coral-reef-bleaching-is-worst-on-record-turning-84-pale-white-scientists-say"
+     "PIB on the 2024 coral bleaching",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080596"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Great Barrier Reef",
-   "t": "The bleaching of 2016 and 2017 killed around 50% of its corals.",
+   "k": "Examples",
+   "h": "World",
+   "t": "This was the fourth global bleaching event.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "PIB on the 2024 coral bleaching",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080596"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Lakshadweep",
-   "t": "Live coral halved, from 37.2% in 1998 to 19.1% in 2022.",
+   "k": "Impact on others",
+   "h": "Coast and fishery",
+   "t": "Dead reefs leave islands open to waves, and fish lose shelter.",
    "s": [
     [
-     "Down To Earth: Lakshadweep’s corals",
-     "https://www.downtoearth.org.in/climate-change/lakshadweeps-coral-reefs-have-halved-in-last-24-years-and-they-need-time-to-recover"
+     "PIB, CMFRI survey of Lakshadweep corals, May 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2019700"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Sour sea",
-   "t": "More carbon dioxide makes weak skeletons.",
+   "k": "Impact on others",
+   "h": "Recovery is possible",
+   "t": "Corals can recover if normal sea temperature returns.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Not only heat",
-   "t": "In the Gulf of Mannar, an invading seaweed killed corals near Kurusadai.",
-   "s": [
-    [
-     "Drishti IAS: Coral in the Gulf of Mannar",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/coral-breach-in-gulf-of-mannar"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "People",
-   "t": "About 104 million people live within 5 km of a reef.",
-   "s": [
-    [
-     "Mongabay: World coral report, Sept 2026",
-     "https://news.mongabay.com/2026/09/global-coral-reefs-get-less-time-to-recover-as-oceans-heat-up-report-finds/"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Six years of rest",
-   "t": "Stop fishing and diving on bleached reefs till they recover. Lakshadweep’s needed six years.",
-   "s": [
-    [
-     "Down To Earth: Lakshadweep’s corals",
-     "https://www.downtoearth.org.in/climate-change/lakshadweeps-coral-reefs-have-halved-in-last-24-years-and-they-need-time-to-recover"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Save the cool reefs first",
-   "t": "Map reefs that survived 2024 and guard them as seed banks (our suggestion).",
-   "s": [
-    [
-     "Mongabay: World coral report, Sept 2026",
-     "https://news.mongabay.com/2026/09/global-coral-reefs-get-less-time-to-recover-as-oceans-heat-up-report-finds/"
+     "PIB on coral bleaching, August 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041457"
     ]
    ]
   }
  ],
  "cse-mains-2019-gs1-17": [
   {
-   "k": "data",
-   "h": "Basic difference",
-   "t": "A current is moving water. A water mass is a large body with the same heat and salt.",
+   "k": "First, the difference",
+   "h": "Current",
+   "t": "A steady flow with a fixed path. Surface currents are 10% of ocean water, in the top 400 m.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Currents carry life",
-   "t": "The Gulf Stream takes plankton from Mexico to Newfoundland and Europe.",
+   "k": "First, the difference",
+   "h": "Water mass",
+   "t": "A large body with its own temperature and salt, known by its density, like an air mass (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Currents change the coast’s weather",
-   "t": "Warm North Atlantic water keeps west Europe mild. Cold water keeps the Namib a desert.",
+   "k": "Effect of currents",
+   "h": "Food for fish",
+   "t": "Cold currents bring up nutrients, as off Peru. Mixing grounds are the best for fish.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Currents make fog",
-   "t": "Off Newfoundland, where warm and cold meet.",
+   "k": "Effect of currents",
+   "h": "Coast",
+   "t": "Gulf Stream warms Europe, and the Labrador Current cools north-east America.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effect of water masses",
+   "h": "Oxygen to the deep",
+   "t": "Cold Antarctic bottom water carries oxygen and nutrients slowly to deep seas (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Effect of water masses",
+   "h": "Layers",
+   "t": "Low-oxygen water at middle depth in the Arabian Sea limits deep-living fish (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Water masses rise",
-   "t": "Off Peru, cold water brings food up, and fish are plenty.",
+   "k": "One line to compare",
+   "h": "Time and depth",
+   "t": "Currents change coasts in days or seasons. Water masses act over centuries (our reading).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Water masses sink",
-   "t": "They carry oxygen down, but leave the surface poor in food.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Antarctic Bottom Water",
-   "t": "The coldest and heaviest mass. It fills deep seas with oxygen. (standard text)",
-   "s": [
-    [
-     "Drishti IAS: Antarctic ice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rapidly-melting-antarctic-ice"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Risk",
-   "t": "Deep flow from Antarctica may fall 40% by 2050, so deep life may lack oxygen (last part is our point).",
-   "s": [
-    [
-     "Drishti IAS: Antarctic ice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rapidly-melting-antarctic-ice"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Measure the deep sea",
-   "t": "Add deep floats in the southern Indian Ocean, from Bharati and Maitri supply ships (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Antarctic ice",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rapidly-melting-antarctic-ice"
-    ]
-   ]
   }
  ],
  "cse-mains-2019-gs1-06": [

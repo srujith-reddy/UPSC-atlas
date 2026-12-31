@@ -6758,118 +6758,119 @@
  ],
  "cse-mains-2016-gs1-14": [
   {
-   "k": "data",
-   "h": "Share",
-   "t": "The Himalaya had about 85% of India’s mapped landslides (66.5% north-west and 18.8% north-east).",
+   "k": "Causes in nature",
+   "h": "Active and steep",
+   "t": "Young mountains, weak sedimentary rock and very steep slopes.",
    "s": [
     [
-     "Drishti IAS: Landslide Atlas",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-atlas-of-india"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: young rocks and quakes",
-   "t": "The mountains are still rising on an active plate edge.",
+   "k": "Causes in nature",
+   "h": "Hazard zone",
+   "t": "NCERT puts the Himalaya in the “very high vulnerability” zone.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: rain, rivers and thaw",
-   "t": "Cloudbursts soak slopes, rivers cut them, and melting ground loosens rock.",
+   "k": "Causes made by people",
+   "h": "Roads and dams",
+   "t": "Building of roads and dams is listed as a cause in the highest zone.",
    "s": [
     [
-     "Drishti IAS: Himalayan ice risks, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/cryospheric-risks-and-transboundary-resilience"
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Cause: roads",
-   "t": "81% of slides on Char Dham work stretches were within 100 metres of the road.",
+   "k": "Causes made by people",
+   "h": "Shifting farming",
+   "t": "Jhum on steep slopes in the North-East loosens soil.",
    "s": [
     [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
+    ]
+   ]
+  },
+  {
+   "k": "Data",
+   "h": "Mapped area",
+   "t": "The Geological Survey has mapped 4.3 lakh sq km of landslide-prone hills in 19 States and Union Territories.",
+   "s": [
+    [
+     "PIB on landslide mapping, August 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158420"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Mishra Committee, 1976",
-   "t": "Warned that Joshimath stands on old slide debris. It was ignored.",
+   "k": "Data",
+   "h": "Past slides",
+   "t": "It lists 91,000 landslides, and has checked 33,904 on the ground.",
    "s": [
     [
-     "Citizen Matters on Joshimath",
-     "https://citizenmatters.in/joshimath-himalayas-land-subsidence-committee-reports-scientist-warnings-32709"
+     "PIB on landslide mapping, August 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158420"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "NDMA guidelines",
-   "t": "Hazard maps at 1:10,000 for risky places.",
+   "k": "Data",
+   "h": "Warnings",
+   "t": "Daily bulletins cover 21 districts for the next 48 hours.",
    "s": [
     [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
+     "PIB on early warning in Himalayan States, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247526"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Plants on slopes",
-   "t": "Two treated Himachal roads had no damage after the 2025 monsoon.",
+   "k": "way",
+   "h": "Use the maps before building",
+   "t": "No road or hotel permit without the 1:10,000 slope map (our suggestion).",
    "s": [
     [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
+     "PIB on landslide mapping, August 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2158420"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Terraces",
+   "t": "Terrace farming in place of jhum, and trees on open slopes.",
+   "s": [
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Half-tunnel, not deep cuts",
-   "t": "Use short tunnels and retaining walls where slopes are weak (our suggestion).",
+   "h": "Drain the slope",
+   "t": "Drains and retaining walls on known bad stretches.",
    "s": [
     [
-     "Newslaundry, 12 Oct 2026",
-     "https://www.newslaundry.com/2026/10/12/the-climate-trouble-on-indias-roads"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Rain limit alarm",
-   "t": "Close a road when rain crosses a set level (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Flood and landslide risks",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/mitigating-flood-and-landslide-risks"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Insurance",
-   "t": "Offer slide cover to hill homes, with lower cost for safe sites.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
    ]
   }

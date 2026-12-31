@@ -6601,120 +6601,87 @@
  ],
  "cse-mains-2022-gs1-14": [
   {
-   "k": "data",
-   "h": "Forces that start them",
-   "t": "Sun’s heat, wind, gravity and the earth’s spin (Coriolis force).",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Forces that shape them",
-   "t": "Salt, water density and the shape of the coast.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Fishing: where warm meets cold",
-   "t": "The mix brings oxygen and plankton. The best grounds lie here.",
+   "k": "Forces",
+   "h": "Start the flow",
+   "t": "Heat, wind, gravity and Coriolis force. Currents turn right in the north and left in the south.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Newfoundland",
-   "t": "Gulf Stream meets the Labrador current.",
+   "k": "Forces",
+   "h": "Change the flow",
+   "t": "Salt, density, shape of coasts and sea floor.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ]
+  },
+  {
+   "k": "Role in fishing",
+   "h": "Mixing zones",
+   "t": "Plankton grows where cold and warm currents meet. These are the world’s best grounds.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "North-west Pacific, near Japan",
-   "t": "Kuroshio meets Oyashio.",
+   "k": "Role in fishing",
+   "h": "Cases",
+   "t": "Grand Banks (Labrador and Gulf Stream) and Japan (Oyashio and Kuroshio) (standard text).",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Peru",
-   "t": "Cold deep water rises with food for fish. In El Niño years this stops and fish die.",
+   "k": "Role in fishing",
+   "h": "Rising cold water",
+   "t": "Peru’s anchovy depends on it. In El Niño warm water stops it and fish fall.",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Harm side",
-   "t": "Where water sinks, food for fish is low.",
+   "k": "India",
+   "h": "Seasonal currents",
+   "t": "They reverse with the monsoon, and upwelling off Kerala brings sardines (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "A warning",
-   "t": "Good grounds can be over-fished. Newfoundland’s cod fishery closed in 1992. (standard text)",
+   "k": "India",
+   "h": "Fishing advice",
+   "t": "INCOIS advisories reach fishermen through landing centres and an app.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "PIB on INCOIS services for fishermen, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247541"
     ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "India: fishing advice from space",
-   "t": "INCOIS sends likely fishing spots from sea heat and colour (standard text).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2023 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2023/gs-paper-1"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Catch limits that move with the sea",
-   "t": "Cut quotas early when an El Niño is forecast (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2019 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs1-15": [
@@ -6970,106 +6937,91 @@
  ],
  "cse-mains-2022-gs1-04": [
   {
-   "k": "data",
-   "h": "Which rocks",
-   "t": "Igneous rocks. They are the first in the rock cycle.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "How they form",
-   "t": "Hot melted rock cools and becomes solid.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Features",
-   "t": "Hard, in crystals, without layers and without fossils (first parts are standard text).",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Type 1: cooled inside (plutonic)",
-   "t": "Slow cooling gives large crystals. Example: granite.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ],
-    [
-     "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Type 2: cooled outside (volcanic)",
-   "t": "Fast cooling gives tiny crystals. Example: basalt of the Deccan.",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
-    ],
-    [
-     "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Shapes inside the crust",
-   "t": "Batholith, laccolith, sill and dyke.",
+   "k": "What they are",
+   "h": "Igneous rocks",
+   "t": "Formed when magma or lava cools. All other rocks come from them.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "By chemistry",
-   "t": "Acidic rocks are light in colour and rich in silica. Basic rocks are dark and heavy. (standard text)",
+   "k": "Types",
+   "h": "By place of cooling",
+   "t": "Volcanic rocks cool on the surface, such as basalt. Plutonic rocks cool deep inside, such as granite.",
    "s": [
     [
      "NCERT Class 11, Physical Geography",
-     "https://www.drishtiias.com/images/pdf/Fundamental%20of%20Physical%20Geography%20(Class%20XI)%202.pdf"
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Types",
+   "h": "By silica",
+   "t": "Acidic rocks are light in colour and rich in silica. Basic rocks are dark and heavy (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Types",
+   "h": "By form inside the crust",
+   "t": "Batholith, laccolith, phacolith, sill and dyke.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Characteristics",
+   "h": "Crystals",
+   "t": "Slow cooling gives large crystals, and fast cooling gives small ones.",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Characteristics",
+   "h": "No layers, no fossils",
+   "t": "Hard and mostly not porous. Many hold metal ores (standard text).",
+   "s": [
+    [
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Use",
-   "t": "Metal ores, building stone, and black soil from basalt.",
+   "k": "Indian examples",
+   "h": "Deccan Traps and Karnataka hills",
+   "t": "Basalt flows in the first, and domes of granite in the second.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2022",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-1"
+     "NCERT Class 11, Physical Geography",
+     "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    ],
+    [
+     "NCERT Class 11, India: Physical Environment",
+     "https://ncert.nic.in/textbook.php?kegy1=0-6"
     ]
-   ]
+   ],
+   "top": 1
   }
  ]
 }
