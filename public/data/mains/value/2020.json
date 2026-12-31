@@ -1,275 +1,174 @@
 {
  "cse-mains-2020-gs1-08": [
   {
-   "k": "data",
-   "h": "Still relevant: marriage",
-   "t": "80% say it is important to stop women from marrying outside their caste (Pew, 2021).",
+   "k": "Still relevant",
+   "h": "Marriage",
+   "t": "About 5% are inter-caste.",
    "s": [
     [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Still relevant: neighbours",
-   "t": "29% of Brahmins and 41% of Jains would not accept a Dalit as a neighbour.",
+   "k": "Still relevant",
+   "h": "Where people live",
+   "t": "Separation by caste is seen in towns too.",
    "s": [
     [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Still relevant: work",
-   "t": "1,313 people died cleaning sewers from 1993 to June 2025, mostly Dalits.",
-   "s": [
-    [
-     "MRG-IDSN report, 2026",
-     "https://idsn.org/wp-content/uploads/2026/09/MRG-IDSN-CERD-2026-India-Alternative-Report-Caste-Based-Discrimination-1.pdf"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Across religions",
-   "t": "46% of Muslims identify with the general category and 43% with OBC groups. So caste is not limited to Hindus.",
+   "k": "Still relevant",
+   "h": "All faiths",
+   "t": "Dalit Christians and Pasmanda Muslims (standard text).",
    "s": [
     [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "Pew Research Center survey, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/diversity-and-pluralism/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Relevant in policy",
-   "t": "Census 2027 will count caste for the first time since 1931.",
+   "k": "Still relevant",
+   "h": "Politics and count",
+   "t": "Census 2027 counts caste too.",
    "s": [
     [
-     "Understand UPSC on the caste count",
-     "https://www.understandupsc.com/census-2027-caste-enumeration/"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Relevant in law: Davinder Singh, 2024",
-   "t": "Seven judges allowed States to divide Scheduled Castes into groups for reservation, 6 to 1.",
-   "s": [
-    [
-     "Wikipedia: Davinder Singh case",
-     "https://en.wikipedia.org/wiki/State_of_Punjab_v._Davinder_Singh"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Losing some relevance",
-   "t": "82% say they have not faced caste discrimination themselves in the past year.",
-   "s": [
-    [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "PIB on Census 2027",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255461&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Losing some relevance: region",
-   "t": "In the south, 35% find it very important to stop men from marrying outside caste. In the central region it is 82%.",
+   "k": "Less relevant",
+   "h": "Work and food",
+   "t": "City jobs, trains and restaurants mix people (standard text).",
    "s": [
     [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Caste is not the only identity",
-   "t": "India also has 121 languages and 705 Scheduled Tribes. Region, language, faith and class matter too.",
+   "k": "Less relevant",
+   "h": "Class and region",
+   "t": "A Tamil and a Punjabi Dalit differ in language and income (our example).",
    "s": [
     [
-     "BharatNotes on diversity",
-     "https://bharatnotes.com/subjects/society/indian-society/diversity-of-india/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "report",
-   "h": "Rudolph and Rudolph, 1967",
-   "t": "They argued that caste was losing its ritual role and gaining a political one.",
+   "k": "My stand",
+   "h": "Not lost, but not alone",
+   "t": "Read it with class, gender, faith and region (our reading).",
    "s": [
     [
-     "LotusArise on Dalit movements",
-     "https://lotusarise.com/backward-classes-and-dalit-movement-in-india-upsc/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Use caste data to reach the weakest",
-   "t": "Publish Census 2027 caste data with education and jobs, and use it to target the most backward groups.",
-   "s": [
-    [
-     "Understand UPSC on the caste count",
-     "https://www.understandupsc.com/census-2027-caste-enumeration/"
-    ],
-    [
-     "Wikipedia: Davinder Singh case",
-     "https://en.wikipedia.org/wiki/State_of_Punjab_v._Davinder_Singh"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs1-09": [
   {
-   "k": "report",
-   "h": "State of Working India, 2021",
-   "t": "About 23 crore more people fell below the minimum wage line in the first wave (Azim Premji University).",
+   "k": "Proof of harm",
+   "h": "Poverty",
+   "t": "Pew estimated that 7.5 crore more Indians became poor in 2020.",
    "s": [
     [
-     "Business Today, May 2021",
-     "https://www.businesstoday.in/jobs/story/covid-19-first-wave-pushed-23-crore-indians-into-poverty-azim-premji-university-295173-2021-05-06"
+     "Scroll on the Pew study, 2021",
+     "https://scroll.in/latest/989999/scroll_in"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Poverty by area",
-   "t": "It rose by about 15 percentage points in villages and nearly 20 in cities.",
+   "k": "Proof of harm",
+   "h": "Middle class",
+   "t": "It shrank by 3.2 crore in the same study.",
    "s": [
     [
-     "Business Today, May 2021",
-     "https://www.businesstoday.in/jobs/story/covid-19-first-wave-pushed-23-crore-indians-into-poverty-azim-premji-university-295173-2021-05-06"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The poorest lost most",
-   "t": "The poorest 20% of households lost their entire income in April and May 2020.",
-   "s": [
-    [
-     "Business Today, May 2021",
-     "https://www.businesstoday.in/jobs/story/covid-19-first-wave-pushed-23-crore-indians-into-poverty-azim-premji-university-295173-2021-05-06"
+     "Scroll on the Pew study, 2021",
+     "https://scroll.in/latest/989999/scroll_in"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Jobs became less secure",
-   "t": "Nearly half of formal salaried workers moved to informal work. 30% became self-employed.",
+   "k": "Proof of harm",
+   "h": "Migrants",
+   "t": "They walked home when work and rent stopped (standard text).",
    "s": [
     [
-     "Business Today, May 2021",
-     "https://www.businesstoday.in/jobs/story/covid-19-first-wave-pushed-23-crore-indians-into-poverty-azim-premji-university-295173-2021-05-06"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Women",
-   "t": "47% of working women lost their jobs permanently. Only 19% stayed employed through the lockdown.",
-   "s": [
-    [
-     "CASI on the first wave",
-     "https://casi.sas.upenn.edu/node/5472"
+     "PIB on the Economic Survey and jobs, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219940&amp=&reg=3&amp=&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Food",
-   "t": "90% of those surveyed ate less. For 20%, food intake had not recovered six months later.",
+   "k": "Proof of harm",
+   "h": "School",
+   "t": "Children without phones lost classes (standard text).",
    "s": [
     [
-     "CASI on the first wave",
-     "https://casi.sas.upenn.edu/node/5472"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "The other view",
-   "t": "An NBER study found that poverty rose sharply, but income inequality fell, because richer groups lost a larger share of business income.",
-   "s": [
-    [
-     "NBER working paper 29597",
-     "https://www.nber.org/system/files/working_papers/w29597/w29597.pdf"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Inequality existed before",
-   "t": "In normal times, poverty would have fallen, and 5 crore people would have moved above the line.",
+   "k": "Help given",
+   "h": "Free food grain",
+   "t": "PMGKAY reached about 80 crore people (standard text).",
    "s": [
     [
-     "Business Today, May 2021",
-     "https://www.businesstoday.in/jobs/story/covid-19-first-wave-pushed-23-crore-indians-into-poverty-azim-premji-university-295173-2021-05-06"
+     "PIB on free food grain",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980689"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Relief and its limits",
-   "t": "Women with Jan Dhan accounts got ₹500 a month for three months. Only half of eligible vulnerable households could receive it.",
+   "k": "Other view",
+   "h": "Inequality in income may have fallen",
+   "t": "A Chicago paper finds the rich lost more, as services shut. But poverty rose.",
    "s": [
     [
-     "CASI on the first wave",
-     "https://casi.sas.upenn.edu/node/5472"
+     "University of Chicago paper on COVID inequality",
+     "https://bfi.uchicago.edu/working-paper/inequality-in-india-declined-during-covid/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Widen MGNREGA in a crisis",
-   "t": "The Azim Premji report asked for 150 days of work and a larger budget.",
+   "h": "Ration and wage that travel",
+   "t": "Link One Nation One Ration Card with e-Shram, so that aid reaches a migrant in a week (our suggestion).",
    "s": [
     [
-     "Business Today, May 2021",
-     "https://www.businesstoday.in/jobs/story/covid-19-first-wave-pushed-23-crore-indians-into-poverty-azim-premji-university-295173-2021-05-06"
+     "PIB on the Economic Survey and jobs, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219940&amp=&reg=3&amp=&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Cash that is ready to send",
-   "t": "Give ₹5,000 for three months in a crisis, with a list that also covers people without Jan Dhan accounts.",
-   "s": [
-    [
-     "Business Today, May 2021",
-     "https://www.businesstoday.in/jobs/story/covid-19-first-wave-pushed-23-crore-indians-into-poverty-azim-premji-university-295173-2021-05-06"
-    ],
-    [
-     "CASI on the first wave",
-     "https://casi.sas.upenn.edu/node/5472"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "An allowance for frontline women",
-   "t": "Pay a hardship allowance to 25 lakh Anganwadi and ASHA workers in emergencies.",
-   "s": [
-    [
-     "Business Today, May 2021",
-     "https://www.businesstoday.in/jobs/story/covid-19-first-wave-pushed-23-crore-indians-into-poverty-azim-premji-university-295173-2021-05-06"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-17": [
@@ -395,252 +294,209 @@
  ],
  "cse-mains-2020-gs1-10": [
   {
-   "k": "case",
-   "h": "Yes: language",
-   "t": "Tamil Nadu has kept a two-language policy since 1968 and opposed compulsory Hindi in 2019.",
+   "k": "Yes: culture",
+   "h": "Language",
+   "t": "Anti-Hindi protests in 1965, and Kannada signboard rules (standard text).",
    "s": [
     [
-     "Drishti on the three-language row",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+     "Census 2011 language report",
+     "https://cdn.downtoearth.org.in/library/0.58521300_1530794876_census-of-india-2011.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Yes: Maharashtra, 2025",
-   "t": "The State took back Hindi as a third language after protests over Marathi identity.",
+   "k": "Yes: culture",
+   "h": "Tribal identity",
+   "t": "Bodo and Naga demands (standard text).",
    "s": [
     [
-     "Drishti on the three-language row",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Yes: Gorkhaland",
-   "t": "The demand rests on a separate Nepali-speaking identity and goes back to 1907.",
+   "k": "Yes: culture",
+   "h": "Pride in local signs",
+   "t": "State songs, films and sports teams (our example).",
    "s": [
     [
-     "Drishti on Gorkhaland",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/gorkhaland-issue"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "No: neglect came first in Telangana",
-   "t": "People there spoke the same Telugu. The Srikrishna Committee found real grievances over jobs, water and education.",
-   "s": [
-    [
-     "Wikipedia: Srikrishna Committee",
-     "https://en.wikipedia.org/wiki/Srikrishna_Committee"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "No: income gaps",
-   "t": "Jharkhand’s income per person is 57.2% of the national average, despite its minerals.",
+   "k": "But economics often hides behind it",
+   "h": "Jobs",
+   "t": "“Sons of the soil” rules. The High Court struck down Haryana’s 75% quota in 2023 (standard text).",
    "s": [
     [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+     "Text of Article 16",
+     "https://www.constitutionofindia.net/articles/article-16-equality-of-opportunity-in-matters-of-public-employment/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "No: competition for jobs",
-   "t": "Haryana’s 75% local quota for private jobs was about unemployment, not culture.",
+   "k": "But economics often hides behind it",
+   "h": "Income gap",
+   "t": "Telangana ₹3,08,732 against Chhattisgarh ₹1,33,898 in 2022-23.",
    "s": [
     [
-     "Drishti on Haryana’s job quota",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/haryana-private-sector-quota-law"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Culture gives the voice, economy the reason",
-   "t": "53% of Indians say diversity helps the country. Difference becomes a demand when people feel cheated.",
-   "s": [
-    [
-     "Pew Research Center, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/diversity-and-pluralism/"
+     "PIB on State per capita income, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942055&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Not always harmful",
-   "t": "The States of 1956 gave languages a home inside the Union.",
+   "k": "But economics often hides behind it",
+   "h": "Water",
+   "t": "Cauvery and Sutlej-Yamuna (standard text).",
    "s": [
     [
-     "GKToday on linguistic States",
-     "https://www.gktoday.in/linguistic-reorganisation-of-states/"
+     "Text of Article 262",
+     "https://www.constitutionofindia.net/articles/article-262-adjudication-of-disputes-relating-to-waters-of-inter-state-rivers-or-river-valleys/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Act on neglect early",
-   "t": "Set up regional councils with funds before a demand turns into a movement, as Srikrishna advised.",
+   "k": "My stand",
+   "h": "Culture is the language, neglect is the cause",
+   "t": "Where both meet, regionalism is strong (our reading).",
    "s": [
     [
-     "Wikipedia: Srikrishna Committee",
-     "https://en.wikipedia.org/wiki/Srikrishna_Committee"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "No language by force",
-   "t": "Let States choose the third language, as the 2020 education policy allows.",
+   "k": "My stand",
+   "h": "Healthy side",
+   "t": "It made Indian federalism deeper (our reading).",
    "s": [
     [
-     "Drishti on the three-language row",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/maharashtras-rollback-of-hindi-as-third-language"
+     "States Reorganisation Commission report, 1955",
+     "https://www.mha.gov.in/sites/default/files/State%20Reorganisation%20Commisison%20Report%20of%201955_270614.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2020-gs1-19": [
   {
-   "k": "data",
-   "h": "Agree: superstition still kills",
-   "t": "Witchcraft was the motive in 68 murders in 2021, and six deaths were human sacrifice (NCRB).",
+   "k": "Yes: where reason is lost",
+   "h": "Witch-hunting",
+   "t": "Women are still killed as witches in Jharkhand. Reported killings there have even gone up.",
    "s": [
     [
-     "Drishti on anti-superstition laws",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-superstition-laws-in-india"
+     "Outlook on witch-hunting in Jharkhand",
+     "https://www.outlookindia.com/national/100-per-cent-increase-in-witch-hunting-honour-killings-in-jharkhand"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Agree: harmful custom struck down",
-   "t": "In Shayara Bano (2017) the Supreme Court ended instant triple talaq.",
+   "k": "Yes: where reason is lost",
+   "h": "Untouchability",
+   "t": "30% of rural homes admitted to it in a national survey.",
    "s": [
     [
-     "Drishti on courts and religious practices",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judicial-oversight-of-religious-practices-in-india"
-    ],
-    [
-     "Drishti, solved GS 1 paper 2019",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2019/gs-paper-1"
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: early marriage",
-   "t": "23.3% of young women had married before 18, mostly because of custom.",
+   "k": "Yes: where reason is lost",
+   "h": "Voice of reason killed",
+   "t": "Narendra Dabholkar was shot in 2013 (standard text).",
    "s": [
     [
-     "Drishti on NFHS-5 and women",
-     "https://www.drishtiias.com/daily-news-editorials/nfhs-5-a-women-centric-analysis"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Disagree: custom can hold science",
-   "t": "The Kani tribe of Kerala knew the arogyapacha plant. It led to a medicine, and the tribe got a share of the benefit.",
-   "s": [
-    [
-     "WIPO on the Kani tribe",
-     "https://www.wipo.int/web/ip-advantage/w/stories/using-traditional-knowledge-to-revive-the-body-and-a-community"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Disagree: Apatani farming",
-   "t": "The Apatani of Arunachal grow rice and fish together in the same fields, a method passed down by tradition.",
+   "k": "No: custom can carry reason",
+   "h": "Farm and water wisdom",
+   "t": "Stepwells, johads and sacred groves (standard text).",
    "s": [
     [
-     "India Water Portal on Ziro",
-     "https://www.indiawaterportal.org/amp/story/agriculture/fish-fields-and-feminism-how-apatani-women-sustain-ziros-aquaculture-in-arunachal-pradesh"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Reason can grow from within",
-   "t": "Basavanna and the Bhakti saints used religion itself to question caste and empty rituals.",
+   "k": "No: custom can carry reason",
+   "h": "Yoga",
+   "t": "Used by science for health now (standard text).",
    "s": [
     [
-     "Drishti on Bhakti and Sufi movements",
-     "https://www.drishtiias.com/to-the-points/paper1/bhakti-and-sufi-movements"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "A test: Durgah Committee, 1961",
-   "t": "Practices born of superstition are not protected as religion.",
+   "k": "No: custom can carry reason",
+   "h": "Custom can question",
+   "t": "Upanishads and Kabir are also tradition (our reading).",
    "s": [
     [
-     "Drishti on courts and religious practices",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judicial-oversight-of-religious-practices-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The constitutional duty",
-   "t": "Article 51A(h) asks every citizen to develop scientific temper and the spirit of reform.",
-   "s": [
-    [
-     "Drishti on anti-superstition laws",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-superstition-laws-in-india"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "State laws",
-   "t": "Maharashtra (2013) and Karnataka (2017) banned black magic and human sacrifice.",
+   "k": "Constitution’s test",
+   "h": "Article 51A(h)",
+   "t": "A duty to develop scientific temper.",
    "s": [
     [
-     "Drishti on anti-superstition laws",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-superstition-laws-in-india"
+     "Text of Article 51A",
+     "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Constitution’s test",
+   "h": "Law",
+   "t": "Maharashtra’s 2013 Act bans black magic and human sacrifice (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "A central law on witch-hunting",
-   "t": "The 2016 Bill was not passed. Bring it back with help for victims.",
+   "h": "Teach how to ask",
+   "t": "One school hour a month where pupils test a common belief by experiment (our suggestion).",
    "s": [
     [
-     "Drishti on anti-superstition laws",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anti-superstition-laws-in-india"
+     "Text of Article 51A",
+     "https://www.constitutionofindia.net/articles/article-51a-fundamental-duties/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Test and record useful customs",
-   "t": "Study traditional methods scientifically and share profits with the community.",
-   "s": [
-    [
-     "WIPO on the Kani tribe",
-     "https://www.wipo.int/web/ip-advantage/w/stories/using-traditional-knowledge-to-revive-the-body-and-a-community"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs1-18": [

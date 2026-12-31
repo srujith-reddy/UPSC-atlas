@@ -1,129 +1,100 @@
 {
  "cse-mains-2023-gs1-19": [
   {
-   "k": "report",
-   "h": "Fluid: Sanskritisation",
-   "t": "M.N. Srinivas showed how lower castes adopt the customs of higher castes to raise their status.",
+   "k": "Static",
+   "h": "Birth and marriage",
+   "t": "About 5% marry outside caste. The share did not move from 2004-05 to 2011-12.",
    "s": [
     [
-     "Wikipedia: Sanskritisation",
-     "https://en.wikipedia.org/wiki/Sanskritisation"
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Fluid: one name for many castes",
-   "t": "Ahirs, Gopas and Goalas took the common name Yadav in the late 19th and early 20th centuries, to claim a higher rank.",
+   "k": "Static",
+   "h": "Dirty and dangerous work",
+   "t": "332 workers died in sewers and septic tanks from 2021 to June 2026.",
    "s": [
     [
-     "Wikipedia: Sanskritisation",
-     "https://en.wikipedia.org/wiki/Sanskritisation"
+     "PIB on sewer deaths, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287317&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Fluid: the names keep changing",
-   "t": "The 1931 Census recorded 4,147 castes. The 2011 survey reportedly produced about 46 lakh caste names.",
+   "k": "Static",
+   "h": "State list",
+   "t": "Certificate fixes caste for life.",
    "s": [
     [
-     "Understand UPSC on the caste count",
-     "https://www.understandupsc.com/census-2027-caste-enumeration/"
+     "Text of Article 342",
+     "https://www.constitutionofindia.net/articles/article-342-scheduled-tribes-2/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Fluid: from ritual to politics",
-   "t": "Rudolph and Rudolph (1967) said caste associations turned caste into a means of modern political action.",
+   "k": "Fluid",
+   "h": "Sanskritisation",
+   "t": "M.N. Srinivas: a lower caste takes up upper-caste customs to rise (standard text).",
    "s": [
     [
-     "LotusArise on Dalit movements",
-     "https://lotusarise.com/backward-classes-and-dalit-movement-in-india-upsc/"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Fluid in law: Davinder Singh, 2024",
-   "t": "The Supreme Court held that Scheduled Castes are not one uniform group and States may sub-classify them.",
-   "s": [
-    [
-     "Wikipedia: Davinder Singh case",
-     "https://en.wikipedia.org/wiki/State_of_Punjab_v._Davinder_Singh"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Static: marriage",
-   "t": "64% of Indians say it is very important to stop women from marrying outside their caste. For men it is 62%.",
-   "s": [
-    [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Static: friendship",
-   "t": "24% say all their close friends are from their own caste, and 46% say most are.",
+   "k": "Fluid",
+   "h": "Dominant caste",
+   "t": "Land and numbers can beat ritual rank (standard text).",
    "s": [
     [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Static: work",
-   "t": "1,313 people died cleaning sewers between 1993 and June 2025. This work still falls mostly on Dalits.",
+   "k": "Fluid",
+   "h": "New claims",
+   "t": "Marathas and Jats, once proud of high rank, now ask for backward status (standard text).",
    "s": [
     [
-     "MRG-IDSN report, 2026",
-     "https://idsn.org/wp-content/uploads/2026/09/MRG-IDSN-CERD-2026-India-Alternative-Report-Caste-Based-Discrimination-1.pdf"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Static: a claim that failed",
-   "t": "The Vishwakarma community’s claim to Brahmin status was not accepted, while the Lingayats in Karnataka succeeded.",
+   "k": "Fluid",
+   "h": "Joining up",
+   "t": "“Bahujan” and “OBC” unite many castes for votes (standard text).",
    "s": [
     [
-     "Wikipedia: Sanskritisation",
-     "https://en.wikipedia.org/wiki/Sanskritisation"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "It differs by region",
-   "t": "In the central region, 82% say it is very important to stop men marrying outside caste. In the south it is 35%.",
+   "k": "Why both",
+   "h": "Private and public",
+   "t": "At home and marriage it is fixed. In politics and jobs it bends (our reading).",
    "s": [
     [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "How to join the two sides",
-   "t": "The position of a caste can change, but the ladder remains. Sanskritisation changes rank and does not end ranking.",
-   "s": [
-    [
-     "Wikipedia: Sanskritisation",
-     "https://en.wikipedia.org/wiki/Sanskritisation"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs2-14": [
@@ -737,119 +708,112 @@
  ],
  "cse-mains-2023-gs1-20": [
   {
-   "k": "data",
-   "h": "More rivalry: a study of riots",
-   "t": "When Muslim incomes rose, Hindu-Muslim violence rose later. When Hindu incomes rose, it did not. Economic rivalry can feed communalism.",
+   "k": "On ethnic identity",
+   "h": "Market for identity",
+   "t": "Ethnic food, dress and tourism. GI tags such as Muga silk give value (standard text).",
    "s": [
     [
-     "Mitra and Ray, NBER paper 19090",
-     "https://www.nber.org/papers/w19090.pdf"
+     "PIB on living heritage, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295431&reg=48&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "More rivalry: traders as targets",
-   "t": "In Varanasi (1991), Muslim sari dealers were attacked as business rivals.",
+   "k": "On ethnic identity",
+   "h": "Fear of loss",
+   "t": "Mines and outsiders in tribal land. Niyamgiri’s Dongria Kondh said no in 2013 (standard text).",
    "s": [
     [
-     "Mitra and Ray, NBER paper 19090",
-     "https://www.nber.org/papers/w19090.pdf"
+     "High Level Committee on tribals, 2014",
+     "https://cjp.org.in/wp-content/uploads/2019/10/2014-Xaxa-Tribal-Committee-Report.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "More rivalry: jobs for locals",
-   "t": "Haryana reserved 75% of lower-paid private jobs for locals. The High Court struck the law down in 2023.",
+   "k": "On ethnic identity",
+   "h": "Job quota demands",
+   "t": "Patidar, Maratha and Jat protests came as farming paid less (standard text).",
    "s": [
     [
-     "Drishti on Haryana’s job quota",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/haryana-private-sector-quota-law"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Uneven growth gives new grievances",
-   "t": "Telangana’s income per person is 193.6% of the national average and Bihar’s 32.8%.",
+   "k": "On communalism",
+   "h": "Media and money",
+   "t": "Private TV and phones spread faith politics faster (our reading).",
    "s": [
     [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "New media spread hate faster",
-   "t": "59 communal riots were counted in 2024, against 32 in 2023.",
-   "s": [
-    [
-     "Scroll on the CSSS report",
-     "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Identity as a strength in the market",
-   "t": "India has over 800 GI products. Kashi alone has 32. Local identity now earns money.",
-   "s": [
-    [
-     "Drishti on GI tags, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geographical-indications-in-india"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Mixing in new workplaces",
-   "t": "5.1 crore people had moved for work by 2011, and offices and cities bring groups together.",
+   "k": "On communalism",
+   "h": "Rivalry",
+   "t": "New trade can break old ties, as between weavers and merchants (standard text).",
    "s": [
     [
-     "Economic Survey 2016-17, chapter 12",
-     "https://www.indiabudget.gov.in/budget2017-2018/es2016-17/echap12.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Not only the economy",
-   "t": "Identity politics is older than 1991: separate electorates came in 1909.",
-   "s": [
-    [
-     "Drishti on secularism",
-     "https://www.drishtiias.com/to-the-points/paper1/secularism-1"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Protect trade links between groups",
-   "t": "Support weavers’, traders’ and artisans’ bodies with members from all communities. They have a reason to keep peace.",
+   "k": "On communalism",
+   "h": "Separate cities",
+   "t": "Data on 15 lakh neighbourhoods show strong separation of Muslims and Dalits.",
    "s": [
     [
-     "Mitra and Ray, NBER paper 19090",
-     "https://www.nber.org/papers/w19090.pdf"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Quick aid after a riot",
-   "t": "Restore burnt shops and loans within weeks, so that violence brings no business gain.",
+   "k": "Other side",
+   "h": "Mixed workplaces",
+   "t": "Factories and IT offices bring people together (our reading).",
    "s": [
     [
-     "Mitra and Ray, NBER paper 19090",
-     "https://www.nber.org/papers/w19090.pdf"
+     "NCERT Class 12, Social Change and Development in India",
+     "https://ncert.nic.in/textbook.php?lesy2=0-8"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other side",
+   "h": "Shared gains",
+   "t": "24.82 crore people left multidimensional poverty in nine years.",
+   "s": [
+    [
+     "PIB on multidimensional poverty, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996271"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limit",
+   "h": "Older than 1991",
+   "t": "Partition and earlier riots show that the market is not the root (our reading).",
+   "s": [
+    [
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs2-07": [

@@ -1,138 +1,109 @@
 {
  "cse-mains-2018-gs1-08": [
   {
-   "k": "case",
-   "h": "New identity: Yadav",
-   "t": "Ahirs, Gopas and Goalas joined under one name to claim a higher position.",
+   "k": "New identities",
+   "h": "Caste groups",
+   "t": "Sabhas, hostels, banks and matrimony sites (standard text).",
    "s": [
     [
-     "Wikipedia: Sanskritisation",
-     "https://en.wikipedia.org/wiki/Sanskritisation"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "New form: caste associations",
-   "t": "Rudolph and Rudolph (1967) showed that they turned caste into a tool of modern politics.",
+   "k": "New identities",
+   "h": "Votes",
+   "t": "Rajni Kothari: politics does not end caste, it uses caste (standard text).",
    "s": [
     [
-     "LotusArise on Dalit movements",
-     "https://lotusarise.com/backward-classes-and-dalit-movement-in-india-upsc/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "New form: Dalit politics",
-   "t": "From the Dalit Panthers (1972) to the Bahujan Samaj movement of the 1980s and the Bhim Army (2015).",
+   "k": "New identities",
+   "h": "Abroad too",
+   "t": "Seattle banned caste discrimination in 2023 (standard text).",
    "s": [
     [
-     "Vajiram on Dalit movements",
-     "https://vajiramandravi.com/current-affairs/dalit-movements-in-india/"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "New form: the market",
-   "t": "Matrimonial advertisements still sort people by caste, though same-caste demands fell from 30% to 19% between the 1970s and 2000-10.",
-   "s": [
-    [
-     "CASI, Univ. of Pennsylvania",
-     "https://casi.sas.upenn.edu/iit/amitahuja"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Evidence that it persists",
-   "t": "70% say that all or most of their close friends are from their own caste.",
-   "s": [
-    [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Evidence that it persists: cities",
-   "t": "Only 4.9% of urban marriages are between castes, against 5.2% in villages.",
+   "k": "Proof that it stays",
+   "h": "Marriage",
+   "t": "About 5% outside caste.",
    "s": [
     [
-     "Wikipedia: Inter-caste marriage in India",
-     "https://en.wikipedia.org/wiki/Inter-caste_marriage_in_India"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "But can it be eradicated? Ambedkar",
-   "t": "He said inter-caste dining and marriage are not enough. The real method is “to destroy the religious notions upon which caste is founded”.",
-   "s": [
-    [
-     "Wikipedia: Annihilation of Caste",
-     "https://en.wikipedia.org/wiki/Annihilation_of_Caste"
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Signs of weakening",
-   "t": "82% say they faced no caste discrimination in the past year. In the south, only 35% strongly oppose men marrying outside caste.",
+   "k": "Proof that it stays",
+   "h": "Untouchability",
+   "t": "30% of rural and 20% of urban homes admitted to it.",
    "s": [
     [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
+     "NCAER on inter-caste marriage",
+     "https://ncaer.org/publication/just-5-of-indian-marriages-are-inter-caste-survey/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
+   "k": "Proof that it stays",
+   "h": "Danger work",
+   "t": "332 sewer deaths from 2021 to mid-2026.",
+   "s": [
+    [
+     "PIB on sewer deaths, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287317&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Can it be ended?",
+   "h": "Some parts have weakened",
+   "t": "Fixed jobs, temple bans and food rules have loosened in cities (standard text).",
+   "s": [
+    [
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Can it be ended?",
+   "h": "Law can move society",
+   "t": "Article 17 and the 1989 Act changed what is openly allowed.",
+   "s": [
+    [
+     "Text of Article 17",
+     "https://www.constitutionofindia.net/articles/article-17-abolition-of-untouchability/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Comment",
    "h": "“Cannot” is too strong",
-   "t": "78% in cities and 69% in villages would accept a Dalit neighbour.",
+   "t": "It changes shape, so our tools must change too: private jobs, housing and marriage (our reading).",
    "s": [
     [
-     "Pew on caste, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/attitudes-about-caste/"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Support for inter-caste marriage",
-   "t": "The Centre offers ₹2.5 lakh to couples where one partner is Dalit.",
-   "s": [
-    [
-     "Wikipedia: Inter-caste marriage in India",
-     "https://en.wikipedia.org/wiki/Inter-caste_marriage_in_India"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Make the marriage scheme easy",
-   "t": "Give the ₹2.5 lakh with quick approval and police protection for couples who face threats.",
-   "s": [
-    [
-     "Wikipedia: Inter-caste marriage in India",
-     "https://en.wikipedia.org/wiki/Inter-caste_marriage_in_India"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Mixed housing in cities",
-   "t": "Allot public housing by lottery, because caste divides are sharpest at street level.",
-   "s": [
-    [
-     "Ideas for India on segregation",
-     "https://www.ideasforindia.in/topics/urbanisation/residential-segregation-in-urban-india-and-persistence-of-caste-i"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ]
   }
@@ -359,256 +330,198 @@
  ],
  "cse-mains-2018-gs1-10": [
   {
-   "k": "data",
-   "h": "West: a wall. India: a distance",
-   "t": "The US and France keep State and religion apart. India may help or reform any religion, if it treats all fairly.",
+   "k": "Side by side",
+   "h": "Distance",
+   "t": "West: strict wall. India: State stays neutral but may step in.",
    "s": [
     [
-     "Drishti on “socialist” and “secular”",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/socialist-and-secular-as-integral-part-of-constitution"
+     "Bommai judgment, 1994",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Right of groups, not only of persons",
-   "t": "Article 26 lets religious groups manage their own affairs. Western models look mainly at the individual.",
+   "k": "Side by side",
+   "h": "Schools",
+   "t": "France bans signs of faith in State schools. India allows minority schools with aid (Article 30).",
    "s": [
     [
-     "Drishti on secularism",
-     "https://www.drishtiias.com/to-the-points/paper1/secularism-1"
+     "Text of Article 30",
+     "https://www.constitutionofindia.net/articles/article-30-right-of-minorities-to-establish-and-administer-educational-institutions/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The State can reform religion",
-   "t": "India banned untouchability and opened temples to all castes. A strict wall would not allow this.",
+   "k": "Side by side",
+   "h": "Money",
+   "t": "US bars State funds for worship. India runs temple boards and aided pilgrimages (standard text).",
    "s": [
     [
-     "Drishti on courts and religious practices",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judicial-oversight-of-religious-practices-in-india"
+     "Text of Article 27",
+     "https://www.constitutionofindia.net/articles/article-27-freedom-as-to-payment-of-taxes-for-promotion-of-any-particular-religion/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Public money",
-   "t": "Article 27 bars a tax for one religion, but the State may aid schools run by all communities.",
+   "k": "Side by side",
+   "h": "Reform",
+   "t": "Article 17 and Article 25(2)(b) let the State correct religion.",
    "s": [
     [
-     "Drishti on secularism",
-     "https://www.drishtiias.com/to-the-points/paper1/secularism-1"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "S.R. Bommai, 1994",
-   "t": "Secularism means equal treatment of all religions. It is part of the basic structure.",
-   "s": [
-    [
-     "Drishti on “socialist” and “secular”",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/socialist-and-secular-as-integral-part-of-constitution"
+     "Text of Article 25",
+     "https://www.constitutionofindia.net/articles/article-25-freedom-of-conscience-and-free-profession-practice-and-propagation-of-religion/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Supreme Court, November 2024",
-   "t": "It refused to remove “secular” from the Preamble and said that the word has its own Indian meaning.",
+   "k": "Side by side",
+   "h": "Root",
+   "t": "West: fight between king and church. India: many faiths in one land (standard text).",
    "s": [
     [
-     "Drishti on “socialist” and “secular”",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/socialist-and-secular-as-integral-part-of-constitution"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Different history",
-   "t": "The West’s idea came from the struggle between Church and State. India’s came from many faiths living together, as in Ashoka’s Rock Edict XII.",
+   "k": "Case law",
+   "h": "Bommai, 1994",
+   "t": "Secularism is part of the basic structure.",
    "s": [
     [
-     "Drishti on secularism",
-     "https://www.drishtiias.com/to-the-points/paper1/secularism-1"
+     "Bommai judgment, 1994",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "What people think",
-   "t": "Most Indians link being “truly Indian” with respect for all religions, not with keeping religion out of public life.",
+   "k": "Case law",
+   "h": "Preamble word upheld",
+   "t": "November 2024: the Court refused to remove “secular”.",
    "s": [
     [
-     "Pew: tolerance and segregation, 2021",
-     "https://www.pewresearch.org/religion/2021/06/29/religion-in-india-tolerance-and-segregation/"
+     "Balram Singh judgment, November 2024",
+     "https://api.sci.gov.in/supremecourt/2020/13773/13773_2020_1_39_57487_Judgement_25-Nov-2024.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Criticism of the Indian model",
-   "t": "State control of temples and separate personal laws are called unequal by critics on both sides.",
+   "k": "Criticism of both",
+   "h": "India",
+   "t": "Seen as favour to one group or another (standard text).",
    "s": [
     [
-     "Drishti on courts and religious practices",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judicial-oversight-of-religious-practices-in-india"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Same rule for all faiths",
-   "t": "Apply one published standard for State aid, audit and reform of every religion.",
+   "k": "Criticism of both",
+   "h": "West",
+   "t": "Strict wall can hurt minorities, as in headscarf rows (our reading).",
    "s": [
     [
-     "Drishti on courts and religious practices",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/judicial-oversight-of-religious-practices-in-india"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs1-20": [
   {
-   "k": "case",
-   "h": "Power struggle: separate electorates, 1909",
-   "t": "The British gave Muslims separate seats. Politics by religion became profitable.",
+   "k": "Power struggle",
+   "h": "League and separate electorates",
+   "t": "1906 to 1909: elite Muslims sought seats (standard text).",
    "s": [
     [
-     "Drishti on secularism",
-     "https://www.drishtiias.com/to-the-points/paper1/secularism-1"
+     "NCERT Class 8, Our Pasts III",
+     "https://ncert.nic.in/textbook.php?hess2=0-8"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Power struggle: the 1980s",
-   "t": "The Shah Bano and Ayodhya issues were used to win voters.",
+   "k": "Power struggle",
+   "h": "Votes",
+   "t": "Muzaffarnagar, 2013, just before a general election (standard text).",
    "s": [
     [
-     "Drishti on communalism",
-     "https://www.drishtiias.com/to-the-points/paper1/communalism"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Deprivation: Bhiwandi",
-   "t": "In the powerloom town, business rivalry between Hindu and Muslim traders led to riots in 1970 and 1984.",
+   "k": "Relative deprivation",
+   "h": "Sachar report, 2006",
+   "t": "It showed Muslims behind in jobs and schooling. The feeling of being left out can be used (standard text).",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2018",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
-    ],
-    [
-     "Mitra and Ray, NBER paper 19090",
-     "https://www.nber.org/papers/w19090.pdf"
+     "PRS summary of the Sachar report",
+     "https://prsindia.org/files/policy/policy_committee_reports/1242304423--Summary%20of%20Sachar%20Committee%20Report.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Deprivation: Jabalpur, 1961",
-   "t": "Rivalry between a Hindu and a Muslim bidi maker lay behind the riot.",
+   "k": "Relative deprivation",
+   "h": "Trade rivalry",
+   "t": "Weavers and traders in Bhiwandi, Moradabad and Aligarh (standard text).",
    "s": [
     [
-     "Drishti on communalism",
-     "https://www.drishtiias.com/to-the-points/paper1/communalism"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "“Relative” is the key word",
-   "t": "A study found that violence rose after Muslim incomes went up. People react to a rival’s gain, not only to their own poverty.",
-   "s": [
-    [
-     "Mitra and Ray, NBER paper 19090",
-     "https://www.nber.org/papers/w19090.pdf"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Real deprivation: Sachar Committee, 2006",
-   "t": "Muslims were 14% of the population but about 2.5% of the bureaucracy. A sense of exclusion can be used by leaders.",
+   "k": "Both and more",
+   "h": "Rumour",
+   "t": "Social media spreads fear in hours (our reading).",
    "s": [
     [
-     "Wikipedia: Sachar Committee",
-     "https://en.wikipedia.org/wiki/Sachar_Committee"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "A third factor: triggers",
-   "t": "26 of 59 riots in 2024 were linked to religious festivals. Rumour and weak policing also matter.",
+   "k": "Both and more",
+   "h": "Past pain",
+   "t": "Partition memory (standard text).",
    "s": [
     [
-     "Scroll on the CSSS report",
-     "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "So, “either-or” is too narrow",
-   "t": "Deprivation gives the anger, and the struggle for power gives it a direction.",
-   "s": [
-    [
-     "Mitra and Ray, NBER paper 19090",
-     "https://www.nber.org/papers/w19090.pdf"
-    ],
-    [
-     "Drishti on communalism",
-     "https://www.drishtiias.com/to-the-points/paper1/communalism"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Peace committees before festivals",
-   "t": "Agree on routes and timing early, with traders of both communities.",
+   "h": "Local peace teams",
+   "t": "Mohalla committees, as in Bhiwandi and Mumbai, with police beat officers (our suggestion).",
    "s": [
     [
-     "Scroll on the CSSS report",
-     "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
+     "NCERT Class 12, Indian Society",
+     "https://ncert.nic.in/textbook.php?lesy1=0-7"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Make officers answerable",
-   "t": "Review every riot for delay by police and district officers, and publish the result.",
-   "s": [
-    [
-     "Scroll on the CSSS report",
-     "https://scroll.in/latest/1078383/india-saw-84-rise-in-communal-riots-in-2024-report"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Deal with bias in jobs",
-   "t": "Set up the Equal Opportunity Commission proposed by Sachar.",
-   "s": [
-    [
-     "Wikipedia: Sachar Committee",
-     "https://en.wikipedia.org/wiki/Sachar_Committee"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2018-gs1-19": [

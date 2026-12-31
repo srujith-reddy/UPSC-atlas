@@ -717,248 +717,210 @@
  ],
  "cse-mains-2024-gs1-17": [
   {
-   "k": "data",
-   "h": "Disparity is a gap, diversity is a difference",
-   "t": "Languages, food and faith differ without harm. Disparity is unequal income, health and jobs, and it is unfair.",
+   "k": "Meaning and difference",
+   "h": "Disparity",
+   "t": "Unequal income, health or roads between regions. It must be reduced.",
    "s": [
     [
-     "BharatNotes on diversity",
-     "https://bharatnotes.com/subjects/society/indian-society/diversity-of-india/"
-    ],
-    [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "How serious: income",
-   "t": "In 2023-24, Delhi’s income per person was 250.8% of the national average, and Bihar’s only 32.8%.",
-   "s": [
-    [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+     "PRS State of State Finances, 2025",
+     "https://prsindia.org/files/budget/SOSF_2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How serious: health",
-   "t": "Infant mortality is 8 in Kerala but 36 in Chhattisgarh.",
+   "k": "Meaning and difference",
+   "h": "Diversity",
+   "t": "Difference in language, food or faith. It must be kept.",
    "s": [
     [
-     "SRS 2024, summary",
-     "https://www.insightsonindia.com/2026/05/28/the-sample-registration-system-srs-statistical-report-2024/"
+     "Census 2011 language report",
+     "https://cdn.downtoearth.org.in/library/0.58521300_1530794876_census-of-india-2011.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How serious: south and west ahead",
-   "t": "Five southern States gave 30% of India’s GDP in 2023-24.",
+   "k": "How serious: money",
+   "h": "Income per head, 2021-22",
+   "t": "Goa ₹4,72,070, Sikkim ₹4,72,543, Bihar ₹49,470, UP ₹70,792.",
    "s": [
     [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+     "PIB on State per capita income, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942055&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Old leaders can fall",
-   "t": "West Bengal’s share of GDP fell from 10.5% in 1960-61 to 5.6% in 2023-24.",
+   "k": "How serious: money",
+   "h": "Rising gap",
+   "t": "PRS, 2025: inequality in per capita income has increased across States.",
    "s": [
     [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Policy can widen the gap: freight equalisation",
-   "t": "Cheap transport of coal and steel to all of India took away the natural advantage of mineral-rich eastern States.",
-   "s": [
-    [
-     "Wikipedia: Freight equalisation policy",
-     "https://en.wikipedia.org/wiki/Freight_equalisation_policy"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Gaps can close: Odisha",
-   "t": "Its income per person rose from 55.8% of the national average in 2000-01 to 88.5% in 2023-24.",
-   "s": [
-    [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+     "PRS State of State Finances, 2025",
+     "https://prsindia.org/files/budget/SOSF_2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Gaps inside States",
-   "t": "Vidarbha in Maharashtra and Saurashtra in Gujarat lagged behind the rest of rich States.",
+   "k": "How serious: life",
+   "h": "Births",
+   "t": "Bihar’s fertility is still well above the national 2.0 (standard text).",
    "s": [
     [
-     "Drishti on regional disparity",
-     "https://www.drishtiias.com/to-the-points/paper3/regional-development-disparity"
+     "NFHS-6 key findings",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Aspirational Districts Programme",
-   "t": "117 districts are ranked on health, education, farming, finance and basic services.",
+   "k": "How serious: life",
+   "h": "Inside States",
+   "t": "Bengaluru and Kalaburagi in one State. Article 371J is proof.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2018",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-1-2018"
+     "Text of Article 371",
+     "https://www.constitutionofindia.net/articles/article-371-special-provision-with-respect-to-the-states-of-maharashtra-and-gujarat/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What is done",
+   "h": "Finance Commission",
+   "t": "Income distance has the largest weight in sharing tax.",
+   "s": [
+    [
+     "PRS summary, 16th Finance Commission",
+     "https://prsindia.org/files/policy/policy_committee_reports/16th_FC_Report_Summary.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Money where the gap is",
-   "t": "Give extra grants by block, not only by State, and judge them by results.",
+   "h": "Railway and factory together",
+   "t": "Place one job-heavy park beside each freight corridor stop in Bihar and UP (our suggestion).",
    "s": [
     [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+     "PRS State of State Finances, 2025",
+     "https://prsindia.org/files/budget/SOSF_2025.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Education and jobs in the east",
-   "t": "Build industry near the minerals of Jharkhand and Odisha, with skill centres for local youth.",
-   "s": [
-    [
-     "Wikipedia: Freight equalisation policy",
-     "https://en.wikipedia.org/wiki/Freight_equalisation_policy"
-    ],
-    [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2024-gs1-20": [
   {
-   "k": "data",
-   "h": "For: poverty follows caste and tribe",
-   "t": "Five of every six poor people in India (by UN’s wider index) are from lower castes or tribes.",
+   "k": "High link: proof",
+   "h": "Tribes",
+   "t": "STs are about 8% of people but some 40% of those displaced.",
    "s": [
     [
-     "UNDP on the 2021 poverty index",
-     "https://www.undp.org/press-releases/poverty-index-reveals-stark-inequalities-among-ethnic-groups"
+     "High Level Committee on tribals, 2014",
+     "https://cjp.org.in/wp-content/uploads/2019/10/2014-Xaxa-Tribal-Committee-Report.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "For: Sachar Committee, 2006",
-   "t": "Muslims were 14% of the population but only about 2.5% of the bureaucracy.",
+   "k": "High link: proof",
+   "h": "Dalits and Muslims in cities",
+   "t": "Their neighbourhoods have fewer schools and clinics, a study of 15 lakh areas found.",
    "s": [
     [
-     "Wikipedia: Sachar Committee",
-     "https://en.wikipedia.org/wiki/Sachar_Committee"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: tribes",
-   "t": "Child stunting is 40.9% among Scheduled Tribes, against 35.5% for all children (NFHS-5).",
+   "k": "High link: proof",
+   "h": "Sewer work",
+   "t": "332 workers died from January 2021 to June 2026.",
    "s": [
     [
-     "PIB, 1 Apr 2026",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2247612"
+     "PIB on sewer deaths, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287317&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "For: small groups",
-   "t": "The Siddi, of African origin, have low literacy and face prejudice. Karnataka made them a Scheduled Tribe in 2003.",
+   "k": "High link: proof",
+   "h": "Remote groups",
+   "t": "75 PVTG communities needed a special mission of ₹24,104 crore.",
    "s": [
     [
-     "Minority Rights Group on the Siddi",
-     "https://minorityrights.org/communities/siddi/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Against: place also matters",
-   "t": "Bihar’s income per person is 32.8% of the national average and Telangana’s 193.6%. A person’s State can matter as much as culture.",
-   "s": [
-    [
-     "EAC-PM working paper, 2024",
-     "https://eacpm.gov.in/wp-content/uploads/2024/09/State-GDP-Working-Paper_Final.pdf"
+     "PIB note on tribal development, 2026",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=161156&ModuleId=3&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: gender cuts across all",
-   "t": "42.2% of young women in all groups are out of work and study, against 8% of men.",
+   "k": "But not every difference is poverty",
+   "h": "Well-off minorities",
+   "t": "Jains, Sikhs, Parsis and Syrian Christians (standard text).",
    "s": [
     [
-     "Vision IAS, 21 Dec 2026",
-     "https://visionias.in/current-affairs/news-today/2026-12-21/economy/youth-outside-employment-education-and-training-indias-gender-gap"
+     "Pew Research Center survey, 2021",
+     "https://www.pewresearch.org/religion/2021/06/29/diversity-and-pluralism/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "The real link",
-   "t": "Marginality comes when difference is joined with lost land, bias and lack of schools. Tribes are about 8% of people but 40% of those displaced by dams.",
+   "k": "But not every difference is poverty",
+   "h": "Diverse and developed",
+   "t": "Kerala and Goa are mixed in faith, and high in human development (standard text).",
    "s": [
     [
-     "Drishti summary of the Xaxa report",
-     "https://www.drishtiias.com/summary-of-important-reports/xaxa-committee-on-tribal-communities-of-india"
+     "PIB on State per capita income, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942055&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "But not every difference is poverty",
+   "h": "Poor majority",
+   "t": "Many in Bihar and UP are poor without being a minority (our reading).",
+   "s": [
+    [
+     "PIB on State per capita income, 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942055&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "My stand",
+   "h": "Rank, not difference, is the cause",
+   "t": "Culture becomes a weakness when it comes with low rank or lost land (our reading).",
+   "s": [
+    [
+     "High Level Committee on tribals, 2014",
+     "https://cjp.org.in/wp-content/uploads/2019/10/2014-Xaxa-Tribal-Committee-Report.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Data by group and by place",
-   "t": "Publish poverty and job data by caste, tribe, religion and district, so that help goes to the right people.",
+   "h": "Map by hamlet",
+   "t": "Publish school, water and clinic data for each settlement, not only each village (our suggestion).",
    "s": [
     [
-     "Understand UPSC on the caste count",
-     "https://www.understandupsc.com/census-2027-caste-enumeration/"
-    ],
-    [
-     "Wikipedia: Sachar Committee",
-     "https://en.wikipedia.org/wiki/Sachar_Committee"
+     "NBER study of 15 lakh Indian neighbourhoods, 2026",
+     "https://www.nber.org/papers/w34818"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Equal Opportunity Commission",
-   "t": "Set up the body that Sachar asked for, to hear complaints of bias in jobs and housing.",
-   "s": [
-    [
-     "Wikipedia: Sachar Committee",
-     "https://en.wikipedia.org/wiki/Sachar_Committee"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2024-gs1-19": [
