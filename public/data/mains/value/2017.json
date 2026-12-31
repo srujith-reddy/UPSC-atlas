@@ -1121,100 +1121,129 @@
  ],
  "cse-mains-2017-gs2-02": [
   {
-   "k": "data",
-   "h": "What the law wanted",
-   "t": "A six-member commission: the Chief Justice, two senior judges, the Law Minister and two eminent persons. It came through the 99th Amendment.",
+   "k": "What was struck down",
+   "h": "The Commission",
+   "t": "Six members: Chief Justice, two senior judges, Law Minister and two eminent persons. Any two could block a name.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "What the Court held, October 2015",
-   "t": "By 4 to 1 it struck this down. With a role for the executive, judges could lose the final say, and independence is part of the basic structure.",
-   "s": [
-    [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Main criticism",
-   "t": "The verdict kept a system created by judges in place of one passed by an elected Parliament and backed by the States.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/gs-paper-2"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "The Court’s own admission",
-   "t": "The same judgment said that all is not well with the collegium and asked for ideas to improve it.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2017 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/gs-paper-2"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Since then",
-   "t": "Resolutions are published from 2017, but often without reasons. Upper castes were 79% of High Court judges appointed from 2018 to 2022.",
-   "s": [
-    [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ],
     [
-     "Drishti IAS: Collegium system",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/collegium-system-of-judicial-appointments-in-india"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "UK model",
-   "t": "An independent commission with lay members picks judges there, under a law of 2005.",
+   "k": "What was struck down",
+   "h": "Verdict, 16 October 2015",
+   "t": "By 4 to 1, the 99th Amendment and the Act fell for harming judicial independence.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "New commission, judges in majority",
-   "t": "Design a commission in which judges have the majority and no one has a veto.",
+   "k": "Reasons to praise",
+   "h": "Veto by outsiders",
+   "t": "Two eminent persons could defeat the view of all three judges, and no qualification was laid down for them.",
    "s": [
     [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons to praise",
+   "h": "Minister as party",
+   "t": "The government is the largest litigant. A judge may feel bound to return a favour (“reciprocity”).",
+   "s": [
+    [
+     "NJAC judgment, 16 October 2015",
+     "https://api.sci.gov.in/jonew/judis/43070.pdf"
+    ],
+    [
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons to criticise",
+   "h": "Dissent of Justice Chelameswar",
+   "t": "He called the Collegium’s working “absolutely opaque and inaccessible”.",
+   "s": [
+    [
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons to criticise",
+   "h": "Judges’ own admission",
+   "t": "Justice Kurian Joseph said the Collegium needs a “glasnost” and a “perestroika”.",
+   "s": [
+    [
+     "NJAC judgment, 16 October 2015",
+     "https://api.sci.gov.in/jonew/judis/43070.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Reasons to criticise",
+   "h": "Elected will",
+   "t": "Both Houses and over half the States had approved it. The Court could have read it down instead (our reading).",
+   "s": [
+    [
+     "NJAC judgment, 16 October 2015",
+     "https://api.sci.gov.in/jonew/judis/43070.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Constituent Assembly",
+   "h": "Ambedkar, 24 May 1949",
+   "t": "To give the Chief Justice “practically a veto” over appointments is “a dangerous proposition”.",
+   "s": [
+    [
+     "Constituent Assembly, 24 May 1949",
+     "https://www.constitutionofindia.net/debates/24-may-1949/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Permanent secretariat",
-   "t": "Give the collegium staff to keep records and assess candidates on stated criteria.",
+   "h": "A commission with judges in majority",
+   "t": "Parliament may try again, with defined members and no veto for outsiders (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Written criteria",
+   "t": "Publish the marks or factors used for each name (our suggestion).",
+   "s": [
+    [
+     "NJAC judgment, 16 October 2015",
+     "https://api.sci.gov.in/jonew/judis/43070.pdf"
     ]
    ]
   }

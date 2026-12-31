@@ -1191,194 +1191,228 @@
  ],
  "cse-mains-2020-gs2-04": [
   {
-   "k": "data",
-   "h": "Common base",
-   "t": "Both follow common law, precedent, rule of law, and review of executive action.",
+   "k": "Convergence",
+   "h": "Separate top court",
+   "t": "The UK took its highest judges out of the House of Lords. Its Supreme Court opened in October 2009 under a 2005 Act.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "Constitutional Reform Act 2005, explanatory notes",
+     "https://www.legislation.gov.uk/ukpga/2005/4/notes/division/2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Coming closer: UK",
-   "t": "In 2019 all 11 judges of the UK Supreme Court cancelled the Prime Minister’s suspension of Parliament. Until then many had seen this as a political question.",
+   "k": "Convergence",
+   "h": "Bolder review",
+   "t": "24 September 2019: 11 judges held that advice to suspend Parliament was unlawful and of no effect. Bommai had tested a like use of power in 1994.",
    "s": [
     [
-     "UK Supreme Court: Miller and Cherry, 2019",
-     "https://mta-sts.supremecourt.uk/cases/docs/uksc-2019-0192-summary.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Coming closer: separation",
-   "t": "The Constitutional Reform Act, 2005 took the top court out of the House of Lords and set up an independent appointments commission.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Moving apart: power over law",
-   "t": "UK courts cannot strike down an Act of Parliament. Indian courts can, and can even review amendments.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Moving apart: appointments",
-   "t": "The UK uses a commission with lay members. India struck down its own commission in 2015 and kept the collegium.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "UK Supreme Court, Miller summary, 2019",
+     "https://supremecourt.uk/uploads/R_on_the_application_of_Miller_App_v_The_Prime_Minister_Resp_PS_5bceabae20.pdf"
     ],
     [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+     "S.R. Bommai judgment, 1994",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Moving apart: public interest cases",
-   "t": "India allows any citizen to file for others, and courts give continuing orders. The UK is far more cautious.",
+   "k": "Convergence",
+   "h": "Shared tools",
+   "t": "Proportionality, legitimate expectation and open justice are used in both (standard text).",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "UK Supreme Court, Miller summary, 2019",
+     "https://supremecourt.uk/uploads/R_on_the_application_of_Miller_App_v_The_Prime_Minister_Resp_PS_5bceabae20.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Divergence",
+   "h": "Power over laws",
+   "t": "India’s Court can strike down even an amendment. The UK court cannot cancel an Act of Parliament.",
+   "s": [
+    [
+     "Kesavananda Bharati judgment, 1973",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/1.pdf"
+    ],
+    [
+     "Constitutional Reform Act 2005, explanatory notes",
+     "https://www.legislation.gov.uk/ukpga/2005/4/notes/division/2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Divergence",
+   "h": "Choosing judges",
+   "t": "UK: an independent Judicial Appointments Commission since 2006. India: Collegium, after the commission was struck down in 2015.",
+   "s": [
+    [
+     "Constitutional Reform Act 2005, explanatory notes",
+     "https://www.legislation.gov.uk/ukpga/2005/4/notes/division/2"
+    ],
+    [
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Divergence",
+   "h": "Public interest cases",
+   "t": "India lets any citizen write a letter to the Court. The UK keeps a tighter rule on who can sue (standard text).",
+   "s": [
+    [
+     "Balwant Singh Chaufal judgment, 2010",
+     "https://indiankanoon.org/doc/161999/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Divergence",
+   "h": "Women at the top",
+   "t": "30% of judges at High Court level and above in the UK, about 14% in India’s High Courts.",
+   "s": [
+    [
+     "UK judicial diversity statistics, 2026",
+     "https://www.gov.uk/government/statistics/diversity-of-the-judiciary-2026-statistics/diversity-of-the-judiciary-legal-professions-new-appointments-and-current-post-holders-2026-statistics"
+    ],
+    [
+     "PIB on women judges, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224358&reg=3&lang=1"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Structure",
-   "t": "India has one chain of courts. England and Wales, Scotland, and Northern Ireland have separate systems.",
+   "k": "way",
+   "h": "What each can learn",
+   "t": "India can take the UK’s open advertisement and selection criteria for judges (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-2"
+     "Constitutional Reform Act 2005, explanatory notes",
+     "https://www.legislation.gov.uk/ukpga/2005/4/notes/division/2"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-12": [
   {
-   "k": "judgement",
-   "h": "Vishaka, 1997",
-   "t": "The Court made rules on workplace harassment “until Parliament makes a law”. Parliament did so in 2013, so the gap was filled and not taken over.",
+   "k": "Why it looks wrong",
+   "h": "Lawmaking is not the court’s work",
+   "t": "Judges cannot be voted out, and hear only the parties before them (our reading).",
    "s": [
     [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
-    ],
-    [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why such petitions come",
-   "t": "Articles 32 and 226 give a right to go to court when the executive fails to protect rights. Article 39A asks for equal access to justice.",
+   "k": "Why it looks wrong",
+   "h": "But separation is not absolute here",
+   "t": "The Constituent Assembly refused “complete separation of powers” in December 1948.",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Hussainara Khatoon, 1979",
-   "t": "A petition on forgotten undertrials led to the release of over 40,000 prisoners.",
-   "s": [
-    [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "When it went too far",
-   "t": "The 2017 order against liquor shops within 500 metres of highways was criticised for making policy without evidence.",
-   "s": [
-    [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Self-restraint",
-   "t": "In 2007 the Supreme Court reminded judges to know their limits and not try to run the government. In Balwant Singh Chaufal (2010) it set rules to stop misuse.",
-   "s": [
-    [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
-    ],
-    [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Latest debate",
-   "t": "In 2026 the Union asked the Court to rethink such petitions because of “agenda-driven” cases.",
-   "s": [
-    [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "Constituent Assembly, 10 December 1948",
+     "https://www.constitutionofindia.net/debates/10-dec-1948/"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Sunset for guidelines",
-   "t": "Give court-made rules an end date and send them to the legislature for a proper law.",
+   "k": "Why such petitions are still justified",
+   "h": "Power in the text",
+   "t": "Article 142 lets the Court do “complete justice”, and Article 141 makes its ruling law for all.",
    "s": [
     [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
+     "Text of Article 142",
+     "https://www.constitutionofindia.net/articles/article-142-enforcement-of-decrees-and-orders-of-supreme-court-and-orders-as-to-discovery-etc/"
+    ],
+    [
+     "Text of Article 141",
+     "https://www.constitutionofindia.net/articles/article-141-law-declared-by-supreme-court-to-be-binding-on-all-courts/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why such petitions are still justified",
+   "h": "Gap in law",
+   "t": "Vishaka rules on harassment, 1997, held the field till the Act of 2013.",
+   "s": [
+    [
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why such petitions are still justified",
+   "h": "Failure to act",
+   "t": "Prakash Singh, 2006, gave directions on police posts and tenure when reports lay unused for 25 years.",
+   "s": [
+    [
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why such petitions are still justified",
+   "h": "Those who cannot come",
+   "t": "Bonded workers, prisoners and pavement dwellers were first heard through public interest cases (standard text).",
+   "s": [
+    [
+     "Balwant Singh Chaufal judgment, 2010",
+     "https://indiankanoon.org/doc/161999/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits the Court has set itself",
+   "h": "Chaufal, 2010",
+   "t": "It laid down rules to check who files and why, and to punish petitions filed for private gain or publicity.",
+   "s": [
+    [
+     "Balwant Singh Chaufal judgment, 2010",
+     "https://indiankanoon.org/doc/161999/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Weak point",
+   "h": "Orders not obeyed",
+   "t": "Many States have still not carried out Prakash Singh in full. A guideline cannot replace political will (our reading).",
+   "s": [
+    [
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Expert input first",
-   "t": "Hear the ministry and domain experts before giving any order that costs public money.",
+   "h": "Ask before ordering",
+   "t": "Give the government a date to frame its own rules first, and step in only if it fails (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs2-03": [

@@ -1390,207 +1390,260 @@
  ],
  "cse-mains-2024-gs2-02": [
   {
-   "k": "data",
+   "k": "Explain and distinguish",
+   "h": "Law",
+   "t": "Lok Adalat: Legal Services Authorities Act, 1987. Arbitration: 1996 Act, based on an agreement between the parties.",
+   "s": [
+    [
+     "PIB on legal aid, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238788&reg=48&lang=2"
+    ],
+    [
+     "PRS on the Arbitration Bill, 2015",
+     "https://prsindia.org/billtrack/the-arbitration-and-conciliation-amendment-bill-2015"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Explain and distinguish",
+   "h": "How it ends",
+   "t": "Lok Adalat only settles by consent. An arbitrator decides, even if one side disagrees.",
+   "s": [
+    [
+     "PIB on legal aid, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238788&reg=48&lang=2"
+    ],
+    [
+     "PRS on the Arbitration Bill, 2015",
+     "https://prsindia.org/billtrack/the-arbitration-and-conciliation-amendment-bill-2015"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Explain and distinguish",
+   "h": "Finality",
+   "t": "A Lok Adalat award has no appeal. An arbitral award can be challenged on narrow grounds such as fraud or public policy (standard text).",
+   "s": [
+    [
+     "PRS on the Arbitration Bill, 2015",
+     "https://prsindia.org/billtrack/the-arbitration-and-conciliation-amendment-bill-2015"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Explain and distinguish",
+   "h": "Cost and time",
+   "t": "Lok Adalat is free, and court fee is returned. Arbitration has fees and a 12-month limit.",
+   "s": [
+    [
+     "PRS on the Arbitration Bill, 2015",
+     "https://prsindia.org/billtrack/the-arbitration-and-conciliation-amendment-bill-2015"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Explain and distinguish",
+   "h": "Who uses it",
+   "t": "Traffic fines, bank loans and family matters in one. Contracts and trade in the other (our reading).",
+   "s": [
+    [
+     "PIB on legal aid, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238788&reg=48&lang=2"
+    ]
+   ]
+  },
+  {
+   "k": "Civil and criminal",
    "h": "Lok Adalat",
-   "t": "A forum under the Legal Services Authorities Act, 1987. It works by settlement, has no court fee, and its award is final like a court decree.",
+   "t": "Civil cases, and criminal cases that the law allows to be settled (compoundable). Never serious crimes.",
    "s": [
     [
-     "Drishti IAS: Legal aid in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legal-aid-in-india"
-    ],
-    [
-     "Drishti IAS: Mains 2024 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
+     "PIB on legal aid, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238788&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Arbitration tribunal",
-   "t": "Private judges chosen by the parties under the 1996 Act. They hear evidence and decide, with a time limit of 12 months and six more if both agree.",
+   "k": "Civil and criminal",
+   "h": "Permanent Lok Adalat",
+   "t": "For public services like transport and power. It can also decide on merit if talks fail (Section 22C) (standard text).",
    "s": [
     [
-     "Drishti IAS: Arbitration in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/arbitration-in-india"
+     "PIB on legal aid, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238788&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Kind of cases",
-   "t": "Lok Adalats take civil cases and criminal cases that the law allows to be settled. Arbitration takes only civil and commercial disputes, and no criminal case.",
+   "k": "Civil and criminal",
+   "h": "Arbitration",
+   "t": "Only civil and commercial disputes. Crime, marriage and insolvency cannot go to it (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
+     "PRS on the Arbitration Bill, 2015",
+     "https://prsindia.org/billtrack/the-arbitration-and-conciliation-amendment-bill-2015"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Data",
    "h": "Scale",
-   "t": "Over 23.5 crore cases were settled in Lok Adalats from 2022-23 to 2024-25, including those settled before reaching a court.",
+   "t": "14.84 crore matters were settled in National Lok Adalats in 2025.",
    "s": [
     [
-     "Drishti IAS: Legal aid in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legal-aid-in-india"
+     "PIB on legal aid, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238788&reg=48&lang=2"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Key difference",
-   "t": "A Lok Adalat needs both sides to agree on the result. An arbitrator can decide against one side.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2024 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/general-studies-paper-2-2024"
-    ],
-    [
-     "Drishti IAS: Arbitration in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/arbitration-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Weak link",
-   "t": "The Arbitration Council of India, created by law in 2019 to grade institutions, had still not been set up years later.",
-   "s": [
-    [
-     "Drishti IAS: Arbitration Council of India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/arbitration-council-of-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Check fairness of settlements",
-   "t": "Audit a sample of Lok Adalat awards, so that poor parties are not pushed to accept too little.",
-   "s": [
-    [
-     "Drishti IAS: Legal aid in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/legal-aid-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Set up the Council",
-   "t": "Constitute the Arbitration Council and grade arbitral institutions by speed and cost.",
-   "s": [
-    [
-     "Drishti IAS: Arbitration Council of India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/arbitration-council-of-india"
-    ]
-   ]
   }
  ],
  "cse-mains-2024-gs2-14": [
   {
-   "k": "judgement",
-   "h": "Beginning",
-   "t": "Justices Krishna Iyer and Bhagwati relaxed the rule on who can file. In Hussainara Khatoon (1979) news reports led to the release of over 40,000 undertrials.",
+   "k": "Reasons for growth",
+   "h": "Rule on who can sue was relaxed",
+   "t": "S.P. Gupta, 1981: any person acting in good faith can come for those who cannot (standard text).",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "Balwant Singh Chaufal judgment, 2010",
+     "https://indiankanoon.org/doc/161999/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Reasons for growth",
-   "t": "Articles 32 and 226 give direct access, Article 39A asks for equal justice, and letters were treated as petitions, as in Sheela Barse (1983).",
+   "k": "Reasons for growth",
+   "h": "Three phases",
+   "t": "The Court itself lists them: rights of the poor in the 1970s-80s, then environment, then honesty in public life.",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
-    ],
-    [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
+     "Balwant Singh Chaufal judgment, 2010",
+     "https://indiankanoon.org/doc/161999/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Filling gaps in law",
-   "t": "Vishaka (1997) laid down rules on workplace harassment that worked as law until the Act of 2013.",
+   "k": "Reasons for growth",
+   "h": "After the Emergency",
+   "t": "Judges wanted to win back trust lost in 1976, and the press brought prison and labour stories to them (our reading).",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "Balwant Singh Chaufal judgment, 2010",
+     "https://indiankanoon.org/doc/161999/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Why it is called most powerful",
-   "t": "It can review constitutional amendments under the basic structure rule, and struck down the NJAC in 2015.",
+   "k": "Reasons for growth",
+   "h": "Weak executive",
+   "t": "People went to court when the police, pollution boards or cities did not act (our reading).",
    "s": [
     [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
-    ],
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "For the claim of “most powerful”",
+   "h": "Can cancel an amendment",
+   "t": "The 99th was struck down in 2015. The US Supreme Court has no such power (our reading).",
+   "s": [
     [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
+     "NJAC judgment, 16 October 2015",
+     "https://api.sci.gov.in/jonew/judis/43070.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Limits it accepts",
-   "t": "In the Narmada case (2000) it let the dam go ahead. In Balwant Singh Chaufal (2010) it set rules against misuse.",
+   "k": "For the claim of “most powerful”",
+   "h": "Chooses its own members",
+   "t": "Through the Collegium.",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Seen as overreach",
-   "t": "The 2017 ban on liquor sale within 500 metres of highways was criticised as policy-making.",
+   "k": "For the claim of “most powerful”",
+   "h": "Complete justice",
+   "t": "Article 142 lets it pass any order needed in a case.",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "Text of Article 142",
+     "https://www.constitutionofindia.net/articles/article-142-enforcement-of-decrees-and-orders-of-supreme-court-and-orders-as-to-discovery-etc/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Against it",
+   "h": "No sword or purse",
+   "t": "Prakash Singh’s police directions of 2006 are not fully followed (our reading).",
+   "s": [
+    [
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Against it",
+   "h": "Parliament can respond",
+   "t": "It re-made the tribunal law in 2021 with clauses struck down before. The Court had to act again in 2025.",
+   "s": [
+    [
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Against it",
+   "h": "Load",
+   "t": "One court that hears both a parking dispute and the Constitution has less time for the second (our reading).",
+   "s": [
+    [
+     "Balwant Singh Chaufal judgment, 2010",
+     "https://indiankanoon.org/doc/161999/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Screen at the start",
-   "t": "Set up a cell in each High Court to check who is behind a petition before it is listed.",
+   "h": "Filter at the door",
+   "t": "Apply the 2010 Chaufal rules strictly, with costs for petitions of publicity.",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "Balwant Singh Chaufal judgment, 2010",
+     "https://indiankanoon.org/doc/161999/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Follow up its own orders",
-   "t": "Fix an end date for each continuing case and hand monitoring back to the regulator.",
+   "h": "High Courts first",
+   "t": "Send local matters to High Courts under Article 226 (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "Text of Article 226",
+     "https://www.constitutionofindia.net/articles/article-226-power-of-high-courts-to-issue-certain-writs/"
     ]
    ]
   }

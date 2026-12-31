@@ -1641,104 +1641,123 @@
  ],
  "cse-mains-2014-gs2-01": [
   {
-   "k": "judgement",
-   "h": "Kesavananda Bharati, 1973",
-   "t": "Parliament can amend the Constitution but not destroy its basic structure. This kept elections, rights and review out of reach of a passing majority.",
+   "k": "Where it deepened democracy",
+   "h": "Guarding the base",
+   "t": "Kesavananda, 1973, stopped a majority in Parliament from rewriting the Constitution’s core. Minerva Mills, 1980, applied it.",
    "s": [
     [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
+     "Kesavananda Bharati judgment, 1973",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/1.pdf"
+    ],
+    [
+     "Minerva Mills judgment, 1980",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/3.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
+   "k": "Where it deepened democracy",
+   "h": "Rights of the person",
+   "t": "Maneka Gandhi, 1978: a law on liberty must be “right and just and fair”.",
+   "s": [
+    [
+     "Maneka Gandhi judgment, 1978",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/2.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it deepened democracy",
    "h": "Free elections",
-   "t": "Indira Gandhi v. Raj Narain (1975) made free and fair elections part of the basic structure.",
+   "t": "Voters got the right to know criminal records and assets of candidates in 2002, and NOTA in 2013 (standard text).",
    "s": [
     [
-     "Drishti IAS: Independence of the Election Commission",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/independence-of-the-election-commission-of-india"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Voice to the weak",
-   "t": "Hussainara Khatoon (1979) gave a right to speedy trial, and over 40,000 undertrials were released.",
+   "k": "Where it deepened democracy",
+   "h": "Filling a gap",
+   "t": "Vishaka, 1997, gave rules on sexual harassment at work, 16 years before Parliament’s Act of 2013.",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Equality at work",
-   "t": "Vishaka (1997) protected women from harassment 16 years before Parliament made a law.",
+   "k": "Where it deepened democracy",
+   "h": "State governments",
+   "t": "Bommai, 1994, ended the easy use of President’s Rule.",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Cost of going too far",
-   "t": "The highway liquor ban and the order to play the anthem in cinema halls were criticised as policy made by judges.",
-   "s": [
-    [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
-    ],
-    [
-     "Drishti IAS: Activism and separation of powers",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2024/the-principle-of-separation-of-powers-among-the-different-organs-of-the-government/print"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Its own house",
-   "t": "It asks others to be open, yet collegium resolutions often come without reasons, and High Courts have 33% of posts vacant.",
-   "s": [
-    [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
-    ],
-    [
-     "Drishti IAS: India Justice Report 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-justice-report-2025"
+     "S.R. Bommai judgment, 1994",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Activism for rights, restraint on policy",
-   "t": "Step in where rights or elections are at stake, and leave economic and policy choices to the elected.",
+   "k": "Where it strained democracy",
+   "h": "Law from the bench",
+   "t": "The Court has fixed dates for laws, as when it asked for a street vending law by June 2011.",
    "s": [
     [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it strained democracy",
+   "h": "Unelected and hard to question",
+   "t": "Orders on liquor near highways or cricket bodies moved into policy (our reading).",
+   "s": [
+    [
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "Where it strained democracy",
+   "h": "Its own house",
+   "t": "Pendency and closed selection of judges weaken its moral claim (our reading).",
+   "s": [
+    [
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Test to use in the answer",
+   "h": "Open the door or run the house",
+   "t": "Activism helps when it lets people into democracy. It hurts when it takes the seat of the elected (our reading).",
+   "s": [
+    [
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Clear own arrears",
-   "t": "Limit special leave petitions, so that the Supreme Court has time for constitutional cases.",
+   "h": "Guidelines with an end date",
+   "t": "Court-made rules should lapse when a law comes, or in a fixed time (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Ordinance-created judges’ posts, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ordinance-created-supreme-court-posts-and-judicial-independence"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ]
   }

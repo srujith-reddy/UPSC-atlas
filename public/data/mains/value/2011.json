@@ -626,110 +626,123 @@
  ],
  "cse-mains-2011-gs1-04c": [
   {
-   "k": "case",
-   "h": "First Green Bench, 1996",
-   "t": "In April 1996 the Supreme Court asked the Calcutta High Court to set up a bench for environment cases, sitting once a week.",
+   "k": "How it grew",
+   "h": "Idea",
+   "t": "A bench of a High Court that sits on fixed days only for environment cases.",
    "s": [
     [
-     "India Environment Portal: Green benches",
-     "https://indiaenvironmentportal.org.in/articles/green-benches"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Second bench, Madras",
-   "t": "In September 1996, in the Tamil Nadu tanneries case, it asked the Madras High Court to do the same.",
+   "k": "How it grew",
+   "h": "Vellore Citizens, 28 August 1996",
+   "t": "In the Tamil Nadu tanneries case the Supreme Court asked the Madras High Court to set up a “Green Bench”.",
    "s": [
     [
-     "India Environment Portal: Green benches",
-     "https://indiaenvironmentportal.org.in/articles/green-benches"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Law behind it",
-   "t": "From the Dehradun quarries case (1985) and M.C. Mehta (1986) the Court had read a clean environment into Article 21, and such cases grew fast.",
+   "k": "How it grew",
+   "h": "Others followed",
+   "t": "It noted that Calcutta, Madhya Pradesh and some other High Courts already had one.",
    "s": [
     [
-     "Drishti IAS: Right to a healthy environment",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/right-to-a-clean-and-healthy-environment"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Next step",
-   "t": "The National Green Tribunal Act, 2010 set up a special body with expert members. Appeals and big forest cases still reach the Supreme Court.",
+   "k": "How it grew",
+   "h": "Next stage",
+   "t": "The Court had asked for special environment courts since the 1980s. This led to the National Green Tribunal Act, 2010 (standard text).",
    "s": [
     [
-     "Drishti IAS: Quasi-judicial bodies",
-     "https://www.drishtiias.com/to-the-points/Paper2/quasi-judicial-body"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Still useful",
-   "t": "Special benches on environment, health and education are suggested even now, citing the Calcutta example.",
+   "k": "What it left behind",
+   "h": "Principles",
+   "t": "Precaution and “polluter pays” were made part of Indian law in the same 1996 judgment.",
    "s": [
     [
-     "Drishti IAS: Recalibrating public interest litigation",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recalibrating-public-interest-litigation"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What it left behind",
+   "h": "Today",
+   "t": "The Tribunal received 4,778 cases and settled 3,983 in the year to November 2026. 6,250 are pending.",
+   "s": [
+    [
+     "National Green Tribunal, case data",
+     "https://www.greentribunal.gov.in/bench-wise-institution-disposal-and-pendency-cases-ngt-principal-bench-and-all-zonal-benches"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs1-07d": [
   {
-   "k": "data",
-   "h": "What it does",
-   "t": "It sets up special courts to try public servants for wealth beyond known income, and allows property to be taken over even before the trial ends.",
+   "k": "The law",
+   "h": "Aim",
+   "t": "Speedy trial of public servants with wealth beyond known income, by special courts set up with the High Court’s consent.",
    "s": [
     [
-     "LiveLaw: Bihar and Orissa Special Courts Acts upheld",
-     "https://www.livelaw.in/sc-upholds-the-vires-of-bihar-and-orissa-spl-courts-act-including-provisions-for-confiscation-of-assets-amassed-by-public-servants-read-jt"
+     "Bihar Special Courts Act, 2009",
+     "https://prsindia.org/files/bills_acts/acts_states/bihar/2010/2010Bihar5.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Safeguard",
-   "t": "An officer who is a Sessions or Additional Sessions Judge decides on taking over property. Appeal lies to the High Court, and property goes back on acquittal.",
+   "k": "The law",
+   "h": "What is special",
+   "t": "Property can be taken by the State during the trial, and is returned with interest if the person is cleared (standard text).",
    "s": [
     [
-     "LiveLaw: Bihar and Orissa Special Courts Acts upheld",
-     "https://www.livelaw.in/sc-upholds-the-vires-of-bihar-and-orissa-spl-courts-act-including-provisions-for-confiscation-of-assets-amassed-by-public-servants-read-jt"
+     "Bihar Special Courts Act, 2009",
+     "https://prsindia.org/files/bills_acts/acts_states/bihar/2010/2010Bihar5.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Why it was in the news",
-   "t": "Bihar used it to take over the Patna houses of senior officials facing corruption charges, even before the trials ended. One of them became a school for poor children.",
+   "k": "Why in the news",
+   "h": "2011",
+   "t": "A seized house of a suspended IAS officer in Patna was turned into a government school (standard text).",
    "s": [
     [
-     "BW Businessworld: How Bihar and Odisha fight corruption",
-     "https://businessworld.in/article/how-bihar-and-odisha-fight-corruption-89343"
+     "Bihar Special Courts Act, 2009",
+     "https://prsindia.org/files/bills_acts/acts_states/bihar/2010/2010Bihar5.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Upheld in 2015",
-   "t": "The Supreme Court held that the takeover rules do not break Articles 14, 20(1) or 21. It struck down only a rule on summary procedure.",
+   "k": "Why in the news",
+   "h": "Later",
+   "t": "The Supreme Court upheld the Bihar and Odisha laws in December 2015.",
    "s": [
     [
-     "LiveLaw: Bihar and Orissa Special Courts Acts upheld",
-     "https://www.livelaw.in/sc-upholds-the-vires-of-bihar-and-orissa-spl-courts-act-including-provisions-for-confiscation-of-assets-amassed-by-public-servants-read-jt"
+     "Supreme Court judgment on the Bihar and Odisha laws, 2015",
+     "https://api.sci.gov.in/jonew/bosir/orderpdf/2383018.pdf"
     ]
    ],
    "top": 1

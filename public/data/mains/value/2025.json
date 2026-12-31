@@ -1641,96 +1641,137 @@
  ],
  "cse-mains-2025-gs2-13": [
   {
-   "k": "judgement",
-   "h": "Three Judges Cases",
-   "t": "In 1981 the executive had the last word. In 1993 “consultation” came to mean concurrence. In 1998 the collegium became the Chief Justice and four senior-most judges.",
+   "k": "Evolution",
+   "h": "First Judges Case, 1981",
+   "t": "“Consultation” with the Chief Justice does not mean agreement. The government had the last word.",
    "s": [
     [
-     "Drishti IAS: Collegium system",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/collegium-system-of-judicial-appointments-in-india"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "NJAC case, 2015",
-   "t": "By 4 to 1 the Court struck down the 99th Amendment, since a say for the executive would harm judicial independence.",
+   "k": "Evolution",
+   "h": "Second Judges Case, 1993",
+   "t": "The Court reversed this and gave primacy to the Chief Justice with two senior judges.",
    "s": [
     [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Weak point: diversity",
-   "t": "Upper castes made up 79% of High Court judges appointed from 2018 to 2022.",
+   "k": "Evolution",
+   "h": "Third Judges Case, 1998",
+   "t": "Collegium widened to the Chief Justice and four senior judges for the Supreme Court.",
    "s": [
     [
-     "Drishti IAS: Collegium system",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/collegium-system-of-judicial-appointments-in-india"
+     "PRS, Parliament and the Judiciary",
+     "https://prsindia.org/files/parliament/discussion_papers/Parliament%20and%20Judiciary.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Weak point: openness",
-   "t": "In December 2026 two judges were raised to the Supreme Court without detailed reasons in the published resolution, which restarted the debate.",
+   "k": "Evolution",
+   "h": "NJAC, 2015",
+   "t": "The commission was struck down by 4 to 1. In 2017 the Collegium began to put its decisions online.",
    "s": [
     [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "US system",
-   "t": "The President names a judge and the Senate confirms after public hearings. The process is open and has a popular base, but it is highly political, and judges serve for life.",
+   "k": "India: for and against",
+   "h": "Advantage",
+   "t": "Keeps the government, the largest litigant, from choosing its judge.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Why independence matters",
-   "t": "In 1973 and 1977 the government passed over senior judges for Chief Justice, one of them after a dissent in the Emergency case.",
+   "k": "India: for and against",
+   "h": "Disadvantage",
+   "t": "A dissenting judge called it “absolutely opaque”. Only one of 33 judges was a woman in February 2026.",
    "s": [
     [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
+    ],
+    [
+     "PIB on women judges, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2224358&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "USA: for and against",
+   "h": "Advantage",
+   "t": "The President nominates and the Senate confirms after open hearings. Voters know the nominee’s views (standard text).",
+   "s": [
+    [
+     "US Constitution Annotated, Article II",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "USA: for and against",
+   "h": "Disadvantage",
+   "t": "Posts are for life, so each vacancy becomes a party fight. In 2016 a nominee got no hearing for months (standard text).",
+   "s": [
+    [
+     "US Constitution Annotated, Article II",
+     "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-1/scope-of-the-pardon-power"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Constituent Assembly",
+   "h": "Both models were weighed",
+   "t": "24 May 1949: Ambedkar wanted neither a purely executive choice, nor a Senate-type vote, nor a veto for the Chief Justice.",
+   "s": [
+    [
+     "Constituent Assembly, 24 May 1949",
+     "https://www.constitutionofindia.net/debates/24-may-1949/"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Publish criteria and reasons",
-   "t": "State the qualities looked for and give short reasons for each choice and each rejection.",
+   "h": "Take the best of each",
+   "t": "Keep judges in the lead, but publish the shortlist, the criteria and the reasons (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
+     "Supreme Court Observer on the NJAC case",
+     "https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Deadline for government",
-   "t": "Notify names within 90 days, as a private member’s bill has proposed.",
+   "h": "Permanent secretariat",
+   "t": "Give the Collegium its own research staff and a yearly plan of vacancies (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Private member’s bill on judicial diversity",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/private-members-bill-on-judicial-diversity"
+     "NJAC judgment, 16 October 2015",
+     "https://api.sci.gov.in/jonew/judis/43070.pdf"
     ]
    ]
   }

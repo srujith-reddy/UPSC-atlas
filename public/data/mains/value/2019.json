@@ -1525,102 +1525,123 @@
  ],
  "cse-mains-2019-gs2-01": [
   {
-   "k": "data",
-   "h": "Overlap by design",
-   "t": "Ministers are members of Parliament (Article 75), the President can issue ordinances (Article 123), and Parliament can remove judges (Article 124).",
+   "k": "Constituent Assembly",
+   "h": "Strict separation was refused",
+   "t": "10 December 1948: K.T. Shah moved Article 40-A for “complete separation of powers”. It was not accepted.",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-2"
+     "Constituent Assembly, 10 December 1948",
+     "https://www.constitutionofindia.net/debates/10-dec-1948/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Constituent Assembly",
+   "h": "Why",
+   "t": "A member replied that it is better to have “a harmonious governmental structure” than “a conflicting trinity”.",
+   "s": [
+    [
+     "Constituent Assembly, 10 December 1948",
+     "https://www.constitutionofindia.net/debates/10-dec-1948/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof that separation is not strict",
+   "h": "Ministers sit in the House",
+   "t": "Article 75(3) makes them answerable to Lok Sabha.",
+   "s": [
+    [
+     "Text of Article 75",
+     "https://www.constitutionofindia.net/articles/article-75-other-provisions-as-to-ministers/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof that separation is not strict",
+   "h": "Executive makes law",
+   "t": "Ordinances under Article 123.",
+   "s": [
+    [
+     "Text of Article 123",
+     "https://www.constitutionofindia.net/articles/article-123-power-of-president-to-promulgate-ordinances-during-recess-of-parliament/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof that separation is not strict",
+   "h": "House acts as judge",
+   "t": "It punishes breach of privilege, and can remove a judge by address.",
+   "s": [
+    [
+     "Text of Article 105",
+     "https://www.constitutionofindia.net/articles/article-105-powers-privileges-etc-of-the-houses-of-parliament-and-of-the-members-and-committees-thereof/"
     ],
     [
-     "Drishti IAS: Judicial independence and accountability",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/judicial-independence-and-accountability"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Separation where it matters",
-   "t": "Article 50 separates the judiciary from the executive. Article 121 bars debate on judges’ conduct, and Article 122 bars courts from questioning House procedure.",
-   "s": [
-    [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
-    ],
-    [
-     "Drishti IAS: Judicial independence and accountability",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/judicial-independence-and-accountability"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Kesavananda Bharati, 1973",
-   "t": "Separation of powers was listed as a basic feature. Later cases protected review by courts as another.",
-   "s": [
-    [
-     "Drishti IAS: Repromulgation of ordinances",
-     "https://www.drishtiias.com/daily-news-editorials/repromulgation-of-ordinances"
-    ],
-    [
-     "Drishti IAS: Judicial activism, restraint and overreach",
-     "https://www.drishtiias.com/to-the-points/Paper2/judicial-activism-restraint-overreach"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Check on the executive",
-   "t": "Krishna Kumar Singh (2017): an ordinance is not a second way to make law.",
-   "s": [
-    [
-     "Drishti IAS: Ordinance-created judges’ posts, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ordinance-created-supreme-court-posts-and-judicial-independence"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Check by courts on Parliament",
-   "t": "In 2015 the NJAC amendment was struck down. In 2025 parts of the tribunal law went the same way.",
-   "s": [
-    [
-     "Drishti IAS: Reforming the collegium, December 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-collegium-system"
-    ],
-    [
-     "Drishti IAS: Supreme Court on the 2021 tribunal law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-struck-down-key-provisions-of-the-tribunal-reforms-act-2021"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Check by Parliament on the executive",
-   "t": "Questions, committees, the no-confidence motion and CAG reports. This check is weak now: in the 2026 Monsoon Session Question Hour ran for nine minutes.",
-   "s": [
-    [
-     "Drishti IAS: Disruption and accountability, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/parliamentary-disruptions-and-democratic-accountability"
+     "Text of Article 124",
+     "https://www.constitutionofindia.net/articles/article-124-establishment-and-constitution-of-supreme-court/"
     ]
    ]
   },
   {
-   "k": "way",
-   "h": "Respect both ways",
-   "t": "Parliament should cure the defect before re-passing a struck-down law, and courts should leave policy choices alone.",
+   "k": "Checks and balances in action",
+   "h": "Court on Parliament",
+   "t": "The 99th Amendment was struck down in 2015, and parts of the tribunal law in 2025.",
    "s": [
     [
-     "Drishti IAS: Supreme Court on the 2021 tribunal law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-struck-down-key-provisions-of-the-tribunal-reforms-act-2021"
+     "NJAC judgment, 16 October 2015",
+     "https://api.sci.gov.in/jonew/judis/43070.pdf"
+    ],
+    [
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Checks and balances in action",
+   "h": "Parliament on Court",
+   "t": "The 1st, 24th and 103rd Amendments changed the law after or against court rulings (our reading).",
+   "s": [
+    [
+     "Text of Article 368",
+     "https://www.constitutionofindia.net/articles/article-368-power-of-parliament-to-amend-the-constitution-and-procedure-therefor/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Checks and balances in action",
+   "h": "Court on executive",
+   "t": "Bommai, 1994, opened President’s Rule to review.",
+   "s": [
+    [
+     "S.R. Bommai judgment, 1994",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/8.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limit that still holds",
+   "h": "Core functions are separate",
+   "t": "Article 50 asks to separate the judiciary from the executive. Kesavananda put separation of powers in the basic structure.",
+   "s": [
+    [
+     "Text of Article 50",
+     "https://www.constitutionofindia.net/articles/article-50-separation-of-judiciary-from-executive/"
+    ],
+    [
+     "Kesavananda Bharati judgment, 1973",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/1.pdf"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2019-gs2-05": [

@@ -1491,88 +1491,120 @@
  ],
  "cse-mains-2016-gs2-06": [
   {
-   "k": "judgement",
-   "h": "What Coelho held, 2007",
-   "t": "Nine judges held that laws put in the Ninth Schedule after 24 April 1973 can be tested against Articles 14, 19 and 21 and the basic structure.",
+   "k": "What was held",
+   "h": "Date and bench",
+   "t": "I.R. Coelho v. State of Tamil Nadu, 11 January 2007, by nine judges.",
    "s": [
     [
-     "Drishti IAS: Ninth Schedule",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ninth-schedule-of-constitution"
-    ],
-    [
-     "Drishti IAS: Mains 2016 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-2-2016"
+     "I.R. Coelho judgment, 2007",
+     "https://indiankanoon.org/doc/1906027/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Background",
-   "t": "The First Amendment (1951) created the Schedule through Article 31B to save land reform laws from court cases. It grew from 13 laws to 284.",
+   "k": "What was held",
+   "h": "Ruling",
+   "t": "Laws put in the Ninth Schedule on or after 24 April 1973 can be tested against the basic structure, read with Articles 14, 19 and 21.",
    "s": [
     [
-     "Drishti IAS: Ninth Schedule",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ninth-schedule-of-constitution"
+     "I.R. Coelho judgment, 2007",
+     "https://indiankanoon.org/doc/1906027/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Waman Rao, 1981",
-   "t": "The Court first drew the line at 24 April 1973, the date of the Kesavananda ruling. Coelho made the test clear.",
+   "k": "What was held",
+   "h": "Impact test",
+   "t": "What matters is the effect of the law on rights, and not the form of the amendment.",
    "s": [
     [
-     "Drishti IAS: Ninth Schedule",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ninth-schedule-of-constitution"
+     "I.R. Coelho judgment, 2007",
+     "https://indiankanoon.org/doc/1906027/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Review as a basic feature",
-   "t": "L. Chandra Kumar (1997) said the power of High Courts and the Supreme Court to review is part of the basic structure.",
+   "k": "What was held",
+   "h": "Limit",
+   "t": "A law already upheld cannot be challenged again on the same ground (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s new tribunal framework",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-new-tribunal-framework"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "judgement",
-   "h": "Still in use",
-   "t": "In November 2025 the Court struck down parts of the tribunal law and repeated that Parliament cannot override review by passing the same law again.",
-   "s": [
-    [
-     "Drishti IAS: Supreme Court on the 2021 tribunal law",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sc-struck-down-key-provisions-of-the-tribunal-reforms-act-2021"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "case",
-   "h": "Current test",
-   "t": "Chhattisgarh passed bills for a 76% quota, and States that cross 50% often ask for Ninth Schedule cover. After Coelho this no longer shuts out the courts.",
-   "s": [
-    [
-     "Drishti IAS: Ninth Schedule",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/ninth-schedule-of-constitution"
+     "I.R. Coelho judgment, 2007",
+     "https://indiankanoon.org/doc/1906027/"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "Review tests legality and not wisdom. If courts decide policy, it becomes overreach.",
+   "k": "Why it was needed",
+   "h": "The Schedule grew",
+   "t": "Begun in 1951 with 13 land laws, it had 284 laws by then, many having nothing to do with land (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-2-2016"
+     "I.R. Coelho judgment, 2007",
+     "https://indiankanoon.org/doc/1906027/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Is judicial review key",
+   "h": "Without it other features have no guard",
+   "t": "Minerva Mills, 1980, called limited amending power itself a basic feature. Only review can enforce it.",
+   "s": [
+    [
+     "Minerva Mills judgment, 1980",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/3.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Is judicial review key",
+   "h": "High Courts too",
+   "t": "Chandra Kumar, 1997: review under Articles 32 and 226 is part of the basic structure.",
+   "s": [
+    [
+     "Tribunal Reforms judgment, November 2025",
+     "https://api.sci.gov.in/supremecourt/2021/20410/20410_2021_1_1502_66136_Judgement_19-Nov-2025.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Is judicial review key",
+   "h": "One among equals",
+   "t": "Kesavananda also named democracy, secularism and separation of powers. Review serves them and is not above them.",
+   "s": [
+    [
+     "Kesavananda Bharati judgment, 1973",
+     "https://api.sci.gov.in/pdf/aorexam/leading_cases/1.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Live example",
+   "h": "69% in Tamil Nadu",
+   "t": "Its reservation law has been in the Ninth Schedule since 1994, and is still open to this test (standard text).",
+   "s": [
+    [
+     "I.R. Coelho judgment, 2007",
+     "https://indiankanoon.org/doc/1906027/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Reasons for entry",
+   "t": "Table a statement in Parliament on why a law needs this shield (our suggestion).",
+   "s": [
+    [
+     "I.R. Coelho judgment, 2007",
+     "https://indiankanoon.org/doc/1906027/"
     ]
    ]
   }
