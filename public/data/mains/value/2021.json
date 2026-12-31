@@ -4477,119 +4477,111 @@
  ],
  "cse-mains-2021-gs1-06": [
   {
-   "k": "case",
-   "h": "Bengaluru",
-   "t": "It once had over 1,000 lakes. About 80% are lost or damaged.",
+   "k": "Implications",
+   "h": "Floods",
+   "t": "Water has nowhere to go. The Centre now funds flood plans in 18 cities.",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB on the urban flood programme, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Implications",
+   "h": "Groundwater",
+   "t": "Lakes refill wells. Paving stops it.",
+   "s": [
+    [
+     "PIB on Ramsar sites, October 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328132&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Implications",
+   "h": "Hot city",
+   "t": "Loss of water removes natural cooling (standard text).",
+   "s": [
+    [
+     "PIB on Ramsar sites, October 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328132&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Implications",
+   "h": "Birds and fish",
+   "t": "Wetlands shelter migratory birds.",
+   "s": [
+    [
+     "PIB on Ramsar sites, October 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328132&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Examples",
    "h": "Chennai",
-   "t": "About 300 water bodies were lost and the Pallikaranai marsh shrank. The 2015 flood was worse for it.",
+   "t": "Pallikaranai marsh shrank, and the city flooded in 2015 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on the urban flood programme, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Mumbai",
-   "t": "Mangroves fell by 40%. The 2005 flood followed.",
+   "k": "Examples",
+   "h": "Bengaluru",
+   "t": "Lake beds became layouts and tech parks, which flooded in 2022 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on the urban flood programme, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2297625"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect: floods",
-   "t": "Lakes hold rain. Without them, water runs into homes.",
+   "k": "Examples",
+   "h": "Kolkata",
+   "t": "The East Kolkata Wetlands clean sewage free of cost, and building eats into them (standard text).",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
+     "PIB on Ramsar sites, October 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328132&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect: dry wells",
-   "t": "Less water sinks into the ground (our point).",
+   "k": "Law",
+   "h": "M.K. Balakrishnan",
+   "t": "The Supreme Court ordered protection of over 2 lakh wetlands (standard text).",
    "s": [
     [
-     "Drishti IAS: Urban flooding in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/urban-flooding-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Effect: heat and wildlife",
-   "t": "Cities lose cooling water and birds lose nesting places (our point).",
-   "s": [
-    [
-     "Drishti IAS: Wetland conservation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-wetland-conservation-journey"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Rules",
-   "t": "The 2017 wetland rules ban encroachment and dumping in notified wetlands.",
-   "s": [
-    [
-     "Drishti IAS: Wetland conservation, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-wetland-conservation-journey"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "practice",
-   "h": "Good example: Hyderabad",
-   "t": "A lake revival programme is restoring city lakes.",
-   "s": [
-    [
-     "Drishti IAS: Urban floods, causes and solutions",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/urban-flooding-in-india-causes-consequences-and-solutions"
+     "PIB on Ramsar sites, October 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2328132&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Map lakes before plots",
-   "t": "No building plan passes unless it is checked against a public map of old lakes and drains (our suggestion).",
+   "h": "Mark it on the ground",
+   "t": "Survey each lake’s full-tank line by drone and enter it in the city plan (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
+     "PIB on drone land surveys, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287265&reg=1&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Buy back key drains",
-   "t": "Clear and widen the few channels that join lakes, with fair pay to owners (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Flood-resilient cities",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-indian-cities-resilient-to-floods"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2021-gs3-17": [

@@ -1868,62 +1868,64 @@
  ],
  "cse-mains-2012-gs1-03b": [
   {
-   "k": "data",
-   "h": "Share of GDP",
-   "t": "Raise manufacturing to 25% within a decade.",
+   "k": "Objectives",
+   "h": "Share",
+   "t": "Manufacturing to be at least 25% of GDP by 2022. It was just over 16% then.",
    "s": [
     [
-     "Drishti IAS: Manufacturing and MSME policy",
-     "https://www.drishtiias.com/mains-practice-question/question-7954"
+     "PIB on the National Manufacturing Policy, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=76843&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Objectives",
    "h": "Jobs",
-   "t": "Create 10 crore new jobs.",
+   "t": "100 million more jobs by 2022.",
    "s": [
     [
-     "Drishti IAS: Manufacturing and MSME policy",
-     "https://www.drishtiias.com/mains-practice-question/question-7954"
+     "PIB on the National Manufacturing Policy, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=76843&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Industrial townships",
-   "t": "National Investment and Manufacturing Zones, large areas with ready facilities.",
+   "k": "Objectives",
+   "h": "Skills and green technology",
+   "t": "Training of the young, and clean methods.",
    "s": [
     [
-     "Drishti IAS: Industrial corridors",
-     "https://www.drishtiias.com/to-the-points/paper3/industrial-corridors-2"
+     "PIB on the National Manufacturing Policy, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=76843&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Result",
-   "t": "The share is still 16 to 17% of GDP.",
+   "k": "Objectives",
+   "h": "Global strength",
+   "t": "To make Indian goods able to compete.",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing pivot, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-manufacturing-pivot"
+     "PIB on the National Manufacturing Policy, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=76843&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "Zones that came up",
-   "t": "Prakasam in Andhra Pradesh and Sangareddy in Telangana.",
+   "k": "Objectives",
+   "h": "Tool",
+   "t": "Large townships called National Investment and Manufacturing Zones.",
    "s": [
     [
-     "Drishti IAS: Reforming SEZs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-special-economic-zones-in-india"
+     "PIB on the National Manufacturing Policy, 2011",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=76843&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-03b": [
@@ -2028,371 +2030,294 @@
  ],
  "cse-mains-2012-gs1-02c": [
   {
-   "k": "data",
-   "h": "Central role",
-   "t": "Investment is about 30% of GDP, and most of it is paid from savings at home.",
+   "k": "Why it is central",
+   "h": "Savings",
+   "t": "Gross saving was ₹111.13 lakh crore in 2024-25. Households gave 62.1% of it.",
    "s": [
     [
-     "Drishti IAS: Economic Survey 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/economic-survey-2025-26"
+     "PIB on national accounts, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026227806401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Constraint: narrow tax base",
+   "k": "Why it is central",
+   "h": "Safer than foreign money",
+   "t": "Foreign funds can leave quickly (our reading).",
+   "s": [
+    [
+     "PIB on the Economic Survey 2025-26",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220800&lang=2&reg=3"
+    ]
+   ]
+  },
+  {
+   "k": "Limits",
+   "h": "Narrow tax base",
    "t": "9.2 crore returns were filed in 2024-25, in a country of over 140 crore.",
    "s": [
     [
-     "Drishti IAS: Economic Survey 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/economic-survey-2025-26"
+     "PIB on the Economic Survey 2025-26",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220800&lang=2&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Constraint: savings in metal and land",
-   "t": "Physical savings are over 12% of GDP.",
+   "k": "Limits",
+   "h": "Informal economy",
+   "t": "Much income is in cash and hard to tax (our reading).",
    "s": [
     [
-     "Drishti IAS: Household savings in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolving-household-savings-in-india"
+     "PIB on e-Shram, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286757&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Constraint: informal economy",
-   "t": "Over 90% of workers are informal, so incomes are hard to tax.",
+   "k": "Limits",
+   "h": "Gold and land",
+   "t": "Families keep money in things that do not fund industry (standard text).",
    "s": [
     [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+     "PIB on national accounts, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026227806401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Constraint: concessions",
-   "t": "Tax breaks for individuals were worth 1.72 lakh crore rupees in 2024-25.",
+   "k": "Limits",
+   "h": "Weak city tax",
+   "t": "Property tax is only 0.15% of GDP.",
    "s": [
     [
-     "Budget paper: Revenue impact of tax incentives",
-     "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
+     "Economic Survey 2025-26, chapter on cities",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap15.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gain: GST",
-   "t": "Taxpayers rose from 66.5 lakh to 1.65 crore.",
+   "k": "Limits",
+   "h": "State saving is low",
+   "t": "Government spends more than it earns, so it adds little saving (our reading).",
    "s": [
     [
-     "Drishti IAS: Nine years of GST",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/9-years-of-goods-and-services-tax-gst"
+     "PIB on national accounts, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026227806401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Constraint: cities",
-   "t": "Local bodies raise little of their own money.",
+   "k": "Progress",
+   "h": "Direct tax",
+   "t": "Its share in total tax rose from 51.9% to 58.8% by 2024-25.",
    "s": [
     [
-     "Drishti IAS: Finances of municipal bodies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-fiscal-empowerment-of-municipal-bodies"
+     "PIB on the Economic Survey 2025-26",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220800&lang=2&reg=3"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Property tax by satellite map",
-   "t": "Find missing buildings and update values in every city.",
+   "h": "Fund long projects",
+   "t": "Let small savers buy safe city and road bonds on the UPI app (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Revenue deficit States, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/revenue-deficit-states-and-cchallenge-of-fiscal-stability"
+     "PIB on national accounts, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026227806401.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fewer tax breaks",
-   "t": "Remove those that help few people, and keep rates low.",
-   "s": [
-    [
-     "Budget paper: Revenue impact of tax incentives",
-     "https://www.indiabudget.gov.in/doc/rec/annex7.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Small savings on the phone",
-   "t": "One-tap bonds and pension for people paid by UPI (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Household savings in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/evolving-household-savings-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-01b": [
   {
-   "k": "data",
-   "h": "Share",
-   "t": "Over 90% of workers are informal.",
+   "k": "Size",
+   "h": "Registered",
+   "t": "31.78 crore unorganised workers were on e-Shram by July 2026.",
    "s": [
     [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+     "PIB on e-Shram, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286757&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Law",
-   "t": "The 2008 Act for unorganised workers was weak. The Social Security Code (2020, in force 2025) now covers gig workers too.",
+   "k": "Size",
+   "h": "Regular jobs are few",
+   "t": "Only 23.6% of workers have a regular wage.",
    "s": [
     [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+     "PIB on the labour survey (PLFS), 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009&lang=1&reg=3"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
+   "k": "Size",
+   "h": "NCEUS (Arjun Sengupta)",
+   "t": "92% of workers were informal, counting informal jobs in the formal sector (standard text).",
+   "s": [
+    [
+     "PIB on social security, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10326_20261031_09462801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
+   "h": "Act of 2008",
+   "t": "The Unorganised Workers’ Social Security Act named schemes but gave no legal right to them (our reading).",
+   "s": [
+    [
+     "PIB on social security, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10326_20261031_09462801.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Measures",
    "h": "e-Shram",
-   "t": "One database of unorganised workers in over 400 trades.",
+   "t": "It now links 15 schemes on one portal.",
    "s": [
     [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+     "PIB on social security, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10326_20261031_09462801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Pension: PM-SYM",
-   "t": "3,000 rupees a month after the age of 60.",
+   "k": "Measures",
+   "h": "New Code",
+   "t": "The Code on Social Security, 2020 covers gig workers too (standard text).",
    "s": [
     [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+     "PIB on social security, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10326_20261031_09462801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Vendors and artisans",
-   "t": "PM SVANidhi gives loans to street vendors, and Mudra loans have reached 36.18 lakh crore rupees.",
+   "k": "How well they work",
+   "h": "Counting is not cover",
+   "t": "A card gives a number, but no pension by itself (our reading).",
    "s": [
     [
-     "Drishti IAS: Economic Survey 2025-26",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/economic-survey-2025-26"
+     "PIB on e-Shram, July 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286757&reg=48&lang=2"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Effectiveness: reach but thin help",
-   "t": "Registration is wide, but few get a pension, a contract or paid leave.",
-   "s": [
-    [
-     "Drishti IAS: India’s jobs scene, July 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/evaluating-indias-employment-scenario"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Gap: migrants",
-   "t": "Benefits often stop at the State border.",
-   "s": [
-    [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "One card, all benefits",
-   "t": "Make e-Shram the key for food, health and pension anywhere.",
+   "h": "Match the small saver",
+   "t": "Pay a yearly State share into the pension of each e-Shram worker who saves (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
+     "PIB on social security, October 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10326_20261031_09462801.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Collect at the source",
-   "t": "A small cess from builders and platforms, paid straight to the worker’s account.",
-   "s": [
-    [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Workers’ centres in cities",
-   "t": "Places with legal help, toilets, crèche and job boards (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Labour codes in force, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/implementing-labour-reforms-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-02g": [
   {
-   "k": "data",
-   "h": "Yes: the numbers",
-   "t": "Renewable capacity rose to about 299 GW by September 2026.",
+   "k": "Yes: the record",
+   "h": "Capacity",
+   "t": "Non-fossil capacity is 318.48 GW, which is 55.9% of the total (November 2026).",
    "s": [
     [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yes: price",
-   "t": "Solar fell from 18 rupees a unit (2010) to 2.44 (2017).",
+   "k": "Yes: the record",
+   "h": "Pace",
+   "t": "51.69 GW was added in 2026 up to November, the highest ever.",
    "s": [
     [
-     "Drishti IAS: India’s solar growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-solar-growth-enters-a-new-era"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yes: safety from oil shocks",
-   "t": "Sun and wind need no imports of fuel.",
+   "k": "Yes: the record",
+   "h": "Promise",
+   "t": "The 50% goal for 2030 was met in 2025.",
    "s": [
     [
-     "Drishti IAS: India’s energy security, Dec 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-energy-security-1"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: coal still leads",
-   "t": "Over 74% of electricity comes from it.",
+   "k": "But",
+   "h": "Capacity is not supply",
+   "t": "Sun and wind stop at night or in calm. Coal still gives most of the units (standard text).",
    "s": [
     [
-     "Drishti IAS: Coal transition",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/navigating-the-coal-transition-for-energy-security"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: storage",
-   "t": "411 GWh is needed by 2032.",
+   "k": "But",
+   "h": "Land and lines",
+   "t": "Solar parks need land, and wires to carry power from Rajasthan and Gujarat (our reading).",
    "s": [
     [
-     "Drishti IAS: Grid bottlenecks, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/grid-bottlenecks-in-indias-renewable-energy-expansion"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: Chinese parts",
-   "t": "Making solar cells in India costs nearly 40% more than in China.",
+   "k": "But",
+   "h": "Imports",
+   "t": "Cells and battery minerals still come mostly from China (standard text).",
    "s": [
     [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Support",
-   "t": "Green Energy Corridor, PM Surya Ghar and PM-KUSUM.",
-   "s": [
-    [
-     "Drishti IAS: Green Energy Corridor III",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/green-energy-corridor-phase-iii"
-    ],
-    [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Verdict",
-   "t": "A main source, but along with nuclear, hydro and some coal till storage grows.",
-   "s": [
-    [
-     "Drishti IAS: Grid bottlenecks, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/grid-bottlenecks-in-indias-renewable-energy-expansion"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "way",
-   "h": "Round-the-clock bids",
-   "t": "Buy sun, wind and battery power as one product.",
-   "s": [
-    [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Pumped storage",
-   "t": "Use old dams and closed mines to store power.",
+   "h": "Pay for evening power",
+   "t": "Tie each new solar tender to storage of two to four hours (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Make cells at home",
-   "t": "Support wafers and cells, not only panels.",
-   "s": [
-    [
-     "Drishti IAS: Renewable transition, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-renewable-energy-transition-1"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-03g": [
@@ -2470,51 +2395,40 @@
  ],
  "cse-mains-2012-gs1-04d": [
   {
-   "k": "data",
-   "h": "The launch",
-   "t": "PSLV-C21 put France’s SPOT-6 in orbit on 9 September 2012.",
-   "s": [
-    [
-     "ISRO: PSLV-C21",
-     "https://www.isro.gov.in/mission_PSLV_C21.html"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Points",
    "h": "Heaviest till then",
-   "t": "At about 712 kg, it was the heaviest foreign satellite PSLV had carried.",
+   "t": "SPOT-6 of France weighed about 712 kg, the heaviest foreign satellite PSLV had carried.",
    "s": [
     [
-     "ISRO: PSLV-C21",
+     "ISRO on PSLV-C21",
      "https://www.isro.gov.in/mission_PSLV_C21.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "ISRO’s 100th mission",
-   "t": "It counted Indian rockets and Indian-built satellites.",
+   "k": "Points",
+   "h": "100th mission",
+   "t": "ISRO counted rockets and satellites together on 9 September 2012.",
    "s": [
     [
-     "Spaceflight Now: SPOT 6 launch",
+     "Spaceflight Now on SPOT-6",
      "https://spaceflightnow.com/news/n1209/09pslv/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Business value",
-   "t": "It was PSLV’s third fully commercial flight, sold by Antrix.",
+   "k": "Points",
+   "h": "Business",
+   "t": "A paid launch for a leading space nation (our reading).",
    "s": [
     [
-     "Spaceflight Now: SPOT 6 launch",
+     "Spaceflight Now on SPOT-6",
      "https://spaceflightnow.com/news/n1209/09pslv/"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-03e": [
@@ -2935,305 +2849,251 @@
  ],
  "cse-mains-2012-gs1-01a": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "Turning a new idea into a product, service or method that people use (our wording).",
+   "k": "Meaning",
+   "h": "Innovation",
+   "t": "A new or better product or process that is put to use. An invention becomes innovation when used (standard text).",
    "s": [
     [
-     "Drishti IAS: Draft STI policy 2020",
-     "https://www.drishtiias.com/daily-news-editorials/draft-national-science-technology-and-innovation-policy-1"
+     "PIB on innovation, Economic Survey 2025-26",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2219992&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Need: weak spending",
-   "t": "R&D is only 0.84% of GDP in the 2026 review.",
+   "k": "Meaning",
+   "h": "Indian examples",
+   "t": "UPI, the Jaipur Foot, and Mangalyaan at low cost (our examples).",
    "s": [
     [
-     "Drishti IAS: Science departments review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-science-and-technology-dst-and-the-dsir-year-end-review-2026"
+     "PIB on innovation, Economic Survey 2025-26",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2219992&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Need: ideas not sold",
-   "t": "Fewer than 5% of patents reach the market.",
+   "k": "Why a policy was needed",
+   "h": "Low spending",
+   "t": "R&D was 0.66% of GDP in 2019-20 and 0.84% in 2023-24.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on R&D spending, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291139&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Need: join scattered work",
-   "t": "Labs, colleges and industry worked together in Covid-19, which showed the gain.",
+   "k": "Why a policy was needed",
+   "h": "Weak private share",
+   "t": "Firms in India spend less than the State on research (standard text).",
    "s": [
     [
-     "Drishti IAS: Draft STI policy 2020",
-     "https://www.drishtiias.com/daily-news-editorials/draft-national-science-technology-and-innovation-policy-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Need: missing talent",
-   "t": "Women were only about 16% of people in research.",
-   "s": [
-    [
-     "Drishti IAS: Draft STI policy 2020",
-     "https://www.drishtiias.com/daily-news-editorials/draft-national-science-technology-and-innovation-policy-1"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "What India did",
-   "t": "A draft Science, Technology and Innovation Policy came in 2020.",
-   "s": [
-    [
-     "Drishti IAS: Draft STI policy 2020",
-     "https://www.drishtiias.com/daily-news-editorials/draft-national-science-technology-and-innovation-policy-1"
+     "PIB on R&D spending, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291139&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "School labs",
-   "t": "Atal Innovation Mission runs to 2028 with 2,750 crore rupees.",
+   "k": "Why a policy was needed",
+   "h": "Lab to market",
+   "t": "Good papers but few products: third in research papers, sixth in patents.",
    "s": [
     [
-     "Drishti IAS: Resilient R&D ecosystem",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-r-d-ecosystem-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Research fund",
-   "t": "1 lakh crore rupees for private research in new fields.",
-   "s": [
-    [
-     "Drishti IAS: Resilient R&D ecosystem",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-resilient-r-d-ecosystem-in-india"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Result so far",
-   "t": "India moved from 81st in 2015 to 38th in the 2026 Global Innovation Index.",
+   "k": "What has come since",
+   "h": "Rank",
+   "t": "Global Innovation Index: 66th in 2019, and 38th in 2026.",
    "s": [
     [
-     "Drishti IAS: Draft STI policy 2020",
-     "https://www.drishtiias.com/daily-news-editorials/draft-national-science-technology-and-innovation-policy-1"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ],
     [
-     "Drishti IAS: Science departments review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-science-and-technology-dst-and-the-dsir-year-end-review-2026"
+     "PIB on innovation, Economic Survey 2025-26",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2219992&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Government as first buyer",
-   "t": "Reserve a small part of each ministry’s purchase for tested Indian ideas (our suggestion).",
+   "k": "What has come since",
+   "h": "Money",
+   "t": "The RDI Fund of ₹1 lakh crore, over six years, for private research.",
    "s": [
     [
-     "Drishti IAS: R&D ecosystem, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-r-d-ecosystem"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What has come since",
+   "h": "ANRF",
+   "t": "It now supports over 700 institutions.",
+   "s": [
+    [
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Village ideas fund",
-   "t": "Give small grants and design help to farmers and artisans with working models (our suggestion).",
+   "h": "Buy the new thing",
+   "t": "Reserve a small part of each ministry’s buying for first-time Indian products (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Draft STI policy 2020",
-     "https://www.drishtiias.com/daily-news-editorials/draft-national-science-technology-and-innovation-policy-1"
+     "PIB, Science Department year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350311&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-02h": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "Fats made when hydrogen is added to oil to make it solid like ghee.",
+   "k": "Meaning",
+   "h": "Trans fat",
+   "t": "Vegetable oil is hardened with hydrogen, and some of its fat takes the “trans” form.",
    "s": [
     [
-     "Drishti IAS: Trans fatty acids",
-     "https://www.drishtiias.com/daily-news-analysis/trans-fatty-acids-1"
+     "FSSAI on the trans fat limit, 2021",
+     "https://www.fssai.gov.in/upload/media/FSSAI_News_TransFat_FNB_18_02_2021.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why makers use it",
-   "t": "Food keeps longer.",
+   "k": "Indian foods",
+   "h": "Made with vanaspati",
+   "t": "Biscuits, puffs, sweets, bhatura and samosa fried again and again in the same oil (standard text).",
    "s": [
     [
-     "Drishti IAS: Trans fatty acids",
-     "https://www.drishtiias.com/daily-news-analysis/trans-fatty-acids-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Indian foods",
-   "t": "Vanaspati, margarine and bakery shortening, so biscuits, sweets and fried snacks made with them.",
-   "s": [
-    [
-     "Drishti IAS: Trans fatty acids",
-     "https://www.drishtiias.com/daily-news-analysis/trans-fatty-acids-1"
+     "FSSAI on the trans fat limit, 2021",
+     "https://www.fssai.gov.in/upload/media/FSSAI_News_TransFat_FNB_18_02_2021.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Small natural share",
-   "t": "Meat and milk also have a little.",
+   "k": "Harm",
+   "h": "Heart",
+   "t": "It raises bad cholesterol (LDL) and lowers good (HDL) (standard text).",
    "s": [
     [
-     "Drishti IAS: Trans fatty acids",
-     "https://www.drishtiias.com/daily-news-analysis/trans-fatty-acids-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Harm: heart",
-   "t": "Trans fat is linked to coronary heart disease deaths. WHO puts these at about 5.4 lakh a year.",
-   "s": [
-    [
-     "Drishti IAS: Trans fatty acids",
-     "https://www.drishtiias.com/daily-news-analysis/trans-fatty-acids-1"
-    ],
-    [
-     "Drishti IAS: WHO report on trans fat",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-global-trans-fat"
+     "FSSAI on the trans fat limit, 2021",
+     "https://www.fssai.gov.in/upload/media/FSSAI_News_TransFat_FNB_18_02_2021.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Indian limit",
-   "t": "Less than 2% in all foods from January 2022.",
+   "k": "Harm",
+   "h": "Deaths",
+   "t": "WHO links about 5 lakh deaths a year to it (standard text).",
    "s": [
     [
-     "Drishti IAS: WHO report on trans fat",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-global-trans-fat"
+     "FSSAI on the trans fat limit, 2021",
+     "https://www.fssai.gov.in/upload/media/FSSAI_News_TransFat_FNB_18_02_2021.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "World progress",
-   "t": "43 countries now have best-practice rules, which cover 2.8 billion people.",
+   "k": "Rule",
+   "h": "FSSAI limit",
+   "t": "3% from January 2021, and 2% from January 2022.",
    "s": [
     [
-     "Drishti IAS: WHO report on trans fat",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-global-trans-fat"
+     "FSSAI on the trans fat limit, 2021",
+     "https://www.fssai.gov.in/upload/media/FSSAI_News_TransFat_FNB_18_02_2021.pdf"
     ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Eat Right Movement",
-   "t": "FSSAI’s 2018 drive for safe and healthy food.",
-   "s": [
-    [
-     "Drishti IAS: WHO report on trans fat",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-global-trans-fat"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Test small shops",
-   "t": "Give food inspectors quick oil-testing kits for bakeries and street stalls (our suggestion).",
+   "h": "Collect used oil",
+   "t": "Buy used frying oil from shops for biodiesel, so that it is not reused (our suggestion).",
    "s": [
     [
-     "Drishti IAS: WHO report on trans fat",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-global-trans-fat"
+     "FSSAI on the trans fat limit, 2021",
+     "https://www.fssai.gov.in/upload/media/FSSAI_News_TransFat_FNB_18_02_2021.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-03c": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "The text",
-   "t": "A Sanskrit work on alchemy of about the 11th to 12th century, in 18 chapters.",
+   "t": "A Sanskrit work on alchemy, of about the 11th or 12th century, in 18 chapters.",
    "s": [
     [
-     "Wisdom Library: Indian alchemy texts",
+     "Essay on Indian alchemy texts",
      "https://www.wisdomlib.org/uploads/ocr/essays/alchemy/06-chapter-2.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Lab work",
-   "t": "It describes apparatus and sources of heat.",
+   "k": "Points",
+   "h": "Lab craft",
+   "t": "It describes vessels and ways of heating.",
    "s": [
     [
-     "Wisdom Library: Indian alchemy texts",
+     "Essay on Indian alchemy texts",
      "https://www.wisdomlib.org/uploads/ocr/essays/alchemy/06-chapter-2.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Flame test",
-   "t": "It notes that metals give flames of their own colours.",
+   "t": "It says each metal gives its own colour of flame.",
    "s": [
     [
-     "Wisdom Library: Indian alchemy texts",
+     "Essay on Indian alchemy texts",
      "https://www.wisdomlib.org/uploads/ocr/essays/alchemy/06-chapter-2.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Metals",
-   "t": "It covers how to extract, purify and dissolve metals and minerals.",
+   "t": "How to extract, clean and dissolve them.",
    "s": [
     [
-     "Wisdom Library: Indian alchemy texts",
+     "Essay on Indian alchemy texts",
      "https://www.wisdomlib.org/uploads/ocr/essays/alchemy/06-chapter-2.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Limit",
-   "t": "It also chases turning cheap metals into gold, so science and belief mix.",
+   "t": "It also seeks to turn base metal into gold.",
    "s": [
     [
-     "Wisdom Library: Indian alchemy texts",
+     "Essay on Indian alchemy texts",
      "https://www.wisdomlib.org/uploads/ocr/essays/alchemy/06-chapter-2.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-01b": [
@@ -3428,120 +3288,88 @@
  ],
  "cse-mains-2012-gs1-01f": [
   {
-   "k": "judgement",
-   "h": "July 2012",
-   "t": "The Supreme Court stopped tourism in core areas till guidelines were ready.",
+   "k": "Court rulings",
+   "h": "Ajay Dubey, 2012",
+   "t": "A short ban on core tourism. It ended once NTCA guidelines came (standard text).",
    "s": [
     [
-     "GKToday: Tiger tourism ban lifted",
-     "https://www.gktoday.in/ban-on-tourism-in-tiger-reserves-core-areas-goes/"
+     "In re: Corbett judgment, 17 November 2025",
+     "https://api.sci.gov.in/supremecourt/1995/2997/2997_1995_1_1501_66003_Judgement_17-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Later in 2012",
-   "t": "The ban ended when the tiger authority issued guidelines.",
+   "k": "Court rulings",
+   "h": "In re: Corbett, 2025",
+   "t": "No tiger safari in the core. Only on non-forest or degraded land in the buffer.",
    "s": [
     [
-     "GKToday: Tiger tourism ban lifted",
-     "https://www.gktoday.in/ban-on-tourism-in-tiger-reserves-core-areas-goes/"
+     "In re: Corbett judgment, 17 November 2025",
+     "https://api.sci.gov.in/supremecourt/1995/2997/2997_1995_1_1501_66003_Judgement_17-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The guideline",
-   "t": "At most 20% of the core can have low-impact tourism, with no new buildings there.",
+   "k": "Law",
+   "h": "Wild Life Act, Section 38V",
+   "t": "The core must be kept “inviolate” for tigers.",
    "s": [
     [
-     "GKToday: Tiger tourism ban lifted",
-     "https://www.gktoday.in/ban-on-tourism-in-tiger-reserves-core-areas-goes/"
+     "In re: Corbett judgment, 17 November 2025",
+     "https://api.sci.gov.in/supremecourt/1995/2997/2997_1995_1_1501_66003_Judgement_17-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For tourism",
-   "t": "Visitors act as extra eyes against poachers, and villages earn (our point).",
+   "k": "For tourism",
+   "h": "Eyes and money",
+   "t": "Visitors keep poachers away and give local jobs (our reading).",
    "s": [
     [
-     "GKToday: Tiger tourism ban lifted",
-     "https://www.gktoday.in/ban-on-tourism-in-tiger-reserves-core-areas-goes/"
+     "PIB on tigers, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026728934601.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against tourism",
-   "t": "Vehicles and noise disturb the animals, and resorts block their paths (our point).",
+   "k": "Against",
+   "h": "Stress and building",
+   "t": "Corbett saw illegal construction and tree felling for a safari.",
    "s": [
     [
-     "GKToday: Tiger tourism ban lifted",
-     "https://www.gktoday.in/ban-on-tourism-in-tiger-reserves-core-areas-goes/"
+     "In re: Corbett judgment, 17 November 2025",
+     "https://api.sci.gov.in/supremecourt/1995/2997/2997_1995_1_1501_66003_Judgement_17-Nov-2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Share with locals",
-   "t": "Pilgrim centres inside reserves should give 10% of income to local people.",
+   "k": "Against",
+   "h": "Small area",
+   "t": "Reserves cover only about 2.56% of India.",
    "s": [
     [
-     "GKToday: Tiger tourism ban lifted",
-     "https://www.gktoday.in/ban-on-tourism-in-tiger-reserves-core-areas-goes/"
-    ]
-   ]
-  },
-  {
-   "k": "judgement",
-   "h": "Later: Corbett",
-   "t": "The Court asked for an “animal-centric” approach, not a “tourism-centric” one.",
-   "s": [
-    [
-     "Drishti IAS: Corbett safari case",
-     "https://www.drishtiias.com/state-pcs-current-affairs/tiger-safari-banned-in-jim-corbett"
+     "PIB on tigers, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026728934601.pdf"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Result of protection",
-   "t": "Tigers rose from 2,967 in 2018 to 3,682 in 2022.",
-   "s": [
-    [
-     "Drishti IAS: Wildlife conservation in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wildlife-conservation-in-india-3"
-    ]
-   ]
   },
   {
    "k": "way",
-   "h": "Move tourism to buffer",
-   "t": "Build village homestays in the buffer and slowly close core lodges (our suggestion).",
+   "h": "Move beds out",
+   "t": "End night stay in the core, and give homestay licences to buffer villagers, as the Court’s panel said.",
    "s": [
     [
-     "GKToday: Tiger tourism ban lifted",
-     "https://www.gktoday.in/ban-on-tourism-in-tiger-reserves-core-areas-goes/"
+     "In re: Corbett judgment, 17 November 2025",
+     "https://api.sci.gov.in/supremecourt/1995/2997/2997_1995_1_1501_66003_Judgement_17-Nov-2025.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Daily vehicle limit",
-   "t": "Set it by the park’s size and publish it online (our suggestion).",
-   "s": [
-    [
-     "GKToday: Tiger tourism ban lifted",
-     "https://www.gktoday.in/ban-on-tourism-in-tiger-reserves-core-areas-goes/"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-02d": [
@@ -3709,109 +3537,100 @@
  ],
  "cse-mains-2012-gs1-01d": [
   {
-   "k": "data",
-   "h": "What",
-   "t": "A cheap insecticide used since the 1950s.",
+   "k": "Issues",
+   "h": "Health",
+   "t": "Aerial spray on cashew farms in Kasaragod. Families reported birth defects and illness.",
    "s": [
     [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
+     "Down To Earth on endosulfan in Kerala",
+     "https://www.downtoearth.org.in/health/tracking-decades-long-endosulfan-tragedy-in-kerala-56788"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Kasaragod, Kerala",
-   "t": "Sprayed on cashew farms for years. 3,704 victims were later counted.",
+   "k": "Issues",
+   "h": "Farmer’s cost",
+   "t": "It cost under ₹100 a litre, enough for about an acre.",
    "s": [
     [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
+     "Down To Earth on endosulfan in Kerala",
+     "https://www.downtoearth.org.in/health/tracking-decades-long-endosulfan-tragedy-in-kerala-56788"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Farmer’s side",
-   "t": "It was cheap. A sudden ban raises the cost of farming (our point).",
+   "k": "Issues",
+   "h": "Business",
+   "t": "India was the largest maker (standard text).",
    "s": [
     [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
+     "CSE on the Supreme Court ban, May 2011",
+     "https://www.cseindia.org/supreme-court-ban-on-endosulfan-may-13-2011-7527"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Health side",
-   "t": "It stays in soil, water and the body for long (our wording).",
+   "k": "Issues",
+   "h": "World",
+   "t": "73 countries had banned it. The Stockholm Convention listed it in 2011.",
    "s": [
     [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
+     "Down To Earth on endosulfan in Kerala",
+     "https://www.downtoearth.org.in/health/tracking-decades-long-endosulfan-tragedy-in-kerala-56788"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "Supreme Court ban",
-   "t": "Making, selling, using and exporting it is banned across India.",
+   "k": "Law",
+   "h": "Supreme Court, 13 May 2011",
+   "t": "It banned making, sale and use.",
    "s": [
     [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
+     "CSE on the Supreme Court ban, May 2011",
+     "https://www.cseindia.org/supreme-court-ban-on-endosulfan-may-13-2011-7527"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "2017 order",
-   "t": "5 lakh rupees to each victim. Five years later only eight had been paid.",
+   "k": "Law",
+   "h": "January 2017",
+   "t": "Kerala was told to pay ₹500 crore to over 5,000 victims.",
    "s": [
     [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
+     "Down To Earth on endosulfan in Kerala",
+     "https://www.downtoearth.org.in/health/tracking-decades-long-endosulfan-tragedy-in-kerala-56788"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "World rule",
-   "t": "The Stockholm Convention lists long-lasting poisons for phase-out.",
+   "k": "Law",
+   "h": "Principle",
+   "t": "Precaution comes first, as in the Vellore case of 1996.",
    "s": [
     [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Pay without forms",
-   "t": "Use the victim list to send money straight to bank accounts (our suggestion).",
+   "h": "Help the switch",
+   "t": "Give a subsidy for safer pest control for two seasons after any ban (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
+     "CSE on the Supreme Court ban, May 2011",
+     "https://www.cseindia.org/supreme-court-ban-on-endosulfan-may-13-2011-7527"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Safe choices at the same price",
-   "t": "Subsidise neem and bio-pesticides for small farmers before each ban (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Endosulfan",
-     "https://www.drishtiias.com/daily-news-analysis/endosulfan-2"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-04e": [
@@ -4602,222 +4421,204 @@
  ],
  "cse-mains-2012-gs1-05d": [
   {
-   "k": "data",
-   "h": "Who",
-   "t": "Indian physicist who works on string theory, the idea that the smallest things are tiny strings.",
+   "k": "Points",
+   "h": "In news",
+   "t": "One of the first winners of the Fundamental Physics Prize, 2012.",
    "s": [
     [
-     "Wikipedia: Ashoke Sen",
-     "https://en.wikipedia.org/wiki/Ashoke_Sen"
+     "ICTS on Ashoke Sen’s prize, 2012",
+     "https://www.icts.res.in/news/ashoke-sen-awarded-fundamental-physics-prize"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why in news, 2012",
-   "t": "He won the Fundamental Physics Prize, worth 3 million US dollars.",
+   "k": "Points",
+   "h": "Work",
+   "t": "String theory, at the Harish-Chandra Research Institute, Prayagraj (standard text).",
    "s": [
     [
-     "Wikipedia: Ashoke Sen",
-     "https://en.wikipedia.org/wiki/Ashoke_Sen"
+     "ICTS on Ashoke Sen’s prize, 2012",
+     "https://www.icts.res.in/news/ashoke-sen-awarded-fundamental-physics-prize"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Key work",
-   "t": "His 1994 paper on S-duality, which links strong and weak forces in string theory.",
-   "s": [
-    [
-     "Wikipedia: Ashoke Sen",
-     "https://en.wikipedia.org/wiki/Ashoke_Sen"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Other honours",
-   "t": "Padma Shri in 2001, Padma Bhushan in 2013 and the Dirac Medal in 2014.",
-   "s": [
-    [
-     "Wikipedia: Ashoke Sen",
-     "https://en.wikipedia.org/wiki/Ashoke_Sen"
-    ]
-   ]
   }
  ],
  "cse-mains-2012-gs1-05e": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "Who",
-   "t": "Cartoonist and illustrator from Loutolim in Goa.",
+   "t": "A cartoonist and artist from Goa, known for scenes of village and Bombay life (standard text).",
    "s": [
     [
-     "Wikipedia: Mario de Miranda",
-     "https://en.wikipedia.org/wiki/Mario_de_Miranda"
+     "Governance Now on Padma Vibhushan, 2012",
+     "https://www.governancenow.com/news/regular-story/bhupen-hazarika-among-five-padma-vibhushan-awardees"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why in news, 2012",
-   "t": "He was given the Padma Vibhushan after his death. He died on 11 December 2011.",
+   "k": "Points",
+   "h": "In news",
+   "t": "Padma Vibhushan in 2012, given after his death in December 2011.",
    "s": [
     [
-     "Wikipedia: Mario de Miranda",
-     "https://en.wikipedia.org/wiki/Mario_de_Miranda"
+     "Governance Now on Padma Vibhushan, 2012",
+     "https://www.governancenow.com/news/regular-story/bhupen-hazarika-among-five-padma-vibhushan-awardees"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Known for",
-   "t": "Characters such as Miss Nimbupani and Miss Fonseca, and work in The Illustrated Weekly of India and The Economic Times.",
-   "s": [
-    [
-     "Wikipedia: Mario de Miranda",
-     "https://en.wikipedia.org/wiki/Mario_de_Miranda"
-    ]
-   ]
   }
  ],
  "cse-mains-2012-gs1-05c": [
   {
-   "k": "data",
-   "h": "Why in news, 2012",
-   "t": "He was chosen to follow Ratan Tata. He became chairman of Tata Sons in December 2012.",
+   "k": "Points",
+   "h": "In news",
+   "t": "He took over from Ratan Tata as chairman of Tata Sons in December 2012.",
    "s": [
     [
-     "Wikipedia: Cyrus Mistry",
-     "https://en.wikipedia.org/wiki/Cyrus_Mistry"
+     "Business Standard, Tata-Mistry timeline",
+     "https://business-standard.com/article/companies/tata-vs-cyrus-mistry-here-are-key-facts-and-timeline-of-legal-battle-121032700056_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What was special",
-   "t": "Sixth chairman of the group, and only the second without the Tata surname.",
-   "s": [
-    [
-     "Wikipedia: Cyrus Mistry",
-     "https://en.wikipedia.org/wiki/Cyrus_Mistry"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Points",
    "h": "Later",
-   "t": "He was removed in October 2016. The Supreme Court upheld this in March 2021. He died in a road crash in September 2022.",
+   "t": "Removed in 2016. The Supreme Court ruled for Tata Sons in March 2021.",
    "s": [
     [
-     "Wikipedia: Cyrus Mistry",
-     "https://en.wikipedia.org/wiki/Cyrus_Mistry"
+     "Business Standard, Tata-Mistry timeline",
+     "https://business-standard.com/article/companies/tata-vs-cyrus-mistry-here-are-key-facts-and-timeline-of-legal-battle-121032700056_1.html"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Points",
+   "h": "End",
+   "t": "He died in a road accident in September 2022 (standard text).",
+   "s": [
+    [
+     "Business Standard, Tata-Mistry timeline",
+     "https://business-standard.com/article/companies/tata-vs-cyrus-mistry-here-are-key-facts-and-timeline-of-legal-battle-121032700056_1.html"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-05a": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "Who",
-   "t": "Badminton player from Hyderabad.",
+   "t": "A badminton player from Hyderabad.",
    "s": [
     [
-     "Wikipedia: P. V. Sindhu",
-     "https://en.wikipedia.org/wiki/P._V._Sindhu"
+     "Olympics.com on P.V. Sindhu",
+     "https://olympics.com/en/athletes/v-sindhu-pusarla"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why in news, 2012",
-   "t": "In July 2012 she became India’s first Asian Junior champion. In September she entered the world top 20 at the age of 17.",
+   "k": "Points",
+   "h": "In news",
+   "t": "Asian Junior champion in July 2012 (standard text).",
    "s": [
     [
-     "Wikipedia: P. V. Sindhu",
-     "https://en.wikipedia.org/wiki/P._V._Sindhu"
+     "Olympics.com on P.V. Sindhu",
+     "https://olympics.com/en/athletes/v-sindhu-pusarla"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Later",
-   "t": "Olympic silver at Rio 2016, bronze at Tokyo, and in 2019 India’s first World Championship gold.",
+   "t": "Olympic silver in 2016 and bronze at Tokyo. World champion in 2019.",
    "s": [
     [
-     "Wikipedia: P. V. Sindhu",
-     "https://en.wikipedia.org/wiki/P._V._Sindhu"
+     "Olympics.com on P.V. Sindhu",
+     "https://olympics.com/en/athletes/v-sindhu-pusarla"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-03k": [
   {
-   "k": "data",
-   "h": "Name the problem",
-   "t": "This is heat stroke. A body temperature of 40°C with confusion is a warning sign, and it is an emergency.",
+   "k": "Name it",
+   "h": "Heat stroke",
+   "t": "40°C with confusion and fainting is an emergency.",
    "s": [
     [
-     "Mayo Clinic: Heatstroke first aid",
+     "Mayo Clinic, heatstroke first aid",
      "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Step 1: call and move",
-   "t": "Call an ambulance (108 or 112, standard text) at once. Take the person out of the heat.",
+   "k": "Steps",
+   "h": "Call and move",
+   "t": "Ring 108 or 112 (standard text). Carry the person to shade or a cool room.",
    "s": [
     [
-     "Mayo Clinic: Heatstroke first aid",
+     "Mayo Clinic, heatstroke first aid",
      "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Step 2: cool fast",
-   "t": "Sponge or spray with cool water and fan the person. Put cold, wet cloths or ice packs on the neck, armpits and groin.",
+   "k": "Steps",
+   "h": "Cool fast",
+   "t": "Wet the body and fan it. Put ice packs on neck, armpits and groin.",
    "s": [
     [
-     "Mayo Clinic: Heatstroke first aid",
+     "Mayo Clinic, heatstroke first aid",
      "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Step 3: watch the breathing",
-   "t": "If there is no breathing or movement, start CPR.",
+   "k": "Steps",
+   "h": "Keep the airway open",
+   "t": "Turn an unconscious person who breathes on to the side (standard text).",
    "s": [
     [
-     "Mayo Clinic: Heatstroke first aid",
+     "Indian Red Cross first aid manual",
+     "https://indianredcross.org/ircs/sites/default/files/FA-manual.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps",
+   "h": "Watch breathing",
+   "t": "If it stops, start CPR.",
+   "s": [
+    [
+     "Mayo Clinic, heatstroke first aid",
      "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "What not to do",
-   "t": "Do not pour water into the mouth of an unconscious person, as it can choke them (standard text). Cool drinks are only for someone awake.",
+   "k": "Steps",
+   "h": "Do not",
+   "t": "No water by mouth while unconscious, and no fever tablets (standard text).",
    "s": [
     [
-     "Mayo Clinic: Heatstroke first aid",
-     "https://www.mayoclinic.org/health/firstaidheatstroke/fa00019"
+     "Indian Red Cross first aid manual",
+     "https://indianredcross.org/ircs/sites/default/files/FA-manual.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-05b": [

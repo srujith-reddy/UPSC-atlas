@@ -4348,119 +4348,100 @@
  ],
  "cse-mains-2020-gs1-17": [
   {
-   "k": "data",
+   "k": "Status",
    "h": "Cover",
-   "t": "Forest and tree cover is 25.17% of India. Forest alone is 21.76%.",
+   "t": "Forest is 21.76% and tree cover 3.41% of the land. Together, 25.17%.",
    "s": [
     [
-     "Drishti IAS: Forest report 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/18th-india-state-of-forest-report-2023"
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Goal gap",
-   "t": "Only 19 states and UTs have over 33% forest cover.",
+   "k": "Status",
+   "h": "Trend",
+   "t": "Up by 1,445 sq km since 2021. But only 156 sq km of that is forest.",
    "s": [
     [
-     "Drishti IAS: Forest report 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/18th-india-state-of-forest-report-2023"
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Slow growth",
-   "t": "Forest cover rose only 156 sq km between 2021 and 2023.",
+   "k": "Status",
+   "h": "Where",
+   "t": "Madhya Pradesh has the most. Over 75% of several North-East States is forest.",
    "s": [
     [
-     "Drishti IAS: Forest report 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/18th-india-state-of-forest-report-2023"
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Loss in key places",
-   "t": "Madhya Pradesh and Karnataka lost the most forest and tree cover.",
+   "k": "Status",
+   "h": "Quality",
+   "t": "Much of the gain is plantation and orchard, not natural forest (our reading).",
    "s": [
     [
-     "Drishti IAS: Forest report 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/18th-india-state-of-forest-report-2023"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Pressure",
-   "t": "About 78% of forest area faces heavy grazing and other unregulated use.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Climate gain",
-   "t": "Extra forest and tree cover has stored 2.29 billion tonnes of carbon dioxide so far.",
-   "s": [
-    [
-     "Drishti IAS: Climate pledge for 2035",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-nationally-determined-contribution-2031-2035"
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Climate pledge",
-   "t": "The goal is 3.5 to 4 billion tonnes of extra storage by 2035.",
+   "k": "Impact on climate",
+   "h": "Store",
+   "t": "30.43 billion tonnes of CO2 equivalent.",
    "s": [
     [
-     "Drishti IAS: Climate pledge for 2035",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-nationally-determined-contribution-2031-2035"
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Climate harm if lost",
-   "t": "Himalayan states lost 1,072 sq km in 2019 to 2021, which adds to landslides and soil loss.",
+   "k": "Impact on climate",
+   "h": "Promise",
+   "t": "2.29 billion tonnes of the extra 2.5 to 3 billion due by 2030 was reached.",
    "s": [
     [
-     "Drishti IAS: Resilient Himalayan region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Impact on climate",
+   "h": "Reverse flow",
+   "t": "Fire and felling send the carbon back (standard text).",
+   "s": [
+    [
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Native mix, not one species",
-   "t": "Pay for survival of mixed native trees after five years, not for saplings planted (our suggestion).",
+   "h": "Heal before planting",
+   "t": "Let degraded forest regrow by protection, with village forest rights and a share of income (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Forest report 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/18th-india-state-of-forest-report-2023"
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Village forest rights",
-   "t": "Give gram sabhas a share of forest income so that they stop fires and felling (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Forest report 2023",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/18th-india-state-of-forest-report-2023"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs3-17": [

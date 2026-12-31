@@ -4119,108 +4119,100 @@
  ],
  "cse-mains-2025-gs1-15": [
   {
-   "k": "scheme",
-   "h": "Where to build: PM Gati Shakti",
-   "t": "A GIS map with over 200 layers helps 16 ministries choose routes and sites together.",
+   "k": "Who does what",
+   "h": "Remote sensing sees, drones look closely, GIS joins, AI finds the pattern",
+   "t": "One line to begin the answer (our wording).",
    "s": [
     [
-     "Drishti IAS: Three years of PM Gati Shakti",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/3-years-of-pm-gatishakti-national-master-plan"
+     "PIB on drones, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217793801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Village maps: SVAMITVA",
-   "t": "Drones map homes in over 6 lakh villages, so owners get property papers.",
+   "k": "Locational planning",
+   "h": "Best site",
+   "t": "GIS layers of road, slope, water and people. AI ranks sites for a hospital or depot (our example).",
    "s": [
     [
-     "Drishti IAS: Geospatial technology",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/geospatial-technology"
+     "PIB on drones, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217793801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "City zoning: Delhi Master Plan 2041",
-   "t": "GIS data is used for land-use zones and growth.",
+   "k": "Locational planning",
+   "h": "PM GatiShakti",
+   "t": "A map platform used to plan roads, rail and ports together (standard text).",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "PIB on industrial corridors, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026226805701.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Disaster: Kerala floods, 2018",
-   "t": "Drones mapped flooded areas and guided rescue teams.",
+   "k": "Areal planning",
+   "h": "Villages",
+   "t": "SVAMITVA drones have mapped 3.30 lakh villages. 3.24 crore property cards are ready.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "PIB on drone land surveys, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287265&reg=1&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Farm planning: Digital Agriculture Mission",
-   "t": "AI and drones watch crops, soil and irrigation.",
+   "k": "Areal planning",
+   "h": "Farms and floods",
+   "t": "Drones are used for crop loss, disaster and rail checks.",
    "s": [
     [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "All-weather eyes: NISAR",
-   "t": "Its radar data, released from July 2026, shows soil moisture at 100 metre detail.",
-   "s": [
-    [
-     "Drishti IAS: Department of Space review 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026"
+     "PIB on drones, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217793801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit: old land records",
-   "t": "By 2024 only 13 States had digitised them, which slows projects.",
+   "k": "Areal planning",
+   "h": "City",
+   "t": "AI on satellite images can spot new slums and filled lakes (our example).",
    "s": [
     [
-     "Drishti IAS: Three years of PM Gati Shakti",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/3-years-of-pm-gatishakti-national-master-plan"
+     "PIB on drones, February 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026217793801.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Limits",
+   "h": "Data and people",
+   "t": "Old maps, privacy, and few trained staff in small towns (our reading).",
+   "s": [
+    [
+     "PIB on drone land surveys, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287265&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "One map for the district",
-   "t": "Give each District Planning Committee a login to the Gati Shakti map (our suggestion).",
+   "h": "One geo-cell per district",
+   "t": "Give each District Planning Committee a small GIS team and open maps (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Three years of PM Gati Shakti",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/3-years-of-pm-gatishakti-national-master-plan"
+     "Text of Article 243ZD",
+     "https://www.constitutionofindia.net/articles/article-243zd-committee-for-district-planning/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Check AI on the ground",
-   "t": "Walk a sample of sites before final decisions, as AI can misread huts or wetlands (our suggestion).",
-   "s": [
-    [
-     "Drishti, solved GS 1 paper 2025",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs3-05": [
@@ -4590,109 +4582,112 @@
  ],
  "cse-mains-2025-gs1-04": [
   {
-   "k": "data",
-   "h": "Speed",
-   "t": "The world’s seas rose 5.9 mm in 2024 alone.",
+   "k": "Effects",
+   "h": "Land lost",
+   "t": "Half of Tuvalu’s main island may go under in 30 years. Most of it is about 2 metres high.",
    "s": [
     [
-     "Drishti IAS: UN Declaration on Sea-Level Rise",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/un-declaration-on-sea-level-rise"
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Tuvalu",
-   "t": "About 2 metres above the sea. Most of its land may go under by 2050.",
+   "k": "Effects",
+   "h": "Salt in wells",
+   "t": "Drinking water and taro pits turn salty before the land drowns (standard text).",
    "s": [
     [
-     "Drishti IAS: Tuvalu",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tuvalu-1"
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "First planned climate move",
-   "t": "Australia takes 280 people of Tuvalu each year under a 2023 treaty.",
+   "k": "Effects",
+   "h": "Health",
+   "t": "62% of key health centres in the Pacific face the sea.",
    "s": [
     [
-     "Drishti IAS: Tuvalu",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tuvalu-1"
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
+   "k": "Effects",
+   "h": "Coral and fish",
+   "t": "Dying reefs remove food and the natural sea wall (standard text).",
+   "s": [
+    [
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Examples",
    "h": "Maldives",
-   "t": "Average ground is about 1.5 metres above the sea.",
+   "t": "About 80% of it is under 1 metre high (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Income hit",
-   "t": "Dying coral hurts both fishing and tourism.",
+   "k": "Examples",
+   "h": "Kiribati",
+   "t": "It bought land in Fiji in 2014 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Will the country still exist?",
-   "t": "A UN declaration says a state keeps its seat and sea rights even if its land goes under.",
-   "s": [
-    [
-     "Drishti IAS: UN Declaration on Sea-Level Rise",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/un-declaration-on-sea-level-rise"
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "World Court, 2025",
-   "t": "States can be held responsible for climate harm. Vanuatu had asked for this opinion.",
+   "k": "Is the State itself lost?",
+   "h": "Australia-Tuvalu treaty, 2023",
+   "t": "Australia will treat Tuvalu as a State even if its land changes, and gives a climate visa.",
    "s": [
     [
-     "Drishti IAS: World Court on climate duties",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/icjs-advisory-on-state-duties-for-climate-action"
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Is the State itself lost?",
+   "h": "Sea rights",
+   "t": "A UN resolution of May 2026 backs the view that sea zones stay even if the coast moves back.",
+   "s": [
+    [
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Easy climate money",
-   "t": "Give small islands grants, not loans, with a one-page form (our suggestion).",
+   "h": "India’s part",
+   "t": "Offer island States storm warning, water plants and coral work through the CDRI (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Ten years of the Paris Agreement",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-paris-agreement"
+     "Stimson Center on Pacific islands, 2026",
+     "https://www.stimson.org/2026/as-sea-levels-rise-where-do-countries-end-united-nations-anchors-maritime-boundaries/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Climate visas in the region",
-   "t": "Copy the Tuvalu deal for other low islands (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Tuvalu",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tuvalu-1"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs3-07": [
@@ -4937,113 +4932,116 @@
  ],
  "cse-mains-2025-gs1-19": [
   {
-   "k": "data",
-   "h": "Why they clash",
-   "t": "The poor live off forests, rivers and land, so a ban hits them first.",
+   "k": "Where they clash",
+   "h": "Forest and home",
+   "t": "Parks and tree-planting can push out forest dwellers (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "PIB on the State of Forest Report 2023",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2086742&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Western Ghats: Gadgil, 2011",
-   "t": "Wanted strict protection over the whole range.",
+   "k": "Where they clash",
+   "h": "Coal jobs",
+   "t": "Closing mines hurts Jharkhand and Odisha before others (our reading).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they clash",
+   "h": "Costly clean goods",
+   "t": "A poor home cannot pay first for solar or an electric vehicle (our reading).",
+   "s": [
+    [
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they agree",
+   "h": "The poor lose first",
+   "t": "Heat and flood hit those who work outdoors. Farm workers face 35 times the risk of death from heat.",
+   "s": [
+    [
+     "FAO-WMO report on heat and farming",
+     "https://wmo.int/media/news/fao-and-wmo-report-highlights-extreme-heat-risks-agriculture"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they agree",
+   "h": "Green work",
+   "t": "Mangrove, pond and forest work gives wages under rural job schemes (standard text).",
+   "s": [
+    [
+     "PIB on mangroves, 2025",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2115836"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where they agree",
+   "h": "India shows both",
+   "t": "24.82 crore left poverty in nine years, while non-fossil power reached 55.9%.",
+   "s": [
+    [
+     "PIB on multidimensional poverty, 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1996271"
     ],
     [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Western Ghats: Kasturirangan, 2013",
-   "t": "Kept 37% of the area under strict cover to save livelihoods.",
+   "k": "Words to quote",
+   "h": "Indira Gandhi, Stockholm, 1972",
+   "t": "“Are not poverty and need the greatest polluters?” (standard text)",
    "s": [
     [
-     "Drishti IAS: Landslides and prevention",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/landslide-and-preventive-measures"
+     "UNDP climate data on crops",
+     "https://www.undp.org/node/554066"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Great Nicobar",
-   "t": "A 72,000 crore rupee project is planned on land where the Shompen tribe has forest rights.",
+   "k": "Words to quote",
+   "h": "Supreme Court, 1996",
+   "t": "Vellore case: sustainable development is part of our law.",
    "s": [
     [
-     "Drishti IAS: Great Nicobar project",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/great-nicobar-island-project-conundrum"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Other side: poor suffer most",
-   "t": "Dirty air, floods and dry wells also hurt the poor first (our point).",
-   "s": [
-    [
-     "Drishti IAS: Air-quality governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-air-quality-governance"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Both can win: Niyamgiri",
-   "t": "12 gram sabhas said no to a mine in 2013 and kept forest, faith and income.",
-   "s": [
-    [
-     "Drishti IAS: Niyamgiri Hills",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/niyamgiri-hills"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "scheme",
-   "h": "Laws that balance",
-   "t": "Forest Rights Act, 2006 and the land acquisition law of 2013.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "Vellore Citizens judgment, 1996",
+     "https://api.sci.gov.in/jonew/judis/15202.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Pay for protection",
-   "t": "Give villages near parks a yearly payment for the forest they save (our suggestion).",
+   "h": "Pay before the shift",
+   "t": "Start a just-transition fund for coal districts from the coal cess (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
+     "PIB, Renewable Energy year review, 2026",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355165&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Green jobs first",
-   "t": "Hire local people for solar parks, wetlands and tree care before outside workers (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2025 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-1-2025"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs3-17": [

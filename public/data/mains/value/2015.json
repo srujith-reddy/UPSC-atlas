@@ -4751,130 +4751,88 @@
  ],
  "cse-mains-2015-gs1-15": [
   {
-   "k": "data",
-   "h": "Delhi: no sea",
-   "t": "Mumbai and Kolkata get sea winds that clear the air. Delhi is far inland (our point).",
+   "k": "The site",
+   "h": "No sea",
+   "t": "Mumbai and Kolkata get sea breezes that clear the air. Delhi is far inland (standard text).",
    "s": [
     [
-     "Drishti IAS: Delhi’s winter smog",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/battling-the-winter-smog-delhi-s-pollution-predicament"
+     "TERI-ARAI study of Delhi’s PM2.5",
+     "https://www.teriin.org/press-release/strong-policies-needed-clean-delhi-ncr-air-2025-arai-teri-report"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Delhi: winter lid",
-   "t": "Cold air near the ground traps smoke. This is temperature inversion.",
+   "k": "The site",
+   "h": "Winter lid",
+   "t": "Cold, still air near the ground traps smoke (inversion) (standard text).",
    "s": [
     [
-     "Drishti IAS: Delhi’s winter smog",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/battling-the-winter-smog-delhi-s-pollution-predicament"
+     "PIB on Delhi’s air, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2210305&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Delhi: wind from farms",
-   "t": "72% of its winter wind comes from the north-west, where stubble is burnt.",
+   "k": "The site",
+   "h": "Upwind smoke and dust",
+   "t": "Crop fires in Punjab and Haryana, and Thar dust in summer (standard text).",
    "s": [
     [
-     "Drishti IAS: Delhi’s winter smog",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/battling-the-winter-smog-delhi-s-pollution-predicament"
+     "TERI-ARAI study of Delhi’s PM2.5",
+     "https://www.teriin.org/press-release/strong-policies-needed-clean-delhi-ncr-air-2025-arai-teri-report"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Delhi: stubble",
-   "t": "It gave 25% of the pollution in 2021.",
+   "k": "Sources",
+   "h": "TERI-ARAI study",
+   "t": "Transport 17 to 28%, industry 22 to 30%, dust 17 to 38% and burning 14 to 15% of PM2.5.",
    "s": [
     [
-     "Drishti IAS: Delhi’s winter smog",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/battling-the-winter-smog-delhi-s-pollution-predicament"
+     "TERI-ARAI study of Delhi’s PM2.5",
+     "https://www.teriin.org/press-release/strong-policies-needed-clean-delhi-ncr-air-2025-arai-teri-report"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Delhi: vehicles",
-   "t": "They give about 25% of its fine particles.",
+   "k": "The calendar proves it",
+   "h": "Months",
+   "t": "Delhi’s average AQI was 306 in January 2025. Only 79 days in the year were good or satisfactory.",
    "s": [
     [
-     "Drishti IAS: Delhi’s winter smog",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/battling-the-winter-smog-delhi-s-pollution-predicament"
+     "PIB on Delhi’s air, 2025",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2210305&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Dust",
-   "t": "Desert dust from Rajasthan and building work add more (our point).",
+   "k": "Progress",
+   "h": "PM2.5",
+   "t": "130.91 in 2016, and 79.68 micrograms in 2026 (to mid-December).",
    "s": [
     [
-     "Drishti IAS: Delhi’s winter smog",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/battling-the-winter-smog-delhi-s-pollution-predicament"
+     "PIB on Delhi’s air, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352365&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Not a safe two",
-   "t": "Kolkata and Chennai were in the bottom five of the 2026 clean air survey.",
-   "s": [
-    [
-     "Drishti IAS: Clean air survey 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/swachh-vayu-sarvekshan-2026"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Step plan (GRAP)",
-   "t": "Building work and vehicles are stopped in stages as the air gets worse.",
-   "s": [
-    [
-     "Drishti IAS: Air-quality governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-air-quality-governance"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Good sign",
-   "t": "Stubble burning in Punjab and Haryana fell by half in 2025 against 2024.",
-   "s": [
-    [
-     "Drishti IAS: Air-quality governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-air-quality-governance"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Pay for straw",
-   "t": "Fix a price for straw at power plants before the harvest (our suggestion).",
+   "h": "Clean the airshed",
+   "t": "Let the air commission set one yearly cut for all NCR States, by source, and publish it (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Delhi’s winter smog",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/battling-the-winter-smog-delhi-s-pollution-predicament"
+     "PIB on Delhi’s air, December 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352365&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Bus lanes first",
-   "t": "Add electric buses in lanes of their own before the winter (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Air-quality governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-indias-air-quality-governance"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs3-15": [
@@ -5008,120 +4966,100 @@
  ],
  "cse-mains-2015-gs1-17": [
   {
-   "k": "data",
-   "h": "Agree: too many visitors",
-   "t": "Kedarnath can really take 9,833 people a day.",
+   "k": "Proof of the limit",
+   "h": "Crowds",
+   "t": "About 27 lakh visitors each went to Kullu and Shimla in 2025.",
    "s": [
     [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "ThePrint on the Supreme Court panel, October 2026",
+     "https://theprint.in/india/review-hydro-highway-projects-sc-panel-recommends-measures-to-protect-himachal-ecosystem/3084563/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: waste",
-   "t": "The Indian Himalaya makes 50 to 80 lakh tonnes a year, most of it hard to recycle.",
+   "k": "Proof of the limit",
+   "h": "Roads",
+   "t": "About 60% of Himachal’s road network is prone to landslides.",
    "s": [
     [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "ThePrint on the Supreme Court panel, October 2026",
+     "https://theprint.in/india/review-hydro-highway-projects-sc-panel-recommends-measures-to-protect-himachal-ecosystem/3084563/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: water",
-   "t": "About half of the springs are drying.",
+   "k": "Proof of the limit",
+   "h": "Supreme Court, 2025",
+   "t": "It warned that Himachal may “vanish in thin air”.",
    "s": [
     [
-     "Drishti IAS: Resilient Himalayan region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+     "Supreme Court Observer on Himachal",
+     "https://www.scobserver.in/journal/supreme-court-defends-himachal-pradeshs-ecology/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Agree: sinking town",
-   "t": "Joshimath sank by over 30 cm in some parts in two years.",
+   "k": "Proof of the limit",
+   "h": "Joshimath",
+   "t": "The town sank in January 2023 (standard text).",
    "s": [
     [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "ThePrint on the Supreme Court panel, October 2026",
+     "https://theprint.in/india/review-hydro-highway-projects-sc-panel-recommends-measures-to-protect-himachal-ecosystem/3084563/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Not tourism alone",
-   "t": "Roads, dams and warming also hurt. The Himalaya warms about 50% faster than the world.",
+   "k": "It is not only tourism",
+   "h": "Dams and highways",
+   "t": "The Court’s panel wants a check on hydropower above 2,000 metres, and on road projects.",
    "s": [
     [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "ThePrint on the Supreme Court panel, October 2026",
+     "https://theprint.in/india/review-hydro-highway-projects-sc-panel-recommends-measures-to-protect-himachal-ecosystem/3084563/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Tourism also feeds",
-   "t": "It gives over 10% of hill states’ income.",
+   "k": "It is not only tourism",
+   "h": "Warming",
+   "t": "Himalayan glaciers are losing mass at a faster rate.",
    "s": [
     [
-     "Drishti IAS: Resilient Himalayan region",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/towards-resilient-indian-himalayan-region"
+     "PIB on Himalayan glaciers, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2150828"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Uneven load",
-   "t": "A few towns are full while other valleys get hardly any visitor (our point).",
+   "k": "Other side",
+   "h": "Livelihood",
+   "t": "Hotels, taxis and guides give jobs where farms are small (our reading).",
    "s": [
     [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "ThePrint on the Supreme Court panel, October 2026",
+     "https://theprint.in/india/review-hydro-highway-projects-sc-panel-recommends-measures-to-protect-himachal-ecosystem/3084563/"
     ]
-   ]
-  },
-  {
-   "k": "practice",
-   "h": "Himachal’s refund scheme",
-   "t": "Cash for returned plastic packs since 2025.",
-   "s": [
-    [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Spread the season",
-   "t": "Lower fees in off months and promote new village circuits (our suggestion).",
+   "h": "Cap by site",
+   "t": "Fix a daily limit after a carrying-capacity study, and sell entry online, as the panel’s report allows.",
    "s": [
     [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
+     "ThePrint on the Supreme Court panel, October 2026",
+     "https://theprint.in/india/review-hydro-highway-projects-sc-panel-recommends-measures-to-protect-himachal-ecosystem/3084563/"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Green fee for the town",
-   "t": "Charge a small fee per vehicle and spend it only on waste and water there (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Himalaya, January 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-a-resilient-indian-himalayan-region"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs3-16": [

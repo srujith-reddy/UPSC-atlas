@@ -2992,92 +2992,89 @@
  ],
  "cse-mains-2011-gs1-04a": [
   {
-   "k": "committee",
-   "h": "Damodaran Committee, 2011",
-   "t": "Set up by the RBI. It gave its report in August 2011.",
+   "k": "The committee",
+   "h": "Set up and report",
+   "t": "The RBI formed it under M. Damodaran, and put out its report on 3 August 2011.",
    "s": [
     [
      "RBI press release, 3 August 2011",
      "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=24833"
+    ],
+    [
+     "RBI, Damodaran Committee report, 2011",
+     "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=645"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "One number for all banks",
-   "t": "A toll-free common number for complaints and lost cards.",
+   "k": "The committee",
+   "h": "Line of committees",
+   "t": "It followed Goiporia (1990) and Tarapore (2004).",
    "s": [
     [
-     "RBI press release, 3 August 2011",
-     "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=24833"
+     "RBI, Damodaran Committee report, 2011",
+     "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=645"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
+   "k": "Main recommendations",
+   "h": "One number",
+   "t": "A common toll-free call number for all banks.",
+   "s": [
+    [
+     "RBI, Damodaran Committee report, 2011",
+     "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=645"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Main recommendations",
    "h": "No loss to the customer",
    "t": "Zero liability for fraud in ATM and online payments.",
    "s": [
     [
-     "RBI press release, 3 August 2011",
-     "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=24833"
+     "RBI, Damodaran Committee report, 2011",
+     "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=645"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
+   "k": "Main recommendations",
    "h": "Basic account",
    "t": "A plain savings account without a minimum balance.",
    "s": [
     [
-     "RBI press release, 3 August 2011",
-     "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=24833"
+     "RBI, Damodaran Committee report, 2011",
+     "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=645"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Officer for complaints",
-   "t": "A Chief Customer Service Officer in each bank.",
+   "k": "Main recommendations",
+   "h": "Loans",
+   "t": "No penalty for closing a floating-rate home loan early.",
    "s": [
     [
-     "RBI press release, 3 August 2011",
-     "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=24833"
-    ],
-    [
-     "GKToday: Damodaran Committee",
-     "https://www.gktoday.in/m-damodaran-committee-on-banking-customer-service"
+     "RBI, Damodaran Committee report, 2011",
+     "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=645"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Fair loans",
-   "t": "Same floating rate for old and new home loan customers, and payment for lost title deeds.",
+   "k": "Main recommendations",
+   "h": "Complaints",
+   "t": "A senior officer in each bank to answer for customer service.",
    "s": [
     [
-     "RBI press release, 3 August 2011",
-     "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=24833"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Safer deposits",
-   "t": "Raise deposit insurance from 1 lakh to 5 lakh rupees.",
-   "s": [
-    [
-     "RBI press release, 3 August 2011",
-     "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=24833"
-    ],
-    [
-     "GKToday: Damodaran Committee",
-     "https://www.gktoday.in/m-damodaran-committee-on-banking-customer-service"
+     "RBI, Damodaran Committee report, 2011",
+     "https://www.rbi.org.in/scripts/PublicationReportDetails.aspx?ID=645"
     ]
    ],
    "top": 1
@@ -3085,49 +3082,61 @@
  ],
  "cse-mains-2011-gs1-07b": [
   {
-   "k": "data",
-   "h": "The gap",
-   "t": "Older indices covered only some groups, such as industrial workers and farm labour.",
+   "k": "Why",
+   "h": "Old indices were narrow",
+   "t": "They followed only industrial workers and farm and rural labour.",
    "s": [
     [
-     "Arthapedia: CPI Urban and Rural",
-     "https://ies.gov.in/index.php/arthapedia/concept/consumer-price-indexurban-and-consumer-price-indexrural"
+     "PIB on the new price index, 2012",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=81204&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The new series",
-   "t": "Rural, urban and combined indices from January 2011, with base year 2010.",
+   "k": "Why",
+   "h": "New one is for all",
+   "t": "It covers the whole rural and urban population.",
    "s": [
     [
-     "Arthapedia: CPI Urban and Rural",
-     "https://ies.gov.in/index.php/arthapedia/concept/consumer-price-indexurban-and-consumer-price-indexrural"
+     "PIB on the new price index, 2012",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=81204&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Wide cover",
-   "t": "310 towns and 1,181 villages.",
+   "k": "Features",
+   "h": "Date",
+   "t": "Released on 18 February 2011, with 2010 = 100.",
    "s": [
     [
-     "Arthapedia: CPI Urban and Rural",
-     "https://ies.gov.in/index.php/arthapedia/concept/consumer-price-indexurban-and-consumer-price-indexrural"
+     "PIB on the new price index, 2012",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=81204&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Use later",
-   "t": "The RBI’s inflation target since 2016 is based on this index.",
+   "k": "Features",
+   "h": "Food weight",
+   "t": "59.31% in villages, 37.15% in cities and 49.71% together.",
    "s": [
     [
-     "Drishti IAS: Ten years of inflation targeting",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/a-decade-of-flexible-inflation-targeting-in-india"
+     "PIB on the new price index, 2012",
+     "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=81204&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Features",
+   "h": "Later",
+   "t": "The base is now 2024, and old items such as the VCR are out.",
+   "s": [
+    [
+     "PIB on the CPI with base 2024",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227012&reg=3&lang=1"
     ]
    ],
    "top": 1
@@ -3443,60 +3452,61 @@
  ],
  "cse-mains-2011-gs1-09c": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "What",
-   "t": "A planned final version of India’s Kaveri fighter engine. It was to be lighter and stronger.",
+   "t": "A planned final version of the Kaveri jet engine, to be made with a foreign partner (standard text).",
    "s": [
     [
-     "Wikipedia: Kaveri engine",
-     "https://en.wikipedia.org/wiki/GTRE_GTX-35VS_Kaveri"
+     "IDSA brief on the Kaveri engine, 2026",
+     "https://idsa.in/publisher/issuebrief/the-strategic-imperative-for-kaveri-2-0"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Plan",
-   "t": "DRDO’s engine lab wanted a foreign partner. Snecma of France was in talks.",
+   "k": "Points",
+   "h": "Why",
+   "t": "Kaveri gave 70 to 72 kN with afterburner. The aim was 81 to 85 kN.",
    "s": [
     [
-     "Wikipedia: Kaveri engine",
-     "https://en.wikipedia.org/wiki/GTRE_GTX-35VS_Kaveri"
+     "IDSA brief on the Kaveri engine, 2026",
+     "https://idsa.in/publisher/issuebrief/the-strategic-imperative-for-kaveri-2-0"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Need",
-   "t": "The Air Force wanted 90 to 95 kN of thrust. Kaveri reached about 70 kN.",
+   "k": "Points",
+   "h": "Other faults",
+   "t": "It weighed about 1,235 kg against a target of 1,100 kg.",
    "s": [
     [
-     "Wikipedia: Kaveri engine",
-     "https://en.wikipedia.org/wiki/GTRE_GTX-35VS_Kaveri"
+     "IDSA brief on the Kaveri engine, 2026",
+     "https://idsa.in/publisher/issuebrief/the-strategic-imperative-for-kaveri-2-0"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Later",
-   "t": "Work with Snecma did not succeed, and the original programme ended in 2014.",
+   "k": "Points",
+   "h": "Tejas link cut",
+   "t": "The engine was separated from the Tejas in September 2008.",
    "s": [
     [
-     "Wikipedia: Kaveri engine",
-     "https://en.wikipedia.org/wiki/GTRE_GTX-35VS_Kaveri"
+     "IDSA brief on the Kaveri engine, 2026",
+     "https://idsa.in/publisher/issuebrief/the-strategic-imperative-for-kaveri-2-0"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Now",
-   "t": "A version without afterburner, about 48.5 kN, is meant for the Ghatak drone.",
+   "t": "A dry version gave 48.5 kN in Russian tests, and is meant for the Ghatak drone.",
    "s": [
     [
-     "Wikipedia: Kaveri engine",
-     "https://en.wikipedia.org/wiki/GTRE_GTX-35VS_Kaveri"
+     "IDSA brief on the Kaveri engine, 2026",
+     "https://idsa.in/publisher/issuebrief/the-strategic-imperative-for-kaveri-2-0"
     ]
    ],
    "top": 1
@@ -4007,51 +4017,52 @@
  ],
  "cse-mains-2011-gs1-09d": [
   {
-   "k": "data",
-   "h": "What",
-   "t": "A small gamma camera images the breast after a tracer is injected. Tumours take up more of it.",
+   "k": "Points",
+   "h": "How it works",
+   "t": "A tracer is injected, and tumours take up more of it. A small gamma camera shows them.",
    "s": [
     [
-     "RSNA: Molecular breast imaging",
+     "Radiological Society on molecular breast imaging",
      "https://www.rsna.org/news/2015/june/molecular-breast-imaging-may-increase-cancer-detection"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Best use",
-   "t": "Women with dense breasts, where an X-ray mammogram can miss tumours.",
+   "t": "Women with dense breasts, where an X-ray can miss a tumour.",
    "s": [
     [
-     "RSNA: Molecular breast imaging",
+     "Radiological Society on molecular breast imaging",
      "https://www.rsna.org/news/2015/june/molecular-breast-imaging-may-increase-cancer-detection"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Proof",
-   "t": "In 1,442 such women, invasive cancers found rose from 1.9 to 8.8 per 1,000.",
+   "t": "Invasive cancers found rose from 1.9 to 8.8 per 1,000 women screened.",
    "s": [
     [
-     "RSNA: Molecular breast imaging",
+     "Radiological Society on molecular breast imaging",
      "https://www.rsna.org/news/2015/june/molecular-breast-imaging-may-increase-cancer-detection"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Limit",
-   "t": "Radiation is higher, about 2.4 against 0.5 mSv, and it is not widely available.",
+   "t": "More radiation than a mammogram, and few hospitals have it.",
    "s": [
     [
-     "RSNA: Molecular breast imaging",
+     "Radiological Society on molecular breast imaging",
      "https://www.rsna.org/news/2015/june/molecular-breast-imaging-may-increase-cancer-detection"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs2-05k": [
@@ -4105,62 +4116,52 @@
  ],
  "cse-mains-2011-gs1-07a": [
   {
-   "k": "data",
-   "h": "What",
-   "t": "Yearly tiger counts inside each reserve, between the national counts held every four years (our wording).",
+   "k": "What",
+   "h": "Yearly count",
+   "t": "Tigers are assessed each year inside every reserve, between the four-yearly national counts.",
    "s": [
     [
-     "Drishti IAS: Tiger census 2022",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tiger-census-2022"
+     "PIB on the tiger estimation, 2018",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1519351&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How",
-   "t": "Camera traps photograph tigers. Each tiger’s stripes are different.",
+   "k": "What",
+   "h": "Method",
+   "t": "Camera-trap photographs go to a national store. Each tiger’s stripes differ.",
    "s": [
     [
-     "Drishti IAS: Tiger census 2022",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tiger-census-2022"
+     "PIB on the tiger estimation, 2018",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1519351&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why",
-   "t": "It shows a fall in numbers quickly, so that poaching can be stopped (our point).",
+   "k": "Use",
+   "h": "For field directors",
+   "t": "They know their resident tigers, so a missing one is noticed quickly.",
    "s": [
     [
-     "Drishti IAS: Tiger census 2022",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tiger-census-2022"
+     "PIB on the tiger estimation, 2018",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1519351&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Later growth",
-   "t": "The 2022 count used 32,588 camera places and 4.7 crore photographs.",
-   "s": [
-    [
-     "Drishti IAS: Tiger census 2022",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/tiger-census-2022"
-    ]
-   ]
-  },
-  {
-   "k": "data",
+   "k": "Use",
    "h": "Result",
-   "t": "Tigers reached 3,682 in 2022.",
+   "t": "Tigers reached 3,682 in 2022. India has about 70% of the world’s wild tigers.",
    "s": [
     [
-     "Drishti IAS: Wildlife conservation in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wildlife-conservation-in-india-3"
+     "PIB on tigers, July 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026728934601.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs2-05h": [
@@ -4237,62 +4238,52 @@
  ],
  "cse-mains-2011-gs1-09a": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "What",
-   "t": "A BARC method that turns kitchen, farm and market waste into gas and manure.",
+   "t": "A BARC method that turns kitchen and market waste into gas and manure.",
    "s": [
     [
-     "BARC: Nisargruna plant",
+     "BARC, Nisargruna plant",
      "https://barc.gov.in/technologies/kitchen/kitchen_br.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "How",
-   "t": "Waste is made into slurry. One tank works with air and the next without air.",
+   "t": "Waste becomes slurry. One tank works with air, and the next without air.",
    "s": [
     [
-     "BARC: Nisargruna plant",
+     "BARC, Nisargruna plant",
      "https://barc.gov.in/technologies/kitchen/kitchen_br.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Gain",
-   "t": "Cooking gas or power, weed-free manure and about 70% of the water back.",
+   "t": "Cooking gas or power, weed-free manure, and much of the water back.",
    "s": [
     [
-     "BARC: Nisargruna plant",
+     "BARC, Nisargruna plant",
      "https://barc.gov.in/technologies/kitchen/kitchen_br.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Size",
-   "t": "A one-tonne plant needs only about 100 sq m and two workers.",
+   "k": "Points",
+   "h": "Space",
+   "t": "A one-tonne plant needs about 100 sq m and two workers.",
    "s": [
     [
-     "BARC: Nisargruna plant",
+     "BARC, Nisargruna plant",
      "https://barc.gov.in/technologies/kitchen/kitchen_br.html"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Use",
-   "t": "BARC lists 160 working plants in India.",
-   "s": [
-    [
-     "BARC: Nisargruna plant",
-     "https://barc.gov.in/technologies/kitchen/kitchen_br.html"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs2-05b": [
@@ -5440,110 +5431,101 @@
  ],
  "cse-mains-2011-gs1-10e": [
   {
-   "k": "data",
+   "k": "Points",
+   "h": "In news",
+   "t": "Ramon Magsaysay Award, 2011.",
+   "s": [
+    [
+     "Ramon Magsaysay Award citation, Nileema Mishra",
+     "https://rmaward.asia/rmawardees/mishra-nileema/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Points",
    "h": "Who",
-   "t": "Social worker from Bahadarpur village in Jalgaon district, Maharashtra.",
+   "t": "A social worker from Bahadarpur village in Maharashtra.",
    "s": [
     [
-     "Wikipedia: Nileema Mishra",
-     "https://en.wikipedia.org/wiki/Nileema_Mishra"
+     "Ramon Magsaysay Award citation, Nileema Mishra",
+     "https://rmaward.asia/rmawardees/mishra-nileema/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why in news, 2011",
-   "t": "She won the Ramon Magsaysay Award for Emergent Leadership.",
+   "k": "Points",
+   "h": "Work",
+   "t": "Self-help groups and small loans for village women, so that they need no charity.",
    "s": [
     [
-     "Wikipedia: Nileema Mishra",
-     "https://en.wikipedia.org/wiki/Nileema_Mishra"
+     "Ramon Magsaysay Award citation, Nileema Mishra",
+     "https://rmaward.asia/rmawardees/mishra-nileema/"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Her work",
-   "t": "Her group, Bhagini Nivedita Gramin Vigyan Niketan, runs self-help groups and small loans for poor village women.",
-   "s": [
-    [
-     "Wikipedia: Nileema Mishra",
-     "https://en.wikipedia.org/wiki/Nileema_Mishra"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Later",
-   "t": "She received the Padma Shri in 2013.",
-   "s": [
-    [
-     "Wikipedia: Nileema Mishra",
-     "https://en.wikipedia.org/wiki/Nileema_Mishra"
-    ]
-   ]
   }
  ],
  "cse-mains-2011-gs1-10d": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "Who",
    "t": "Goalkeeper of the Indian men’s hockey team, from Kerala.",
    "s": [
     [
-     "Wikipedia: P. R. Sreejesh",
-     "https://en.wikipedia.org/wiki/P._R._Sreejesh"
+     "Olympic Council of Asia on Sreejesh",
+     "https://oca.asia/news/6171-indian-hockey-great-pr-sreejesh-honoured-with-padma-bhushan-award.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why in news, 2011",
-   "t": "He saved two penalty strokes against Pakistan in the Asian Champions Trophy final at Ordos, China.",
+   "k": "Points",
+   "h": "In news",
+   "t": "He saved penalty strokes against Pakistan in the 2011 Asian Champions Trophy final (standard text).",
    "s": [
     [
-     "Wikipedia: P. R. Sreejesh",
-     "https://en.wikipedia.org/wiki/P._R._Sreejesh"
+     "Olympic Council of Asia on Sreejesh",
+     "https://oca.asia/news/6171-indian-hockey-great-pr-sreejesh-honoured-with-padma-bhushan-award.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Later",
-   "t": "Olympic bronze at Tokyo and at Paris 2024, Khel Ratna in 2021 and Padma Bhushan in 2025.",
+   "t": "Olympic bronze at Tokyo and Paris, and the Padma Bhushan in 2025.",
    "s": [
     [
-     "Wikipedia: P. R. Sreejesh",
-     "https://en.wikipedia.org/wiki/P._R._Sreejesh"
+     "Olympic Council of Asia on Sreejesh",
+     "https://oca.asia/news/6171-indian-hockey-great-pr-sreejesh-honoured-with-padma-bhushan-award.html"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs1-10g": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "Who",
-   "t": "Marathi actress who works in films, television and theatre.",
+   "t": "A Marathi actress of films, television and theatre.",
    "s": [
     [
-     "Wikipedia: Aishwarya Narkar",
-     "https://en.wikipedia.org/wiki/Aishwarya_Narkar"
+     "The Weekend Leader on Aishwarya Narkar",
+     "https://www.theweekendleader.com/Headlines/62904/aishwarya-narkar-saat-tareekh-is-a-story-that-needs-to-be-told.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Films of 2011",
-   "t": "Tambavyacha Vishnubala and Aanandache Dohi.",
+   "k": "Points",
+   "h": "Known for",
+   "t": "Family and women-centred roles over many years on the Marathi stage and screen (standard text).",
    "s": [
     [
-     "Wikipedia: Aishwarya Narkar",
-     "https://en.wikipedia.org/wiki/Aishwarya_Narkar"
+     "The Weekend Leader on Aishwarya Narkar",
+     "https://www.theweekendleader.com/Headlines/62904/aishwarya-narkar-saat-tareekh-is-a-story-that-needs-to-be-told.html"
     ]
    ],
    "top": 1
@@ -5551,61 +5533,40 @@
  ],
  "cse-mains-2011-gs1-10c": [
   {
-   "k": "data",
-   "h": "Why in news, 2011",
-   "t": "He was elected Kalon Tripa, head of the Tibetan government in exile. He took the oath on 8 August 2011.",
+   "k": "Points",
+   "h": "In news",
+   "t": "Elected Kalon Tripa, head of the Tibetan government in exile, in April 2011.",
    "s": [
     [
-     "Wikipedia: Lobsang Sangay",
-     "https://en.wikipedia.org/wiki/Lobsang_Sangay"
+     "Tibetan administration on the 2011 election",
+     "https://tibet.net/?p=2398"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Vote",
-   "t": "He won 55% of the votes. About 49,000 Tibetans voted.",
-   "s": [
-    [
-     "Wikipedia: Lobsang Sangay",
-     "https://en.wikipedia.org/wiki/Lobsang_Sangay"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Why it mattered",
-   "t": "In March 2011 the Dalai Lama gave up his political role, so real power went to the elected leader.",
-   "s": [
-    [
-     "Wikipedia: Lobsang Sangay",
-     "https://en.wikipedia.org/wiki/Lobsang_Sangay"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Points",
    "h": "Background",
-   "t": "He studied at Delhi University and holds a doctorate in law from Harvard.",
+   "t": "A Harvard-trained lawyer.",
    "s": [
     [
-     "Wikipedia: Lobsang Sangay",
-     "https://en.wikipedia.org/wiki/Lobsang_Sangay"
+     "Harvard Law School on Lobsang Sangay",
+     "https://hls.harvard.edu/today/lobsang-sangay-ll-m-96-s-j-d-04-named-prime-minister-of-the-tibetan-government-in-exile"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Later",
-   "t": "His post was renamed Sikyong in 2012. Penpa Tsering followed him in May 2021.",
+   "k": "Points",
+   "h": "Why it mattered",
+   "t": "The Dalai Lama gave up his political role that year (standard text).",
    "s": [
     [
-     "Wikipedia: Lobsang Sangay",
-     "https://en.wikipedia.org/wiki/Lobsang_Sangay"
+     "Tibetan administration on the 2011 election",
+     "https://tibet.net/?p=2398"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs2-08a": [
@@ -5659,98 +5620,103 @@
  ],
  "cse-mains-2011-gs1-09b": [
   {
-   "k": "practice",
-   "h": "Step 1: lay flat",
-   "t": "Lay the person on the back. If there is no injury, raise the legs about 30 cm.",
+   "k": "Steps in order",
+   "h": "Lay flat",
+   "t": "Put the person on the back. If there is no injury, raise the legs about 30 cm.",
    "s": [
     [
-     "Mayo Clinic: Fainting first aid",
+     "Mayo Clinic, fainting first aid",
      "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Step 2: loosen",
-   "t": "Open tight collars and belts. Keep the crowd back so that air can reach (second part is standard text).",
+   "k": "Steps in order",
+   "h": "Loosen and give air",
+   "t": "Open tight collar and belt. Keep the crowd back.",
    "s": [
     [
-     "Mayo Clinic: Fainting first aid",
+     "Mayo Clinic, fainting first aid",
+     "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
+    ],
+    [
+     "Indian Red Cross first aid manual",
+     "https://indianredcross.org/ircs/sites/default/files/FA-manual.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps in order",
+   "h": "Check breathing",
+   "t": "If there is none, start CPR and call 112 or 108 (numbers: standard text).",
+   "s": [
+    [
+     "Mayo Clinic, fainting first aid",
      "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Step 3: check breathing",
-   "t": "If the person is not breathing, start CPR and call for an ambulance.",
-   "s": [
-    [
-     "Mayo Clinic: Fainting first aid",
-     "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
+   "k": "Steps in order",
    "h": "One-minute rule",
-   "t": "If the person does not wake up within one minute, call the emergency number (108 or 112 in India, standard text).",
+   "t": "If the person does not wake in one minute, call for an ambulance.",
    "s": [
     [
-     "Mayo Clinic: Fainting first aid",
+     "Mayo Clinic, fainting first aid",
      "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "After waking",
-   "t": "Do not make the person stand up quickly. Press on any bleeding wound from the fall.",
+   "k": "Steps in order",
+   "h": "Do not",
+   "t": "Give nothing to eat or drink till fully awake, and do not make the person stand quickly (standard text).",
    "s": [
     [
-     "Mayo Clinic: Fainting first aid",
-     "https://www.mayoclinic.org/first-aid/fainting/basics/art-20056606"
+     "Indian Red Cross first aid manual",
+     "https://indianredcross.org/ircs/sites/default/files/FA-manual.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs1-10a": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "Who",
-   "t": "Officer serving with 15 Maratha Light Infantry.",
+   "t": "An officer with 15 Maratha Light Infantry.",
    "s": [
     [
-     "Wikipedia: Navdeep Singh",
-     "https://en.wikipedia.org/wiki/Navdeep_Singh_(Ashoka_Chakra)"
+     "Honourpoint, Lt Navdeep Singh",
+     "https://honourpoint.in/profile/lt-navdeep-singh-ac-2/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "What he did",
-   "t": "On 20 August 2011 he led an ambush on 17 armed infiltrators in Gurez, Kashmir. He killed four and pulled a wounded soldier to safety.",
+   "k": "Points",
+   "h": "Deed",
+   "t": "In August 2011 he led an ambush on infiltrators at Gurez, Kashmir, and died in the fight.",
    "s": [
     [
-     "Wikipedia: Navdeep Singh",
-     "https://en.wikipedia.org/wiki/Navdeep_Singh_(Ashoka_Chakra)"
+     "Honourpoint, Lt Navdeep Singh",
+     "https://honourpoint.in/profile/lt-navdeep-singh-ac-2/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Honour",
-   "t": "He died in the fight. He was given the Ashoka Chakra, the highest peacetime bravery award, in 2012.",
+   "t": "Ashoka Chakra, the highest peacetime bravery award, in 2012.",
    "s": [
     [
-     "Wikipedia: Navdeep Singh",
-     "https://en.wikipedia.org/wiki/Navdeep_Singh_(Ashoka_Chakra)"
+     "Honourpoint, Lt Navdeep Singh",
+     "https://honourpoint.in/profile/lt-navdeep-singh-ac-2/"
     ]
    ],
    "top": 1
@@ -5758,39 +5724,40 @@
  ],
  "cse-mains-2011-gs1-10f": [
   {
-   "k": "data",
+   "k": "Points",
    "h": "Who",
-   "t": "Indian women’s kabaddi player.",
+   "t": "A player of the Indian women’s kabaddi team.",
    "s": [
     [
-     "Wikipedia: V. Tejeswini Bai",
-     "https://en.wikipedia.org/wiki/V._Tejeswini_Bai"
+     "Pro Kabaddi on national award winners",
+     "https://www.prokabaddi.com/news/national-sports-awards-kabaddi-winners-list"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why in news, 2011",
-   "t": "She received the Arjuna Award for 2011.",
+   "k": "Points",
+   "h": "In news",
+   "t": "Arjuna Award, 2011.",
    "s": [
     [
-     "GKToday: Arjuna Awards 2011",
-     "https://www.gktoday.in/arjuna-awards-2011/"
+     "Pro Kabaddi on national award winners",
+     "https://www.prokabaddi.com/news/national-sports-awards-kabaddi-winners-list"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
+   "k": "Points",
    "h": "Main win",
-   "t": "She was in the team that won gold at the 2010 Asian Games in Guangzhou.",
+   "t": "Gold at the 2010 Asian Games in Guangzhou (standard text).",
    "s": [
     [
-     "Wikipedia: V. Tejeswini Bai",
-     "https://en.wikipedia.org/wiki/V._Tejeswini_Bai"
+     "Pro Kabaddi on national award winners",
+     "https://www.prokabaddi.com/news/national-sports-awards-kabaddi-winners-list"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs2-04e": [

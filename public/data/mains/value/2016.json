@@ -3711,131 +3711,111 @@
  ],
  "cse-mains-2016-gs1-19": [
   {
-   "k": "data",
-   "h": "Prospect: cheap",
-   "t": "25 to 30 paise for a tonne-km. Rail costs 1 rupee and road 1.5.",
+   "k": "Prospects",
+   "h": "Cost",
+   "t": "₹1.06 per tonne-km by water, ₹1.36 by rail and ₹2.50 by road.",
    "s": [
     [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
+     "PIB on waterway costs, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289149&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Prospect: length",
-   "t": "111 National Waterways of 20,187 km. 32 were working in 2026.",
-   "s": [
-    [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Prospect: fewer trucks",
-   "t": "One 2,000-tonne vessel carries as much as 125 trucks.",
-   "s": [
-    [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
-    ]
-   ]
-  },
-  {
-   "k": "data",
+   "k": "Prospects",
    "h": "Growth",
-   "t": "Cargo reached about 198 million tonnes in 2025-26.",
+   "t": "18 million tonnes in 2013-14 and 218 million tonnes in 2025-26.",
    "s": [
     [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
+     "PIB, Shipping Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352853&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Problem: small share",
-   "t": "Under 2% of freight. Road has 65%.",
+   "k": "Prospects",
+   "h": "Space",
+   "t": "One vessel of 2,000 tonnes replaces about 125 trucks.",
    "s": [
     [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
+     "PIB on inland waterways, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026427857301.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Problem: low water",
-   "t": "Silt and dry seasons cut the depth, and rivers like the Narmada have falls.",
+   "k": "Prospects",
+   "h": "Neighbours",
+   "t": "The Indo-Bangladesh Protocol route gives the North-East a way to the sea.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 1 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/gs-paper-1"
+     "PIB on waterway costs, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289149&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Problem: few vessels",
-   "t": "Tax, insurance and rules keep private owners away.",
+   "k": "Problems",
+   "h": "Depth",
+   "t": "Rivers run low in summer and need dredging.",
    "s": [
     [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
+     "PIB on inland waterways, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026427857301.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems",
+   "h": "Few in use",
+   "t": "32 of 111 National Waterways are working.",
+   "s": [
+    [
+     "PIB, Shipping Ministry year review, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352853&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems",
+   "h": "Low bridges and few terminals",
+   "t": "Big vessels cannot pass, and cargo must change to trucks (standard text).",
+   "s": [
+    [
+     "PIB on inland waterways, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026427857301.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Problems",
+   "h": "River life",
+   "t": "Dredging and noise can harm the Ganga dolphin (standard text).",
+   "s": [
+    [
+     "PIB on inland waterways, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026427857301.pdf"
     ]
    ]
-  },
-  {
-   "k": "scheme",
-   "h": "Jalvahak, 2024",
-   "t": "Pays up to 35% of the cost for moving cargo by water.",
-   "s": [
-    [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
-    ]
-   ],
-   "top": 1
   },
   {
    "k": "way",
-   "h": "Assured depth",
-   "t": "Pay dredging firms for days with enough depth, and not for silt removed.",
+   "h": "Bring the cargo",
+   "t": "Put coal, cement and grain depots at river terminals, with one bill for water and rail (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
+     "PIB on waterway costs, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289149&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Join water with rail",
-   "t": "Terminals with rail lines and warehouses, as at Varanasi (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Protect river life",
-   "t": "No dredging in dolphin breeding months.",
-   "s": [
-    [
-     "Drishti IAS: Inland waterways, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-indias-supply-chains-through-inland-waterways"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2016-gs3-11": [
