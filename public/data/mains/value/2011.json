@@ -1937,116 +1937,88 @@
  ],
  "cse-mains-2011-gs2-04b": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "States join or arm themselves so that no one power can dominate all others.",
+   "k": "Yes, it still works",
+   "h": "Asia",
+   "t": "The Quad brings India, US, Japan and Australia together while China grows.",
    "s": [
     [
-     "Drishti IAS: US-China summit and India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/2026-us-china-summit-and-its-impact-on-india"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Yes: Asia",
-   "t": "The Quad and AUKUS answer China’s rise. China and Pakistan work together against India.",
-   "s": [
-    [
-     "Drishti IAS: Quad Foreign Ministers, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/quad-foreign-ministers-meeting-2026"
-    ],
-    [
-     "Drishti IAS: Resetting India-China ties, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/resetting-india-china-ties"
+     "MEA brief on the Quad, July 2026",
+     "https://www.mea.gov.in/Portal/ForeignRelation/Quad_2026.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Yes: a new triangle",
-   "t": "The US, China and Russia visits of 2026 led to talk of a “G-3” world.",
+   "k": "Yes, it still works",
+   "h": "Europe",
+   "t": "NATO partners raised defence spending by over $139 billion in 2025, looking at Russia.",
    "s": [
     [
-     "Drishti IAS: US-China summit and India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/2026-us-china-summit-and-its-impact-on-india"
+     "NATO Ankara Declaration, July 2026",
+     "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Yes: arms build-up",
-   "t": "NATO’s 5% of GDP target, and India’s spending of 92.1 billion dollars in 2025.",
+   "k": "Yes, it still works",
+   "h": "India",
+   "t": "Buys arms from many. Russia’s share fell from 70% to 40% in ten years.",
    "s": [
     [
-     "Drishti IAS: SIPRI Yearbook 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sipri-yearbook-2026"
+     "SIPRI on arms transfers, March 2026",
+     "https://www.sipri.org/media/press-release/2026/global-arms-flows-jump-nearly-10-cent-european-demand-soars"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "No: rivals now trade",
-   "t": "The US and China compete, yet China will buy 200 Boeing aircraft. This was not so with the Soviet Union.",
+   "k": "But it has changed",
+   "h": "Trade with the rival",
+   "t": "China is India’s largest trade partner and also its rival.",
    "s": [
     [
-     "Drishti IAS: US-China summit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/us-china-summit-2026"
+     "Deccan Herald on trade with China, 2025-26",
+     "https://www.deccanherald.com/business/china-surpasses-us-as-indias-largest-trading-partner-in-fy26-trade-gap-swells-to-usd-11216-billion-3969031"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "No: new threats",
-   "t": "Terror, climate and pandemics cannot be balanced by armies.",
+   "k": "But it has changed",
+   "h": "New tools",
+   "t": "Mineral bans, chips and sanctions, not only armies.",
    "s": [
     [
-     "Drishti IAS: Global Terrorism Index 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-terrorism-index-2026"
-    ],
-    [
-     "Drishti IAS: WHO Pandemic Agreement",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-pandemic-agreement"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "No: nuclear weapons",
-   "t": "Fear of total destruction, and not equal armies, keeps big powers from war.",
-   "s": [
-    [
-     "Drishti IAS: SIPRI Yearbook 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sipri-yearbook-2026"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "India’s way",
-   "t": "Multi-alignment: BRICS and SCO with Russia and China, the Quad with the US.",
-   "s": [
-    [
-     "Drishti IAS: BRICS and India, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/brics-and-indias-strategic-opportunity"
+     "IEA minerals outlook, 2026",
+     "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Balance with talks",
-   "t": "Border hotlines and arms control talks lower the risk that balance turns into war.",
+   "k": "But it has changed",
+   "h": "Threats with no borders",
+   "t": "Climate and disease cannot be balanced by alliances (our reading).",
    "s": [
     [
-     "Drishti IAS: Recalibrating India-China ties, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/recalibrating-india-china-ties"
+     "KFF on the US and the WHO",
+     "https://www.kff.org/global-health-policy/issue-brief/the-u-s-government-and-the-world-health-organization/"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Thinkers to quote",
+   "h": "Morgenthau and Waltz",
+   "t": "Power checks power. Without a world government, States seek balance (standard text).",
+   "s": [
+    [
+     "MEA brief on the Quad, July 2026",
+     "https://www.mea.gov.in/Portal/ForeignRelation/Quad_2026.pdf"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs2-06b": [

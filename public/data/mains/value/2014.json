@@ -2349,373 +2349,281 @@
  ],
  "cse-mains-2014-gs2-17": [
   {
-   "k": "data",
-   "h": "What happened",
-   "t": "India joined ITA-1, with zero duty on computers, chips and telecom goods. It has refused ITA-2 (2015).",
+   "k": "The pact",
+   "h": "ITA-1",
+   "t": "India joined in 1997 and cut duty on computers, phones and chips to zero (standard text).",
    "s": [
     [
-     "PRS: Report on the IT Agreement, Dec 2025",
+     "PRS on the IT Agreement report, 2025",
      "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Gain",
-   "t": "Cheap computers and phones helped the software industry and digital services to grow.",
+   "k": "The pact",
+   "h": "ITA-2",
+   "t": "Over 200 more goods from 2015. India stayed out (standard text).",
    "s": [
     [
-     "PRS: Report on the IT Agreement, Dec 2025",
-     "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Loss: local making",
-   "t": "A House panel (December 2025) found that zero duty raised import dependence, mainly on China, and left India with assembly work.",
-   "s": [
-    [
-     "PRS: Report on the IT Agreement, Dec 2025",
+     "PRS on the IT Agreement report, 2025",
      "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Loss: no way out",
-   "t": "The pact has no exit or review clause.",
+   "k": "Gain",
+   "h": "Cheap machines",
+   "t": "Software firms and users got low-cost computers (our reading).",
    "s": [
     [
-     "PRS: Report on the IT Agreement, Dec 2025",
+     "PRS on the IT Agreement report, 2025",
      "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "The dispute",
-   "t": "A WTO panel ruled in April 2023 that India’s duties on phones and some parts broke its promise. India appealed in December 2023.",
+   "k": "Loss",
+   "h": "Factories",
+   "t": "Zero duty exposed a young electronics industry too soon.",
    "s": [
     [
-     "WTO: dispute DS582, EU and India",
-     "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds582_e.htm"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Security and waste",
-   "t": "Easy entry of devices brings cyber risk and more e-waste.",
-   "s": [
-    [
-     "PRS: Report on the IT Agreement, Dec 2025",
-     "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "How India replies",
-   "t": "Production incentives and the Semiconductor Mission, in place of high duties.",
-   "s": [
-    [
-     "PRS: Report on the IT Agreement, Dec 2025",
-     "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Standing Committee on IT, 2025",
-   "t": "Set up a high-level group of ministries, and test all imported devices in approved labs.",
-   "s": [
-    [
-     "PRS: Report on the IT Agreement, Dec 2025",
+     "PRS on the IT Agreement report, 2025",
      "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Stay out of ITA-2",
-   "t": "Join only when chips, displays and batteries are made here at scale.",
+   "k": "Loss",
+   "h": "Dependence",
+   "t": "Imports from China grew.",
    "s": [
     [
-     "PRS: Report on the IT Agreement, Dec 2025",
+     "PRS on the IT Agreement report, 2025",
      "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Quality rules in place of duties",
-   "t": "Safety and security standards for network equipment, applied equally to all.",
+   "k": "Loss",
+   "h": "No way out",
+   "t": "The pact has no exit clause.",
    "s": [
     [
-     "PRS: Report on the IT Agreement, Dec 2025",
+     "PRS on the IT Agreement report, 2025",
      "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Loss",
+   "h": "Disputes",
+   "t": "EU, Japan and Taiwan won WTO cases on India’s phone duties in 2023 (standard text).",
+   "s": [
+    [
+     "PRS on the IT Agreement report, 2025",
+     "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Parliamentary Committee, 2025",
+   "h": "One group to decide",
+   "t": "Set up a high-level committee of ministries on the pact.",
+   "s": [
+    [
+     "PRS on the IT Agreement report, 2025",
+     "https://prsindia.org/policy/report-summaries/impact-of-information-technology-agreement-in-the-new-age"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs2-19": [
   {
-   "k": "data",
-   "h": "Who owns it: NDB",
-   "t": "Set up by the five BRICS nations in 2014. Each founder has an equal vote.",
+   "k": "How they differ",
+   "h": "NDB",
+   "t": "By BRICS in 2014. Equal shares, and no country has a veto.",
    "s": [
     [
-     "Drishti IAS: BRICS in a time of change",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/brics-in-the-era-of-geopolitical-shifts"
-    ],
-    [
-     "Drishti IAS: New Development Bank",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/new-development-bank"
+     "New Development Bank on India, March 2026",
+     "https://www.ndb.int/wp-content/uploads/2026/03/NDB_FactSheet_India_B_8PP_06Mar26.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Who owns it: AIIB",
-   "t": "Began in January 2016 in Beijing. China has about 26% of the votes and India 7.6%.",
+   "k": "How they differ",
+   "h": "AIIB",
+   "t": "China’s idea. 111 members, and China holds about 26% of votes, enough to block (standard text).",
    "s": [
     [
-     "Drishti IAS: AIIB and India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aiib-and-india"
-    ],
-    [
-     "Drishti IAS: Resetting India-China ties, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/resetting-india-china-ties"
+     "AIIB fact sheet, 2026",
+     "https://aiib.org/en/news-events/media-center/news/_common/pdf/AIIB_FACT-SHEET.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What they fund",
-   "t": "NDB: infrastructure and sustainable projects in emerging economies. AIIB: infrastructure mainly in Asia.",
+   "k": "How they differ",
+   "h": "Focus",
+   "t": "NDB: green and city projects of the emerging nations. AIIB: links across Asia (our reading).",
    "s": [
     [
-     "Drishti IAS: BRICS in a time of change",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/brics-in-the-era-of-geopolitical-shifts"
-    ],
-    [
-     "Drishti IAS: AIIB and India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aiib-and-india"
+     "AIIB fact sheet, 2026",
+     "https://aiib.org/en/news-events/media-center/news/_common/pdf/AIIB_FACT-SHEET.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Size",
-   "t": "NDB: capital of 100 billion dollars. AIIB: over 100 members, so it is larger in reach.",
+   "k": "Value for India",
+   "h": "Loans",
+   "t": "32 NDB projects worth $9.5 billion.",
    "s": [
     [
-     "Drishti IAS: BRICS in a time of change",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/brics-in-the-era-of-geopolitical-shifts"
-    ],
-    [
-     "Drishti IAS: AIIB and India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aiib-and-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "India’s gain",
-   "t": "India has been the largest borrower of the AIIB, for metro, roads and power.",
-   "s": [
-    [
-     "Drishti IAS: AIIB and India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aiib-and-india"
+     "New Development Bank on India, March 2026",
+     "https://www.ndb.int/wp-content/uploads/2026/03/NDB_FactSheet_India_B_8PP_06Mar26.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Strategic value: voice",
-   "t": "India proposed the BRICS bank in 2012, and has a real say, unlike in the IMF (2.63% of votes).",
+   "k": "Value for India",
+   "h": "A top client",
+   "t": "India is among AIIB’s largest borrowers and its second largest shareholder (standard text).",
    "s": [
     [
-     "Drishti IAS: BRICS and India, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/brics-and-indias-strategic-opportunity"
-    ],
-    [
-     "Drishti IAS: Review of the IMF",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/review-of-imf-role"
+     "AIIB fact sheet, 2026",
+     "https://aiib.org/en/news-events/media-center/news/_common/pdf/AIIB_FACT-SHEET.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Strategic value: pressure for reform",
-   "t": "Rival banks push the World Bank and the IMF to change.",
+   "k": "Value for India",
+   "h": "Own voice",
+   "t": "An Indian, K.V. Kamath, was NDB’s first head (standard text).",
    "s": [
     [
-     "Drishti IAS: BRICS and India, Sept 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/brics-and-indias-strategic-opportunity"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "A risk",
-   "t": "China’s weight in the AIIB. Still, a 750 million dollar loan was cleared two days after the Galwan clash.",
-   "s": [
-    [
-     "Drishti IAS: AIIB and India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aiib-and-india"
+     "New Development Bank on India, March 2026",
+     "https://www.ndb.int/wp-content/uploads/2026/03/NDB_FactSheet_India_B_8PP_06Mar26.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Not a Belt and Road tool",
-   "t": "India joined the bank but stays out of the Belt and Road Initiative.",
+   "k": "Value for India",
+   "h": "Local money",
+   "t": "NDB can lend in rupees, which cuts the dollar risk (standard text).",
    "s": [
     [
-     "Drishti IAS: Resetting India-China ties, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/resetting-india-china-ties"
+     "New Development Bank on India, March 2026",
+     "https://www.ndb.int/wp-content/uploads/2026/03/NDB_FactSheet_India_B_8PP_06Mar26.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Loans in rupees",
-   "t": "Ask the NDB for more local currency loans, to cut exchange risk.",
+   "k": "Caution",
+   "h": "China’s weight",
+   "t": "India stays out of Belt and Road but sits in AIIB (our reading).",
    "s": [
     [
-     "Drishti IAS: BRICS in a time of change",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/brics-in-the-era-of-geopolitical-shifts"
+     "AIIB fact sheet, 2026",
+     "https://aiib.org/en/news-events/media-center/news/_common/pdf/AIIB_FACT-SHEET.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Fund clean cities",
-   "t": "Use both banks for metro, water and storage of power, where private money is slow.",
-   "s": [
-    [
-     "Drishti IAS: AIIB and India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/aiib-and-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs2-20": [
   {
-   "k": "data",
+   "k": "Mandate and force",
    "h": "Mandate",
-   "t": "To run trade agreements, hold talks and settle disputes. It began on 1 January 1995.",
+   "t": "Make trade rules, settle disputes and review each member’s policy (standard text).",
    "s": [
     [
-     "Drishti IAS: Towards a fairer trade system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-fairer-inclusive-global-trade-system"
+     "World Economic Forum on the WTO meeting, 2026",
+     "https://www.weforum.org/stories/2026/04/mc14-yaounde-wto-trade/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How binding?",
-   "t": "Rulings bind members, and the winner can hit back with duties. But the appeal court has not worked since 2019.",
+   "k": "Mandate and force",
+   "h": "Binding",
+   "t": "Rulings can be backed by trade penalties. But the appeal body has had no judges since 2019 (standard text).",
    "s": [
     [
-     "Drishti IAS: WTO at MC14, March 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/31-03-2026"
+     "PIB on the Appellate Body, February 2024",
+     "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2009791"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The food security issue",
-   "t": "Support is capped at 10% of output value, using old base prices. India’s MSP and ration stocks can cross it.",
+   "k": "India’s stand on food",
+   "h": "The 10% cap",
+   "t": "Support is counted at 1986-88 prices, which is unfair after decades of inflation (standard text).",
    "s": [
     [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
+     "PIB on India at the WTO meeting, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247341"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Peace Clause, December 2013",
-   "t": "At Bali, members agreed not to challenge such stocks for now.",
+   "k": "India’s stand on food",
+   "h": "What India did in 2014",
+   "t": "It held back the trade facilitation deal till food stocks were safe (standard text).",
    "s": [
     [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
+     "PIB on India at the WTO meeting, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247341"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "India’s stand in 2014",
-   "t": "It held back the Trade Facilitation Agreement until the clause was made to last till a permanent solution.",
+   "k": "India’s stand on food",
+   "h": "Peace clause",
+   "t": "No case against public stocks till a lasting answer comes (standard text).",
    "s": [
     [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
-    ],
-    [
-     "Drishti IAS: India on the IFD agreement, 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/27-03-2026"
+     "PIB on India at the WTO meeting, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247341"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "In support",
-   "t": "About 80 crore people depend on free grain. Rich nations keep far larger subsidies.",
+   "k": "India’s stand on food",
+   "h": "Still open",
+   "t": "The 2026 meeting at Yaoundé gave no result on this.",
    "s": [
     [
-     "Drishti IAS: India on the IFD agreement, 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/27-03-2026"
-    ],
-    [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
+     "World Economic Forum on the WTO meeting, 2026",
+     "https://www.weforum.org/stories/2026/04/mc14-yaounde-wto-trade/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Against",
-   "t": "Large stocks sold cheaply can hurt other poor exporters, and India looked like a blocker.",
+   "k": "Critical view",
+   "h": "Fair point, some cost",
+   "t": "80 crore people get free grain. But rivals say India’s rice exports gain (our reading).",
    "s": [
     [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Where it stands",
-   "t": "No permanent solution even after the 2026 conference.",
-   "s": [
-    [
-     "Drishti IAS: WTO at MC14, March 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/31-03-2026"
-    ],
-    [
-     "Drishti IAS: India on the IFD agreement, 2026",
-     "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/27-03-2026"
+     "PIB on India at the WTO meeting, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247341"
     ]
    ],
    "top": 1
@@ -2723,35 +2631,14 @@
   {
    "k": "way",
    "h": "Update the base price",
-   "t": "Count support with recent prices and inflation.",
+   "t": "Ask only for this one change, with the African Group (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
+     "PIB on India at the WTO meeting, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247341"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Promise not to dump",
-   "t": "Offer full data on stocks and no export from them, to win trust.",
-   "s": [
-    [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Pay part as income",
-   "t": "Move some support to direct payments, which the rules allow.",
-   "s": [
-    [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs2-16": [
@@ -3074,118 +2961,100 @@
  ],
  "cse-mains-2014-gs2-07": [
   {
-   "k": "data",
-   "h": "The rule",
-   "t": "26% in print and digital news, and 49% in TV news, with government approval. Entertainment and trade papers can have 100%.",
+   "k": "Rule now",
+   "h": "News",
+   "t": "26% for newspapers and digital news, with government approval. News channels can have 49% (standard text).",
    "s": [
     [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
+     "PIB on FDI in digital news, 2019",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1585481"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: money",
-   "t": "News firms could pay reporters better, and depend less on advertisements and owners.",
+   "k": "Rule now",
+   "h": "Must cut down",
+   "t": "In 2020 digital news firms above 26% were told to come down by October 2021.",
    "s": [
     [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "For: quality",
-   "t": "Foreign partners can bring technology, training and wider world news.",
-   "s": [
-    [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Against: influence",
-   "t": "Foreign owners could shape opinion on security and elections.",
-   "s": [
-    [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
+     "PIB on FDI in digital news, 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1673142&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Against: fewer voices",
-   "t": "Big money can buy out small local papers.",
+   "k": "For more FDI",
+   "h": "Money and tools",
+   "t": "Less need to live on government adverts (our reading).",
    "s": [
     [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Digital gap closed",
-   "t": "Digital news got the 26% cap in 2019, as it was outside the rule till then.",
-   "s": [
-    [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
+     "PIB on FDI in digital news, 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1673142&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "A safety step",
-   "t": "Foreign staff who work over 60 days need security clearance.",
+   "k": "For more FDI",
+   "h": "Better pay",
+   "t": "Trained reporters, and offices in small towns (our reading).",
    "s": [
     [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
+     "PIB on FDI in digital news, 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1673142&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Against",
+   "h": "Who sets the news",
+   "t": "A foreign owner may push its own country’s view in an election or a war (our reading).",
+   "s": [
+    [
+     "PIB on FDI in digital news, 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1673142&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Against",
+   "h": "Small language papers",
+   "t": "They may be bought out (our reading).",
+   "s": [
+    [
+     "PIB on FDI in digital news, 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1673142&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "History",
+   "h": "Cabinet of 1955",
+   "t": "It barred foreign ownership of newspapers. 26% was allowed in 2002 (standard text).",
+   "s": [
+    [
+     "PIB on FDI in digital news, 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1673142&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Show who owns what",
-   "t": "A public register of final owners of every news company.",
+   "h": "Show the owner",
+   "t": "Publish who owns and funds each news house, Indian or foreign (our suggestion).",
    "s": [
     [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
+     "PIB on FDI in digital news, 2020",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1673142&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Slow opening with limits",
-   "t": "Raise the cap in steps, but keep editors and the board majority Indian.",
-   "s": [
-    [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Protect small papers",
-   "t": "A fund for local-language news, run by an independent body (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: FDI cap in digital media",
-     "https://www.drishtiias.com/daily-news-analysis/guidelines-for-digital-media-regulation"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2014-gs3-01": [

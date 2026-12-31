@@ -819,214 +819,166 @@
  ],
  "cse-mains-2012-gs2-02a": [
   {
-   "k": "data",
-   "h": "Size",
-   "t": "About 37.3 million people in nearly 200 countries (January 2026): 17.8 million Indian citizens and 19.5 million people of Indian origin.",
+   "k": "Size",
+   "h": "3.43 crore people",
+   "t": "The world’s largest diaspora. Remittances were $43.5 billion in one quarter of 2025-26.",
    "s": [
     [
-     "Drishti IAS: Diaspora beyond remittances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Old diaspora: who",
-   "t": "Over 1.5 million indentured workers (“girmitiyas”) sent under British rule to Mauritius, Fiji, Guyana, Trinidad, Suriname and South Africa.",
-   "s": [
-    [
-     "Drishti IAS: Diaspora beyond remittances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "New diaspora: who",
-   "t": "Workers to the Gulf after the 1970s oil boom, and doctors, engineers and students to the West, with a rise after 1990.",
-   "s": [
-    [
-     "Drishti IAS: Diaspora beyond remittances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Difference: reason",
-   "t": "The old left through poverty and contract labour. The new left by choice, for better work.",
-   "s": [
-    [
-     "Drishti IAS: Diaspora beyond remittances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Difference: ties",
-   "t": "The old became citizens there and lost daily contact. The new keep homes, money and passports linked with India.",
-   "s": [
-    [
-     "Drishti IAS: India’s diaspora",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-diaspora"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Difference: role",
-   "t": "The old rose in politics in small States. The new give money and technology: remittances were 150.7 billion dollars in 2025.",
-   "s": [
-    [
-     "Drishti IAS: Diaspora beyond remittances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "India’s policy",
-   "t": "Nehru kept a distance. Rajiv Gandhi reached out in the 1980s, and Vajpayee started Pravasi Bharatiya Divas in 2003.",
-   "s": [
-    [
-     "Drishti IAS: India’s diaspora",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-diaspora"
+     "MEA data on Indians abroad, 2025",
+     "https://www.mea.gov.in/images/CPV/1508-12-02-2026-en.pdf"
     ],
     [
-     "Drishti IAS: The Indian diaspora",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/the-indian-diaspora"
+     "RBI on remittances, 2025-26",
+     "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62890"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Tools",
-   "t": "The OCI card (merged with PIO in 2015), e-Migrate for workers, and the Know India Programme for young people.",
+   "k": "Old diaspora",
+   "h": "Who",
+   "t": "Indentured workers of the 1830s to 1917 in Mauritius, Fiji, Trinidad, Surinam and South Africa (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s diaspora",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/india-s-diaspora"
-    ],
-    [
-     "Drishti IAS: The Indian diaspora",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/the-indian-diaspora"
+     "High-Level Committee on the diaspora",
+     "https://hcipos.gov.in/page/diaspora"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Different needs, different help",
-   "t": "Culture and roots for the old, safety for Gulf workers, and research links for the West.",
+   "k": "Old diaspora",
+   "h": "Tie",
+   "t": "Festivals, food and Bhojpuri songs, with few living links to a village (standard text).",
    "s": [
     [
-     "Drishti IAS: Diaspora beyond remittances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/harnessing-indias-diaspora-beyond-remittances"
+     "High-Level Committee on the diaspora",
+     "https://hcipos.gov.in/page/diaspora"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "New diaspora",
+   "h": "Skilled",
+   "t": "Doctors and engineers in the US, UK and Canada after the 1960s (standard text).",
+   "s": [
+    [
+     "Indiaspora report, June 2024",
+     "https://static1.squarespace.com/static/61e9c995edf1e40383e0110d/t/666ad47c8d57037abf9fb068/1718277245126/Indiaspora_report_June+13.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "New diaspora",
+   "h": "Gulf workers",
+   "t": "From the 1970s. They cannot settle, so they send money home (standard text).",
+   "s": [
+    [
+     "Finnovate on remittance shares",
+     "https://www.finnovate.in/learn/blog/india-remittances-fy26-record-economy-impact"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Difference in one line",
+   "h": "Force and choice",
+   "t": "The old went under contract and stayed. The new go by choice and stay in touch daily (our reading).",
+   "s": [
+    [
+     "High-Level Committee on the diaspora",
+     "https://hcipos.gov.in/page/diaspora"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Committee",
+   "h": "L.M. Singhvi, 2002",
+   "t": "It led to Pravasi Bharatiya Divas and the overseas citizen card.",
+   "s": [
+    [
+     "High-Level Committee on the diaspora",
+     "https://hcipos.gov.in/page/diaspora"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-03f": [
   {
-   "k": "data",
-   "h": "Oil fell",
-   "t": "Iran’s share in India’s oil imports fell from about 12% to about 9%.",
+   "k": "Effects",
+   "h": "Oil",
+   "t": "Iran was a top supplier. India cut purchases, and stopped in 2019 (standard text).",
    "s": [
     [
-     "IDSA: India and the sanctions on Iran, 2012",
-     "https://idsa.in/publisher/issuebrief/india-struggling-to-cope-with-sanctions-on-iran"
+     "PRS on the petroleum budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-PNG.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Payment problems",
-   "t": "The RBI stopped the old clearing route in December 2010. Payments then went through a Turkish bank.",
+   "k": "Effects",
+   "h": "Payment",
+   "t": "In 2012 India paid part in rupees through UCO Bank (standard text).",
    "s": [
     [
-     "IDSA: India and the sanctions on Iran, 2012",
-     "https://idsa.in/publisher/issuebrief/india-struggling-to-cope-with-sanctions-on-iran"
+     "PRS on the petroleum budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-PNG.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Rupee route",
-   "t": "Iran agreed to take up to 45% of oil payments in rupees through UCO Bank.",
+   "k": "Effects",
+   "h": "Gas",
+   "t": "The Iran-Pakistan-India pipeline and Farzad-B field were lost (standard text).",
    "s": [
     [
-     "IDSA: India and the sanctions on Iran, 2012",
-     "https://idsa.in/publisher/issuebrief/india-struggling-to-cope-with-sanctions-on-iran"
+     "Al Jazeera on Chabahar, April 2026",
+     "https://www.aljazeera.com/news/2026/4/29/is-indias-chabahar-dream-in-iran-dead"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Ship insurance",
-   "t": "The EU ban on insurance threatened supply. An Indian insurer offered cover of 50 million dollars a ship.",
+   "k": "Effects",
+   "h": "Chabahar",
+   "t": "The US waiver ended in April 2026. India had put in $120 million.",
    "s": [
     [
-     "IDSA: India and the sanctions on Iran, 2012",
-     "https://idsa.in/publisher/issuebrief/india-struggling-to-cope-with-sanctions-on-iran"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "India’s stand",
-   "t": "It said it would follow UN sanctions, and not those of one country or bloc. The US gave a 180-day waiver in June 2012.",
-   "s": [
-    [
-     "IDSA: India and the sanctions on Iran, 2012",
-     "https://idsa.in/publisher/issuebrief/india-struggling-to-cope-with-sanctions-on-iran"
+     "Al Jazeera on Chabahar, April 2026",
+     "https://www.aljazeera.com/news/2026/4/29/is-indias-chabahar-dream-in-iran-dead"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "A small gain",
-   "t": "Indian exports of rice, wheat, soymeal and medicine to Iran grew in plans, to narrow the trade gap.",
+   "k": "What held",
+   "h": "Shared needs",
+   "t": "A road to Afghanistan and Central Asia that avoids Pakistan.",
    "s": [
     [
-     "IDSA: India and the sanctions on Iran, 2012",
-     "https://idsa.in/publisher/issuebrief/india-struggling-to-cope-with-sanctions-on-iran"
+     "Al Jazeera on Chabahar, April 2026",
+     "https://www.aljazeera.com/news/2026/4/29/is-indias-chabahar-dream-in-iran-dead"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "case",
-   "h": "The same story later",
-   "t": "Imports stopped in 2019, and the US waiver on Chabahar ended in April 2026.",
+   "k": "Strain",
+   "h": "IAEA votes",
+   "t": "India voted against Iran in 2005 and 2009 (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2018 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2018/gs-paper-2"
-    ],
-    [
-     "Drishti IAS: US waiver on Chabahar ends, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/us-waiver-ends-on-chabahar-port"
+     "Al Jazeera on Chabahar, April 2026",
+     "https://www.aljazeera.com/news/2026/4/29/is-indias-chabahar-dream-in-iran-dead"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Keep a sanctions-proof channel",
-   "t": "A small bank with no US business can handle food, medicine and port payments.",
-   "s": [
-    [
-     "IDSA: India and the sanctions on Iran, 2012",
-     "https://idsa.in/publisher/issuebrief/india-struggling-to-cope-with-sanctions-on-iran"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-02e": [
@@ -1656,207 +1608,166 @@
  ],
  "cse-mains-2012-gs2-02f": [
   {
-   "k": "data",
-   "h": "The US law of 2010",
-   "t": "The fee for H-1B and L visas rose by about 2,000 dollars, for firms with over 50 staff where more than half were on visas.",
+   "k": "Proposals",
+   "h": "Then",
+   "t": "A 2010 law raised visa fees for firms like Infosys. Ohio banned offshoring of State work (standard text).",
    "s": [
     [
-     "Computerworld: US visa fee rise, 2010",
-     "https://www.computerworld.com/article/1550404/india-to-lobby-for-drop-in-u-s-visa-fees.html"
+     "Outlook Business on the HIRE Act",
+     "https://www.outlookbusiness.com/explainers/us-hire-act-explained-why-it-could-hurt-india-more-than-the-h-1b-visa-fee-hike"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The cost",
-   "t": "Nasscom put it at up to 250 million dollars a year for Indian firms.",
+   "k": "Proposals",
+   "h": "Now",
+   "t": "A fee of $103,265 is proposed for a new H-1B visa. The HIRE Bill, 2025 seeks a 25% tax on outsourcing.",
    "s": [
     [
-     "Computerworld: US visa fee rise, 2010",
-     "https://www.computerworld.com/article/1550404/india-to-lobby-for-drop-in-u-s-visa-fees.html"
+     "Al Jazeera on the H-1B fee, August 2026",
+     "https://www.aljazeera.com/economy/2026/08/24/trump-administration-seeks-to-formalise-h-1b-fee-of-more-than-100000"
+    ],
+    [
+     "Outlook Business on the HIRE Act",
+     "https://www.outlookbusiness.com/explainers/us-hire-act-explained-why-it-could-hurt-india-more-than-the-h-1b-visa-fee-hike"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why the risk is large",
+   "k": "Harm to India’s software",
+   "h": "One big customer",
    "t": "The US gives about 70% of India’s IT export income.",
    "s": [
     [
-     "Drishti IAS: Future of the service economy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-india-s-service-economy"
+     "Outlook Business on the HIRE Act",
+     "https://www.outlookbusiness.com/explainers/us-hire-act-explained-why-it-could-hurt-india-more-than-the-h-1b-visa-fee-hike"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Counter view",
-   "t": "Forrester said that the effect would be small next to the income of these firms.",
+   "k": "Harm to India’s software",
+   "h": "Higher cost",
+   "t": "Hiring Americans in place of Indian staff cuts profit (our reading).",
    "s": [
     [
-     "Computerworld: US visa fee rise, 2010",
-     "https://www.computerworld.com/article/1550404/india-to-lobby-for-drop-in-u-s-visa-fees.html"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "The fear came true: 2025",
-   "t": "The US set a fee of 100,000 dollars on a new H-1B visa. Indians get over 70% of these visas.",
-   "s": [
-    [
-     "Drishti IAS: H-1B fee hike, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/h-1b-visa-fee-hike"
+     "Al Jazeera on the H-1B fee, August 2026",
+     "https://www.aljazeera.com/economy/2026/08/24/trump-administration-seeks-to-formalise-h-1b-fee-of-more-than-100000"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Effect on people",
-   "t": "Fewer visas could cut money sent home by up to 400 million dollars a year.",
+   "k": "Harm to India’s software",
+   "h": "Small firms",
+   "t": "They cannot open US offices as TCS can (our reading).",
    "s": [
     [
-     "Drishti IAS: H-1B fee hike, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/h-1b-visa-fee-hike"
+     "Al Jazeera on the H-1B fee, August 2026",
+     "https://www.aljazeera.com/economy/2026/08/24/trump-administration-seeks-to-formalise-h-1b-fee-of-more-than-100000"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "US firms are hurt too",
-   "t": "Over 80% of computer-related H-1B jobs are held by Indians.",
+   "k": "The other side",
+   "h": "Work moves to India",
+   "t": "Over 2,100 global centres here now employ 26 lakh.",
    "s": [
     [
-     "Drishti IAS: H-1B fee hike, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/h-1b-visa-fee-hike"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Sell to more markets",
-   "t": "Raise the share of Europe, Japan and the Gulf, with trade pacts that cover services.",
-   "s": [
-    [
-     "Drishti IAS: Future of the service economy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-india-s-service-economy"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Work without visas",
-   "t": "Hire locally and deliver from India through global capability centres.",
+   "h": "Spread the market",
+   "t": "Use the pacts with the UK, UAE and Europe to sell software there (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Future of the service economy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/future-of-india-s-service-economy"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A social security pact",
-   "t": "Press for a totalisation pact, so that short-term workers do not pay twice (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: H-1B fee hike, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/h-1b-visa-fee-hike"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs2-02c": [
   {
-   "k": "data",
-   "h": "Signs of a harder line",
-   "t": "In May 2012 Putin did not attend the G8 summit at Camp David, just after returning as President.",
+   "k": "Signs of a hard line",
+   "h": "Munich, 2007",
+   "t": "Putin attacked a world with “one master” (standard text).",
    "s": [
     [
-     "Carnegie: Putin skips the G8, May 2012",
-     "https://carnegieendowment.org/posts/2012/05/the-no-show"
+     "MEA brief on Russia, July 2026",
+     "https://www.mea.gov.in/Portal/ForeignRelation/India-Russia0726.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The better years",
-   "t": "The “reset” from 2009 gave a nuclear arms cut and Iran sanctions, and let US supplies fly over Russia to Afghanistan.",
+   "k": "Signs of a hard line",
+   "h": "Acts after 2012",
+   "t": "Crimea in 2014, Syria in 2015 and Ukraine in 2022 (standard text).",
    "s": [
     [
-     "Wikipedia: Russian reset",
-     "https://en.wikipedia.org/wiki/Russian_reset"
+     "NATO Ankara Declaration, July 2026",
+     "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Quarrel over laws",
-   "t": "The US passed the Magnitsky Act in 2012. Russia then banned US citizens from adopting Russian children.",
+   "k": "Signs of a hard line",
+   "h": "Veto",
+   "t": "On 17 September 2026 Russia and China blocked UN monitoring of Iran sanctions.",
    "s": [
     [
-     "Wikipedia: Russian reset",
-     "https://en.wikipedia.org/wiki/Russian_reset"
+     "Al Jazeera on the veto of 17 September 2026",
+     "https://www.aljazeera.com/news/2026/09/17/russia-china-veto-un-mandate-to-monitor-iran-sanctions"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Older quarrel: missile shield",
-   "t": "Russia saw the US shield in Eastern Europe as a threat. Putin praised Obama for dropping the first plan in 2009.",
+   "k": "Russia’s side",
+   "h": "NATO moving east",
+   "t": "Poland, the Baltic States and others joined from 1999 (standard text).",
    "s": [
     [
-     "Wikipedia: Russian reset",
-     "https://en.wikipedia.org/wiki/Russian_reset"
+     "NATO Ankara Declaration, July 2026",
+     "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How it turned out",
-   "t": "After Crimea in March 2014 the reset was called a failure, and Russia lost its G8 seat.",
+   "k": "As seen in 2012",
+   "h": "Not all fight",
+   "t": "Russia joined the WTO that year, and the New START arms treaty was in force (standard text).",
    "s": [
     [
-     "Wikipedia: Russian reset",
-     "https://en.wikipedia.org/wiki/Russian_reset"
-    ],
-    [
-     "Wikipedia: G8+5",
-     "https://en.wikipedia.org/wiki/G8%2B5"
+     "MEA brief on Russia, July 2026",
+     "https://www.mea.gov.in/Portal/ForeignRelation/India-Russia0726.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "But not a full break",
-   "t": "He still planned to meet Obama at the G20 in June 2012. Carnegie’s Trenin saw home politics, not revenge, behind the absence.",
+   "k": "For India",
+   "h": "Old friend, closer to China",
+   "t": "Russia now leans on China, which weakens India’s cushion (our reading).",
    "s": [
     [
-     "Carnegie: Putin skips the G8, May 2012",
-     "https://carnegieendowment.org/posts/2012/05/the-no-show"
+     "MEA brief on Russia, July 2026",
+     "https://www.mea.gov.in/Portal/ForeignRelation/India-Russia0726.pdf"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "For India",
-   "t": "A break pushes Russia to China. India kept both sides, and abstained in UN votes on Ukraine.",
-   "s": [
-    [
-     "Drishti IAS: Strategic autonomy",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strategic-autonomy-as-india-s-global-compass"
-    ]
-   ]
   }
  ],
  "cse-mains-2012-gs1-03b": [
@@ -1923,102 +1834,100 @@
  ],
  "cse-mains-2012-gs2-03b": [
   {
-   "k": "data",
-   "h": "The hope",
-   "t": "Trade was the “engine of growth” for East Asia. Few others could repeat this.",
+   "k": "Failure abroad",
+   "h": "Raw goods",
+   "t": "95 of 143 developing countries still live on raw exports.",
    "s": [
     [
-     "Drishti IAS: The middle-income trap",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-growth-challenge-the-middle-income-trap"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: what is sold",
-   "t": "Poor countries sell raw goods with changing prices, and buy costly machines.",
+   "k": "Failure abroad",
+   "h": "Prebisch and Singer",
+   "t": "Prices of raw goods fall over time against factory goods (standard text).",
    "s": [
     [
-     "Drishti IAS: Towards a fairer trade system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-fairer-inclusive-global-trade-system"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause: rich markets are closed",
-   "t": "Farm subsidies and strict standards keep out food and clothes.",
+   "k": "Failure abroad",
+   "h": "Rich country walls",
+   "t": "Farm subsidies and quality rules shut out poor farmers (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
-    ],
-    [
-     "Drishti IAS: Towards a fairer trade system",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/towards-fairer-inclusive-global-trade-system"
+     "PIB on India at the WTO meeting, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247341"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause at home: costs",
-   "t": "Small firms in India pay 16.9% of output on logistics.",
+   "k": "India",
+   "h": "Colonial trade",
+   "t": "Cotton went out and cloth came in. Weavers lost work (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s manufacturing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-manufacturing-sector"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Cause at home: weak use of pacts",
-   "t": "Imports from FTA partners rose 82%, and exports 31%, in 2017-22.",
+   "k": "India",
+   "h": "Inward policy",
+   "t": "Till 1991, licences and high duties cut India’s share in world exports to about 0.5% (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Where it did work",
-   "t": "Phones: exports rose nearly nine times under PLI.",
+   "k": "India",
+   "h": "Few factory jobs",
+   "t": "Exports grew in software and oil products, which hire few (our reading).",
    "s": [
     [
-     "Drishti IAS: NITI Aayog on PLI, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/niti-aayog-report-on-impact-assessment-of-pli-schemes"
+     "PIB on Digital India, June 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278422&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where it did work",
+   "h": "South Korea and Vietnam",
+   "t": "Open trade came with schools, roads and land reform (standard text).",
+   "s": [
+    [
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Move up the chain",
-   "t": "Sell finished food, clothes and parts, and not raw goods.",
+   "h": "Export what employs",
+   "t": "Put clothes, shoes and toys first in new trade pacts (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Export competitiveness, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/the-blueprint-for-indian-export-competitiveness"
+     "UNCTAD on commodity dependence, 2025",
+     "https://unctad.org/news/commodity-dependence-runs-deep-developing-countries-must-add-value-turn-tide"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Make trade rules fair",
-   "t": "Seek a lasting answer on food stocks and cotton at the WTO.",
-   "s": [
-    [
-     "Drishti IAS: Public stockholding at the WTO",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-calls-for-permanent-solution-for-public-stockholding"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2012-gs1-02c": [
