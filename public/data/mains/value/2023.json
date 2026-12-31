@@ -2356,123 +2356,115 @@
  ],
  "cse-mains-2023-gs2-17": [
   {
-   "k": "data",
-   "h": "Agree: they do select",
-   "t": "Schemes pick groups by caste, income, sex, age or place. This is positive discrimination, not prejudice.",
+   "k": "In what sense yes",
+   "h": "They pick some and not others",
+   "t": "A line on caste, age, sex or income is drawn, and those just outside get nothing (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The Constitution allows it",
-   "t": "Articles 15(3), 15(4), 16(4) and 46 permit or ask for special care of women, children and weaker sections.",
-   "s": [
-    [
-     "Drishti IAS: Supreme Court on the SC/ST Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/supreme-court-ruling-on-the-sc-and-st-act-1989"
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "judgement",
-   "h": "State of Punjab v. Davinder Singh, 2024",
-   "t": "The Supreme Court allowed States to divide Scheduled Castes into groups, so that the weakest get a fair share. Equality can need unequal treatment.",
+   "k": "Why it is not unfair discrimination",
+   "h": "The Constitution asks for it",
+   "t": "Article 15(3) for women and children, 15(4) and (6) for backward and poor classes, and Article 46.",
    "s": [
     [
-     "Wikipedia: Davinder Singh case",
-     "https://en.wikipedia.org/wiki/State_of_Punjab_v._Davinder_Singh"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Why selection is fair",
-   "t": "Child stunting is 40.9% among Scheduled Tribes, against 35.5% for all children (NFHS-5).",
-   "s": [
-    [
-     "PIB, 1 Apr 2026",
-     "https://pib.gov.in/PressReleasePage.aspx?PRID=2247612"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Where it can become unfair: benefits pile up",
-   "t": "97% of OBC jobs and seats went to 25% of OBC castes. About 983 communities got none.",
-   "s": [
-    [
-     "Drishti IAS: Sub-categorisation of OBCs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sub-categorisation-of-obcs-2"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Where it can become unfair: wrong exclusion",
-   "t": "269 denotified and nomadic communities are not on any list (SC, ST or OBC), so they miss schemes.",
-   "s": [
-    [
-     "Drishti IAS: Problems of denotified tribes",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Some schemes are near universal",
-   "t": "The ration system serves about 80 crore people, and social protection coverage rose to 48.8% in 2024 (ILO).",
-   "s": [
-    [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "So, the answer",
-   "t": "Different treatment of unequal people is equity. It turns into discrimination only when the lists are wrong or never revised.",
-   "s": [
-    [
-     "Drishti IAS: Sub-categorisation of OBCs",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sub-categorisation-of-obcs-2"
+     "Text of Article 15",
+     "https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/"
     ],
     [
-     "Drishti IAS: Problems of denotified tribes",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+     "Text of Article 46",
+     "https://www.constitutionofindia.net/articles/article-46-promotion-of-educational-and-economic-interests-of-scheduled-castes-scheduled-tribes-and-other-weaker-sections/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it is not unfair discrimination",
+   "h": "Equal treatment of unequals is unequal",
+   "t": "Reasonable classification is allowed under Article 14 (standard text).",
+   "s": [
+    [
+     "Text of Article 14",
+     "https://www.constitutionofindia.net/articles/article-14-equality-before-law/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Why it is not unfair discrimination",
+   "h": "N.M. Thomas, 1976",
+   "t": "The Supreme Court saw special help as a part of equality, not an exception (standard text).",
+   "s": [
+    [
+     "Text of Article 16",
+     "https://www.constitutionofindia.net/articles/article-16-equality-of-opportunity-in-matters-of-public-employment/"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Proof that need differs",
+   "h": "Toilets",
+   "t": "29.1% of Scheduled Tribe homes had none in 2022-23, against 12.5% overall.",
+   "s": [
+    [
+     "Study of homes without toilets, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180355"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Real problems",
+   "h": "Wrong exclusion",
+   "t": "A strict list may shut out the poorest. This is the unfair part (our reading).",
+   "s": [
+    [
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Real problems",
+   "h": "Label",
+   "t": "Separate queues or hostels can mark a child (our reading).",
+   "s": [
+    [
+     "Text of Article 15",
+     "https://www.constitutionofindia.net/articles/article-15-prohibition-of-discrimination-on-grounds-of-religion-race-caste-sex-or-place-of-birth/"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "Revise lists on time",
-   "t": "Use Census 2027 data to review every group list within a fixed time.",
+   "h": "Universal where cheap",
+   "t": "School meals, vaccines and basic health for all, extra support for the weakest (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Denotified tribes in Census 2027",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/denotified-tribes-to-be-enumerated-in-census-2027"
+     "NITI Aayog and WFP on hunger, December 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Universal in poor areas",
-   "t": "In the poorest blocks, cover all homes and avoid errors of selection (our suggestion).",
+   "h": "Let people leave the list with support",
+   "t": "Reduce aid in steps as income rises, not at once (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2023-gs2-06": [

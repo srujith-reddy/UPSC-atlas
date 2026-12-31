@@ -2334,266 +2334,222 @@
  ],
  "cse-mains-2019-gs2-18": [
   {
-   "k": "data",
-   "h": "Agree: people do not know",
-   "t": "In a study of citizens’ charters, only about a quarter of users knew that they existed.",
+   "k": "Lack of awareness",
+   "h": "Money for it was diverted",
+   "t": "₹2.83 crore kept for pension awareness was spent on other schemes, CAG found.",
    "s": [
     [
-     "Samuel Paul: India’s Citizen’s Charters (PAC study, 2007)",
-     "https://resources.pacindia.org//publications/research_papers/rp-Indias-Citizens-Charters-In-Search-of-a-Champion-SPaul.pdf"
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Agree: not asked at design",
-   "t": "Jharkhand’s biometric ration system was planned without users. Families without a linked Aadhaar were 10 points more likely to get nothing.",
+   "k": "Lack of awareness",
+   "h": "Hidden rights",
+   "t": "Few job seekers know they can claim an unemployment allowance after 15 days (our reading).",
    "s": [
     [
-     "NBER: Aadhaar checks in Jharkhand ration shops",
-     "https://www.nber.org/papers/w26744.pdf"
+     "PRS on the VB-G RAM G Bill, 2025",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2025/Summary-Viksit_Bharat_GRamG_Bill_2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: weak village meetings",
-   "t": "A 2026 national study found low participation in Gram Sabhas.",
+   "k": "Lack of involvement at each stage",
+   "h": "Design",
+   "t": "Rules are written in the capital, without those who will use them (our reading).",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Agree: left off the list",
-   "t": "269 denotified communities are in no category, so they cannot even apply.",
-   "s": [
-    [
-     "Drishti IAS: Problems of denotified tribes",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/challenges-and-developments-related-with-denotified-tribes"
+     "PRS on the Chief Ministers’ report on schemes, 2015",
+     "https://prsindia.org/files/policy/policy_committee_reports/1451889228_Report%20Summary-CSS.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "When people take part: Meghalaya",
-   "t": "Its 2017 social audit law sends teams door to door, then holds public hearings.",
+   "k": "Lack of involvement at each stage",
+   "h": "Delivery",
+   "t": "7.66 lakh eligible pensioners were left out of the digital list.",
    "s": [
     [
-     "Ideas for India on Meghalaya",
-     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "When people take part: Kerala",
-   "t": "Ward meetings choose beneficiaries and projects in the People’s Plan.",
+   "k": "Lack of involvement at each stage",
+   "h": "Review",
+   "t": "Social audits found ₹889 crore misused in rural works in five years, but only ₹111 crore was recovered.",
    "s": [
     [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+     "DT Next on social audits of rural job scheme",
+     "https://www.dtnext.in/news/tamilnadu/rs-61-cr-of-mgnrega-funds-misappropriated-in-tn-in-5-yrs-839604"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "When people take part: self-help groups",
-   "t": "Over 10 crore rural women are in about 91 lakh groups. They carry news of schemes to each home.",
+   "k": "Other causes too",
+   "h": "Late funds",
+   "t": "Only 11 States and Union Territories paid pension every month.",
    "s": [
     [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Other causes too",
-   "t": "Vacant posts and thin budgets matter as well: 2.13 lakh anganwadi posts were empty in 2026.",
+   "k": "Where involvement worked",
+   "h": "Women’s groups",
+   "t": "About 40% of groups linked members to schemes.",
    "s": [
     [
-     "ThePrint, 22 June 2026",
-     "https://theprint.in/india/governance/over-2-13-lakh-anganwadi-posts-vacant-5000-centres-did-not-open-for-a-day-in-6-months-house-panel/2966967/"
+     "3ie evaluation of the livelihoods mission",
+     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "A say at four stages",
-   "t": "Consult at design, choose beneficiaries in the Gram Sabha, monitor by user groups, and audit in public.",
+   "h": "Paid village guide",
+   "t": "One trained local woman per hamlet, paid per claim settled (our suggestion).",
    "s": [
     [
-     "Ideas for India on Meghalaya",
-     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
-    ],
-    [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Find the person",
-   "t": "Send village volunteers to homes of those who qualify but have not applied.",
+   "h": "Audit with teeth",
+   "t": "Recovery within 90 days or the officer’s increment stops (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Empowered panchayats",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
+     "DT Next on social audits of rural job scheme",
+     "https://www.dtnext.in/news/tamilnadu/rs-61-cr-of-mgnrega-funds-misappropriated-in-tn-in-5-yrs-839604"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Plain wall notices",
-   "t": "Paint names, amounts and dates of each scheme on the panchayat wall.",
-   "s": [
-    [
-     "Drishti IAS: 21 years of the RTI Act",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/21-years-of-the-right-to-information-act-2005"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2019-gs2-07": [
   {
-   "k": "data",
-   "h": "The divergence",
-   "t": "Extreme poverty fell to 2.6% by 2023 (World Bank). Yet India ranks 100th of 122 in the Global Hunger Index 2026.",
+   "k": "The divergence",
+   "h": "Income poverty",
+   "t": "Down to 2.6% at $3 a day in 2023.",
    "s": [
     [
-     "Drishti IAS: World Bank poverty brief, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
-    ],
-    [
-     "National Herald, 2026",
-     "https://www.nationalheraldindia.com/national/india-global-hunger-index-2026-rank-child-wasting-malnutrition"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The food budget shrank for long",
-   "t": "Food was 47% of rural spending in 2023-24. The larger part (53%) goes to non-food items.",
+   "k": "The divergence",
+   "h": "Food poverty",
+   "t": "Yet 35.5% could not afford a healthy diet in 2025.",
    "s": [
     [
-     "Drishti IAS: Household consumption survey 2023-24",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+     "Down To Earth on the UN food report, July 2026",
+     "https://www.downtoearth.org.in/governance/hunger-declines-but-still-100-million-go-hungry-in-india-shows-un-data"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What squeezes it: travel and health",
-   "t": "Rural homes spend 7.6% on transport and 6.8% on medical care.",
+   "k": "Is the food budget being squeezed?",
+   "h": "Food share fell",
+   "t": "From above half to about 47% of rural and 40% of urban spending in 2023-24.",
    "s": [
     [
-     "Drishti IAS: Household consumption survey 2023-24",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+     "Consumption survey 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Shrinking support: health",
-   "t": "Government spends only 1.43% of GDP. Families still pay 42.7% of health costs.",
+   "k": "Is the food budget being squeezed?",
+   "h": "What grew",
+   "t": "In villages: transport 7.59%, medical 6.83%, clothing 6.63%.",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "Consumption survey 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Shrinking support: education",
-   "t": "The Centre’s share fell from 0.47% of GDP (2016-17) to 0.33% (2024-25), and 38.8% of children are in private schools.",
+   "k": "Is the food budget being squeezed?",
+   "h": "Forced or free?",
+   "t": "Some of it is choice as income rises. Medicine and school fees are not (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s education and job crisis",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/addressing-indias-education-and-job-crisis"
+     "Consumption survey 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Poor quality of food",
-   "t": "About 55% of Indians cannot afford a healthy diet.",
+   "k": "Is social spending shrinking?",
+   "h": "Not in total",
+   "t": "Centre and States spent 7.9% of GDP on social services in 2025-26 (budget), against 6.8% to 7.7% in earlier years.",
    "s": [
     [
-     "Drishti on obesity",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-obesity-burden-in-india"
+     "Economic Survey 2025-26, chapter 13",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap13.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "A different reason",
-   "t": "Less physical work, better roads and new tastes also lower calorie intake. So not all the fall means hunger.",
+   "k": "Is social spending shrinking?",
+   "h": "But thin on health",
+   "t": "Families still bear 42.7% of all health spending.",
    "s": [
     [
-     "Drishti IAS: Household consumption survey 2023-24",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+     "National Health Accounts 2023-24, PIB",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "A recent turn",
-   "t": "The share of food rose slightly in 2023-24, after years of decline.",
-   "s": [
-    [
-     "Drishti IAS: Household consumption survey 2023-24",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "The ration as a cushion",
-   "t": "About 80 crore people get free grain, which frees some money for other needs.",
-   "s": [
-    [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Cut the non-food bills",
-   "t": "Free medicines, tests and school transport leave more money for food.",
+   "h": "Free medicine at the clinic",
+   "t": "The surest way to protect the food budget of the poor (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "National Health Accounts 2023-24, PIB",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "A wider ration",
-   "t": "Add pulses, oil and millets to grain.",
+   "h": "Food cost index for the poor",
+   "t": "Track the price of a healthy plate each month and link pensions to it (our suggestion).",
    "s": [
     [
-     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
-     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
+     "Down To Earth on the UN food report, July 2026",
+     "https://www.downtoearth.org.in/governance/hunger-declines-but-still-100-million-go-hungry-in-india-shows-un-data"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2019-gs2-19": [

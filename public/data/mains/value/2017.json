@@ -1826,128 +1826,109 @@
  ],
  "cse-mains-2017-gs2-06": [
   {
-   "k": "data",
-   "h": "Why the right people matter",
-   "t": "Women, schoolgirls, children under five, and people in slums and tribal hamlets gain most from water and toilets.",
+   "k": "What the statement means",
+   "h": "Right people, right result",
+   "t": "If the aim is good health, count children free of diarrhoea, not only taps and toilets (our reading).",
    "s": [
     [
-     "Drishti IAS: WHO report on WASH",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-burden-of-disease-from-unsafe-wash-services"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Outcome: lives",
-   "t": "The WHO (2026) says better water, sanitation and hygiene averted 3.8 million deaths since 2000, about 65% of them in India.",
-   "s": [
-    [
-     "Drishti IAS: WHO report on WASH",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-burden-of-disease-from-unsafe-wash-services"
+     "Journal of Global Health on open defecation, 2023",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373110"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Outcome: disease",
-   "t": "Diarrhoea causes 69% of deaths linked to unsafe water and sanitation. So homes with small children should come first.",
+   "k": "Who is still left out",
+   "h": "Homes without a toilet",
+   "t": "12.5% in 2022-23: 17.4% rural, 1.6% urban.",
    "s": [
     [
-     "Drishti IAS: WHO report on WASH",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-burden-of-disease-from-unsafe-wash-services"
+     "Study of homes without toilets, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180355"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Mismatch: toilets built, use lower",
-   "t": "Over 10 crore rural toilets were built, but use and upkeep did not always follow. The count of toilets was the target, not health.",
+   "k": "Who is still left out",
+   "h": "Tribe and caste",
+   "t": "29.1% of Scheduled Tribe homes and 19.1% of Scheduled Caste homes.",
    "s": [
     [
-     "Drishti IAS: Making SBM-Grameen work",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-sbm-grameen-more-transformative"
+     "Study of homes without toilets, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180355"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Lesson from old schemes",
-   "t": "The rural programme of 1986 gave subsidy for toilets, yet coverage was only 38.7% in 2014. Building without demand failed.",
+   "k": "Who is still left out",
+   "h": "Where",
+   "t": "Six States hold about 71% of people without a toilet.",
    "s": [
     [
-     "Drishti IAS: Making SBM-Grameen work",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-sbm-grameen-more-transformative"
+     "Study of homes without toilets, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180355"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Community-led sanitation",
-   "t": "In Mosmoil, Bangladesh (2000), the village mapped its own problem first. Behaviour changed before building.",
+   "k": "Outcome not in line with the count",
+   "h": "Declared, but not reached",
+   "t": "Rajasthan was declared free of open defecation in 2018. Almost 19% of its people had no toilet later.",
    "s": [
     [
-     "ADB: Kamal Kar and CLTS",
-     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+     "Study of homes without toilets, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180355"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Caution on evidence",
-   "t": "A review of 200 documents on such programmes found less open defecation, but mixed results on health.",
+   "k": "Outcome not in line with the count",
+   "h": "Tap",
+   "t": "82.67% of rural homes had a tap by November 2026. A tap is not yet safe water each day (our reading).",
    "s": [
     [
-     "Review of CLTS evidence, 2018",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066338"
+     "PIB on health spending and tap water, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Schemes to name",
-   "t": "Swachh Bharat Mission for toilets and waste, and Jal Jeevan Mission for tap water.",
-   "s": [
-    [
-     "Drishti IAS: WHO report on WASH",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-burden-of-disease-from-unsafe-wash-services"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Map before money",
-   "t": "List homes without water, toilets or drains by name, and fund these first.",
+   "h": "List by name",
+   "t": "Gram sabha lists homes without a tap or toilet, and this list drives funds (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Making SBM-Grameen work",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-sbm-grameen-more-transformative"
+     "Study of homes without toilets, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180355"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Pay for results",
-   "t": "Release part of the grant when child diarrhoea falls and water tests are safe.",
+   "h": "Measure water at the tap",
+   "t": "Women’s groups test quality monthly, with result on the wall (our suggestion).",
    "s": [
     [
-     "Drishti IAS: WHO report on WASH",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/who-report-on-burden-of-disease-from-unsafe-wash-services"
+     "PIB on health spending and tap water, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Water with every toilet",
-   "t": "Join tap water and toilet works in the same village in the same year.",
+   "h": "Hygiene for girls",
+   "t": "Count schools with working toilet, water and pads, not buildings (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Making SBM-Grameen work",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-sbm-grameen-more-transformative"
+     "Journal of Global Health on open defecation, 2023",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373110"
     ]
    ]
   }
@@ -2202,280 +2183,252 @@
  ],
  "cse-mains-2017-gs2-08": [
   {
-   "k": "data",
-   "h": "Progress: poverty",
-   "t": "NITI Aayog says that 24.82 crore people left multidimensional poverty in nine years, to 2022-23.",
+   "k": "Progress",
+   "h": "Hunger",
+   "t": "Undernourished share fell from 21.1% in 2004-06 to 9.8% in 2023-25.",
    "s": [
     [
-     "Drishti IAS: Poverty in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/poverty-in-india-1"
+     "Down To Earth on the UN food report, July 2026",
+     "https://www.downtoearth.org.in/governance/hunger-declines-but-still-100-million-go-hungry-in-india-shows-un-data"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Progress: hunger and nutrition",
-   "t": "Stunting fell to 29.3% (NFHS-6), from 38.4% in 2015-16.",
+   "k": "Progress",
+   "h": "Poverty",
+   "t": "Extreme poverty fell from 27.1% in 2011 to 2.6% in 2023, by the World Bank’s $3 line.",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
-    ],
-    [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
+     "Al Jazeera on India’s poverty data, November 2026",
+     "https://aljazeera.com/news/2026/11/3/how-india-pulled-500-million-people-out-of-poverty-as-inequality-deepens"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Early years",
-   "t": "Garibi Hatao and the 20-point programme (1970s) brought credit, land and jobs, but much leaked away.",
+   "k": "Progress",
+   "h": "Children",
+   "t": "Stunting is down from 35.5% to 29.3%.",
    "s": [
     [
-     "Drishti IAS: Tackling poverty",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/tackling-poverty-a-multi-dimensional-challenge"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Rights years",
-   "t": "Jobs guarantee (2005) and the National Food Security Act (2013) turned welfare into law.",
-   "s": [
-    [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Direct delivery years",
-   "t": "Bank accounts, direct transfer, and free grain for about 80 crore people.",
-   "s": [
-    [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
-    ],
-    [
-     "Drishti IAS: Ten years of Digital India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/10-years-of-digital-india"
+     "NFHS-6 key findings, May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Leakage has fallen",
-   "t": "Ration leakage fell from 47.1% (2011-12) to 22% (2022-23).",
+   "k": "Steps behind it",
+   "h": "Food as a right",
+   "t": "The Act of 2013 covers up to 75% of rural and 50% of urban people.",
    "s": [
     [
-     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
+     "NITI Aayog and WFP on hunger, December 2026",
      "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Unfinished",
-   "t": "100th of 122 in the Global Hunger Index 2026, and about 75 million still in extreme poverty.",
+   "k": "Steps behind it",
+   "h": "Less theft",
+   "t": "Ration leakage fell from 47.1% in 2011-12 to 22% in 2022-23, by one estimate.",
    "s": [
     [
-     "National Herald, 2026",
-     "https://www.nationalheraldindia.com/national/india-global-hunger-index-2026-rank-child-wasting-malnutrition"
-    ],
-    [
-     "Drishti IAS: World Bank poverty brief, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
+     "NITI Aayog and WFP on hunger, December 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why it is a governance matter",
-   "t": "The food exists and the money is given. The gap lies in lists, staff and local checks.",
+   "k": "Steps behind it",
+   "h": "Work",
+   "t": "Job guarantee raised from 100 to 125 days from July 2026.",
    "s": [
     [
-     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
-     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
-    ],
+     "Rural Development Ministry, year review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350162&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Still a challenge",
+   "h": "Healthy food",
+   "t": "35.5% of people could not afford a healthy diet in 2025.",
+   "s": [
     [
-     "ThePrint, 22 June 2026",
-     "https://theprint.in/india/governance/over-2-13-lakh-anganwadi-posts-vacant-5000-centres-did-not-open-for-a-day-in-6-months-house-panel/2966967/"
+     "Down To Earth on the UN food report, July 2026",
+     "https://www.downtoearth.org.in/governance/hunger-declines-but-still-100-million-go-hungry-in-india-shows-un-data"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Still a challenge",
+   "h": "Wasting",
+   "t": "18.7% of children under five in 2024, among the higher rates in the world.",
+   "s": [
+    [
+     "Down To Earth on the UN food report, July 2026",
+     "https://www.downtoearth.org.in/governance/hunger-declines-but-still-100-million-go-hungry-in-india-shows-un-data"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Still a challenge",
+   "h": "Place",
+   "t": "A belt from Uttar Pradesh to West Bengal holds about 57% of the poor.",
+   "s": [
+    [
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "From calories to nutrition",
-   "t": "Pulses, eggs and millets in rations and school meals.",
+   "h": "Protein in the ration",
+   "t": "Replace a part of the grain with pulses.",
    "s": [
     [
-     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
+     "NITI Aayog and WFP on hunger, December 2026",
      "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Social audit",
-   "t": "Public hearings on rations, pensions and job wages in every panchayat, as in Meghalaya.",
+   "h": "Go where the poor are",
+   "t": "Extra staff and funds for the hundred worst districts in the eastern belt (our suggestion).",
    "s": [
     [
-     "Ideas for India on Meghalaya",
-     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Ration that travels",
-   "t": "Make One Nation, One Ration Card work for each family member of a migrant.",
-   "s": [
-    [
-     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
-     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
    ]
   }
  ],
  "cse-mains-2017-gs2-17": [
   {
-   "k": "data",
-   "h": "When will was strong",
-   "t": "Free grain for about 80 crore people since 2020, and over 10 crore rural toilets in five years.",
+   "k": "Where will made the difference",
+   "h": "Tamil Nadu’s school meals",
+   "t": "Chief Ministers from Kamaraj to M.G. Ramachandran put them first and found the money (standard text).",
    "s": [
     [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
-    ],
-    [
-     "Drishti IAS: Making SBM-Grameen work",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-sbm-grameen-more-transformative"
+     "Nature Communications on school meals, 2021",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8275765"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Tamil Nadu",
-   "t": "K. Kamaraj spread school meals across the State in the early 1960s, and M.G. Ramachandran widened them in 1982. Political will made a State scheme a national one.",
+   "k": "Where will made the difference",
+   "h": "Maharashtra’s nutrition mission",
+   "t": "Stunting under two years fell from 38.6% to 23.3% in six years after the State began a mission.",
    "s": [
     [
-     "Wikipedia: Midday Meal Scheme",
-     "https://en.wikipedia.org/wiki/Midday_Meal_Scheme"
-    ],
-    [
-     "Drishti IAS: Regional parties",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/relevance-of-regional-parties-in-india"
+     "Study of Maharashtra’s fall in stunting",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5084823"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "When will was weak: old scheme for self-employment",
-   "t": "SGSY formed groups unevenly. The south did well, but the north and east, with more poor people, lagged.",
+   "k": "Where will made the difference",
+   "h": "Food and job laws",
+   "t": "Turning schemes into rights in 2005 and 2013 needed Parliament’s will (standard text).",
    "s": [
     [
-     "Parliament reply: SGSY and NRLM",
-     "https://eparlib.nic.in/bitstream/123456789/595105/1/98416.pdf"
+     "NITI Aayog and WFP on hunger, December 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Same idea, better will: NRLM",
-   "t": "Income rose 19% in villages that got it 2.5 years earlier, and costly loans fell by 32%.",
+   "k": "Where will was missing",
+   "h": "SGSY",
+   "t": "Money was given, but staff and credit were not: only 22% of groups got bank credit.",
    "s": [
     [
-     "3ie: Impact of NRLM",
+     "Rural Ministry on SGSY and NRLM",
+     "https://eparlib.nic.in/bitstream/123456789/640728/1/140377.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Where will was missing",
+   "h": "Unused funds",
+   "t": "Use of school-education money (Samagra Shiksha or meals) often falls short of the budget, PRS shows.",
+   "s": [
+    [
+     "PRS on the education budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Education.pdf"
+    ]
+   ]
+  },
+  {
+   "k": "But will is not enough",
+   "h": "Design",
+   "t": "The livelihoods mission raised income by 19% since it changed the method, not only the money.",
+   "s": [
+    [
+     "3ie evaluation of the livelihoods mission",
      "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Will without staff fails",
-   "t": "2.13 lakh anganwadi posts were vacant in 2026.",
+   "k": "But will is not enough",
+   "h": "Capacity",
+   "t": "A poor State may want to spend but lacks engineers, nurses and clerks (our reading).",
    "s": [
     [
-     "ThePrint, 22 June 2026",
-     "https://theprint.in/india/governance/over-2-13-lakh-anganwadi-posts-vacant-5000-centres-did-not-open-for-a-day-in-6-months-house-panel/2966967/"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Will without money fails",
-   "t": "The Centre’s old age pension has stayed at Rs 200 a month for those below 80.",
+   "k": "But will is not enough",
+   "h": "Growth and jobs",
+   "t": "The World Bank credits rising employment and consumption along with transfers.",
    "s": [
     [
-     "PIB: National Council of Senior Citizens",
-     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1744553"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Other needs besides will",
-   "t": "Good design, correct lists, and strong panchayats. Will at the top cannot fix a wrong list in a village.",
-   "s": [
-    [
-     "NBER: Aadhaar checks in Jharkhand ration shops",
-     "https://www.nber.org/papers/w26744.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Overall",
-   "t": "They are not showpieces: extreme poverty is 2.6%. But the poorest need more than one scheme.",
-   "s": [
-    [
-     "Drishti IAS: World Bank poverty brief, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Lock in the money",
-   "t": "Fund core schemes by law for five years, so that a change of government does not stop them.",
+   "h": "Yearly poverty statement",
+   "t": "Each State tables results of its schemes in the Assembly with the Budget (our suggestion).",
    "s": [
     [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
+     "Economic Survey 2025-26, chapter 13",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap13.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Results to the legislature",
-   "t": "A yearly debate on poverty outcomes in every Assembly.",
+   "h": "Protect the core",
+   "t": "Fix a minimum real budget for food, work and pension (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Tackling poverty",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/tackling-poverty-a-multi-dimensional-challenge"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Social audit by law",
-   "t": "Give it staff, money and power to punish in each State.",
-   "s": [
-    [
-     "Ideas for India on Meghalaya",
-     "https://www.ideasforindia.in/topics/governance/institutionalising-social-audits-lessons-from-meghalaya"
+     "Economic Survey 2025-26, chapter 13",
+     "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap13.pdf"
     ]
    ]
   }

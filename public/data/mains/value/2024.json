@@ -3008,139 +3008,125 @@
  ],
  "cse-mains-2024-gs2-07": [
   {
-   "k": "data",
-   "h": "The cycle",
-   "t": "A poor mother is anaemic, her child is stunted, learns less, earns less, and has a poor family again.",
+   "k": "The circle, with proof",
+   "h": "Child",
+   "t": "29.3% of children under five are stunted. A stunted child learns less and earns less later.",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Where we stand",
-   "t": "Stunting has fallen to 29.3% (NFHS-6, 2023-24), but only about 15% of young children get an adequate diet.",
-   "s": [
+     "NFHS-6 key findings, May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
+    ],
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "Study of Maharashtra’s fall in stunting",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5084823"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "World rank",
-   "t": "100th of 122 countries in the Global Hunger Index 2026, with child wasting at 19%.",
+   "k": "The circle, with proof",
+   "h": "Mother",
+   "t": "Poor diet and early marriage lead to a small baby (standard text).",
    "s": [
     [
-     "National Herald, 2026",
-     "https://www.nationalheraldindia.com/national/india-global-hunger-index-2026-rank-child-wasting-malnutrition"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "Proof the cycle can break: school meals",
-   "t": "Children of mothers who had midday meals in school were taller for their age. The gain was largest in poor homes.",
-   "s": [
-    [
-     "Nature Communications: meals and the next generation",
+     "Nature Communications on school meals, 2021",
      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8275765"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Proof: learning",
-   "t": "Children with meals through primary school scored 18% higher in reading.",
+   "k": "The circle, with proof",
+   "h": "Home",
+   "t": "35.5% of people cannot buy a healthy diet.",
    "s": [
     [
-     "VoxDev: midday meals and learning",
-     "https://voxdev.org/topic/education/midday-meals-india-improve-childrens-learning-outcomes"
+     "Down To Earth on the UN food report, July 2026",
+     "https://www.downtoearth.org.in/governance/hunger-declines-but-still-100-million-go-hungry-in-india-shows-un-data"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Proof: an asset and support",
-   "t": "The graduation model in West Bengal kept families better fed even ten years later.",
+   "k": "Steps that have broken it",
+   "h": "Feed the girl at school",
+   "t": "It gave taller children one generation later, and first birth 1.6 years later.",
    "s": [
     [
-     "J-PAL: Graduating the ultra-poor in India",
-     "https://www.povertyactionlab.org/evaluation/graduating-ultra-poor-india"
+     "Nature Communications on school meals, 2021",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8275765"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Weak link: staff",
-   "t": "2.13 lakh anganwadi posts were vacant in 2026.",
+   "k": "Steps that have broken it",
+   "h": "Mission with one head",
+   "t": "Maharashtra cut stunting under two years from 38.6% to 23.3% between 2006 and 2012.",
    "s": [
     [
-     "ThePrint, 22 June 2026",
-     "https://theprint.in/india/governance/over-2-13-lakh-anganwadi-posts-vacant-5000-centres-did-not-open-for-a-day-in-6-months-house-panel/2966967/"
+     "Study of Maharashtra’s fall in stunting",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5084823"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Weak link: mothers’ time",
-   "t": "30% of women are in paid work and also carry unpaid work, so feeding suffers.",
+   "k": "Steps that have broken it",
+   "h": "Women’s income",
+   "t": "19% more in mission villages.",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "3ie evaluation of the livelihoods mission",
+     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Schemes to name",
-   "t": "POSHAN Abhiyaan 2.0, PM POSHAN, PM Matru Vandana Yojana, and the free ration.",
+   "k": "Gaps in present steps",
+   "h": "Too late",
+   "t": "Meals begin at school, while damage is done before age two (our reading).",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "Study of Maharashtra’s fall in stunting",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5084823"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Eggs, milk and pulses",
-   "t": "Add protein to school meals and ration kits, chosen by local taste.",
+   "h": "Cash and food in pregnancy",
+   "t": "Pay the maternity benefit before birth, not after (our suggestion).",
    "s": [
     [
-     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
+     "NITI Aayog and WFP on hunger, December 2026",
      "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Crèches at work sites",
-   "t": "Run full-day crèches at anganwadis, so that mothers can work and feed.",
+   "h": "Crèche at worksites",
+   "t": "A crèche with hot food at each rural work site (our suggestion).",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "Rural Development Ministry, year review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350162&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Start with the bride",
-   "t": "Test and treat anaemia in adolescent girls and newly married women.",
+   "h": "Weigh every child monthly",
+   "t": "And call a doctor within a week if growth stops (our suggestion).",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "PIB on PM POSHAN and Poshan Abhiyaan, 2025",
+     "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=155235&ModuleId=3&reg=3&lang=1"
     ]
    ]
   }

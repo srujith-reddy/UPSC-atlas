@@ -907,216 +907,162 @@
  ],
  "cse-mains-2011-gs1-04e": [
   {
-   "k": "case",
-   "h": "Benefit: Madhya Pradesh pilots, 2011-12",
-   "t": "SEWA and UNICEF gave small monthly cash to over 6,000 people. Food, school attendance and savings improved, and alcohol use did not rise.",
+   "k": "Benefits",
+   "h": "Less leakage",
+   "t": "The government counts ₹4.31 lakh crore saved by direct transfer.",
    "s": [
     [
-     "Wikipedia: Basic income pilots in India",
-     "https://en.wikipedia.org/wiki/Universal_basic_income_in_India"
+     "PIB on benefit transfer savings, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260497&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: more work, not less",
-   "t": "Families with cash were about three times as likely to start a new business.",
+   "k": "Benefits",
+   "h": "Choice and better food",
+   "t": "In a trial in West Delhi, families given cash moved from cereals to more nutritious food, with no loss of food security.",
    "s": [
     [
-     "Wikipedia: Basic income pilots in India",
-     "https://en.wikipedia.org/wiki/Universal_basic_income_in_India"
+     "IFPRI on cash in place of food",
+     "https://www.ifpri.org/blog/india-moves-replace-food-aid-cash-more-evidence-needed-nutritional-impacts/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Benefit: less leakage",
-   "t": "The government says that direct transfers had saved Rs 3.35 lakh crore by 2024.",
+   "k": "Benefits",
+   "h": "Dignity and banking",
+   "t": "58.16 crore Jan Dhan accounts put the poor inside the banking system.",
    "s": [
     [
-     "Drishti IAS: How well DBT works",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/effective-are-direct-benefit-transfer-dbt-scheme-in-improving-the-outcomes-of-welfare-programs/print"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Benefit: women",
-   "t": "Money in her own account gives a woman more say. In the pilots, the child’s share went to the mother.",
-   "s": [
-    [
-     "Wikipedia: Basic income pilots in India",
-     "https://en.wikipedia.org/wiki/Universal_basic_income_in_India"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Drawback: money may not arrive",
-   "t": "In a food cash trial in three Union Territories, 16% to 24% said they got nothing in one round.",
-   "s": [
-    [
-     "Study of food cash transfers in three Union Territories, 2017",
-     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+     "PIB on benefit transfer savings, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260497&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Drawback: prices",
-   "t": "In Chandigarh and Puducherry, the cash could fall short by up to 20% of the value of the grain, as market prices differ.",
+   "k": "Drawbacks",
+   "h": "Inflation",
+   "t": "A fixed sum buys less each year, while 5 kg of grain stays 5 kg (our reading).",
    "s": [
     [
-     "Study of food cash transfers in three Union Territories, 2017",
-     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+     "NITI Aayog and WFP on hunger, December 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Drawback: cost of travel",
-   "t": "Going to the bank and the market took more time and money than the ration shop. 63% had no ATM card.",
+   "k": "Drawbacks",
+   "h": "Wrong list",
+   "t": "Cash to the BPL list repeats its errors: the poor left out, others kept in (our reading).",
    "s": [
     [
-     "Study of food cash transfers in three Union Territories, 2017",
-     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Drawback: wrong lists",
-   "t": "Cash sent to a wrong BPL list only moves the error faster.",
+   "k": "Drawbacks",
+   "h": "No bank or shop near",
+   "t": "A remote village may have neither (our reading).",
    "s": [
     [
-     "Study of food cash transfers in three Union Territories, 2017",
-     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+     "IFPRI on cash in place of food",
+     "https://www.ifpri.org/blog/india-moves-replace-food-aid-cash-more-evidence-needed-nutritional-impacts/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Drawback: supply side",
-   "t": "Cash cannot buy a service that does not exist in the village, such as a clinic.",
+   "k": "Drawbacks",
+   "h": "Failed payments",
+   "t": "In the pension scheme, 4,713 payments went to accounts in another name.",
    "s": [
     [
-     "Drishti IAS: How well DBT works",
-     "https://www.drishtiias.com/sambhav-daily-answer-writing-practice/papers/sambhav-2025/effective-are-direct-benefit-transfer-dbt-scheme-in-improving-the-outcomes-of-welfare-programs/print"
+     "CAG audit of pension scheme, 2023, chapter 5",
+     "https://cag.gov.in/uploads/download_audit_report/2023/9-Chapter-5-064d229f8468be9.92692847.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Link cash to prices",
-   "t": "Raise the amount every six months with local food prices.",
+   "h": "Let people choose",
+   "t": "Offer grain or cash card by yearly choice, as NITI and WFP’s study suggests in stages.",
    "s": [
     [
-     "Study of food cash transfers in three Union Territories, 2017",
-     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
+     "NITI Aayog and WFP on hunger, December 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Cash plus services",
-   "t": "Keep ration shops and clinics running in remote blocks, and add cash on top.",
+   "h": "Link to prices",
+   "t": "Revise the amount every six months (our suggestion).",
    "s": [
     [
-     "Study of food cash transfers in three Union Territories, 2017",
-     "https://econweb.ucsd.edu/~kamurali/papers/Other%20Writing/20170905_UT_DBT_Report.pdf"
-    ],
-    [
-     "Wikipedia: Basic income pilots in India",
-     "https://en.wikipedia.org/wiki/Universal_basic_income_in_India"
+     "IFPRI on cash in place of food",
+     "https://www.ifpri.org/blog/india-moves-replace-food-aid-cash-more-evidence-needed-nutritional-impacts/"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs1-07f": [
   {
-   "k": "data",
-   "h": "Origin",
-   "t": "Began in Mosmoil village, Rajshahi, Bangladesh, in 2000 with Kamal Kar.",
+   "k": "The idea",
+   "h": "Start with shame and pride, not cement",
+   "t": "Villagers map where they defecate, see the risk and decide to stop. Kamal Kar began it in Bangladesh in 2000 (standard text).",
    "s": [
     [
-     "ADB: Kamal Kar and CLTS",
-     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+     "Journal of Global Health on open defecation, 2023",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373110"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Method",
-   "t": "The village maps where people defecate and walks through it. Disgust and pride “trigger” people to stop. No toilet subsidy is given.",
+   "k": "The idea",
+   "h": "No early subsidy",
+   "t": "The aim is a village free of open defecation, not a count of toilets (standard text).",
    "s": [
     [
-     "ADB: Kamal Kar and CLTS",
-     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+     "Journal of Global Health on open defecation, 2023",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373110"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Spread",
-   "t": "Within about nine years it had reached 43 countries.",
+   "k": "In India",
+   "h": "Change since then",
+   "t": "Homes without a toilet fell from 56.2% in 2006 to 17.8% in 2021.",
    "s": [
     [
-     "ADB: Kamal Kar and CLTS",
-     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+     "Journal of Global Health on open defecation, 2023",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373110"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Evidence is mixed",
-   "t": "A 2018 review of 200 documents found less open defecation, but weak proof of better health and of villages staying free of it.",
+   "k": "In India",
+   "h": "Limits",
+   "t": "Research finds only modest effect from such campaigns alone, and shaming can hurt the poor and women.",
    "s": [
     [
-     "Review of CLTS evidence, 2018",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066338"
+     "Journal of Global Health on open defecation, 2023",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10373110"
     ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Criticism",
-   "t": "Shaming can turn into pressure on the poor, and cheap toilets may fall out of use.",
-   "s": [
-    [
-     "Review of CLTS evidence, 2018",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066338"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "In India",
-   "t": "The Total Sanitation Campaign (1999) and Swachh Bharat took up behaviour change, but also gave money for toilets.",
-   "s": [
-    [
-     "Drishti IAS: Making SBM-Grameen work",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/making-sbm-grameen-more-transformative"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Follow-up visits",
-   "t": "Go back for at least a year after a village is declared free of open defecation.",
-   "s": [
-    [
-     "Review of CLTS evidence, 2018",
-     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066338"
-    ]
-   ]
   }
  ],
  "cse-mains-2011-gs1-01d": [
@@ -1587,300 +1533,259 @@
  ],
  "cse-mains-2011-gs1-01c": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "A shift from coarse grains and home food to refined grain, sugar, oil and packaged food, with less physical work.",
+   "k": "Extent",
+   "h": "Plate",
+   "t": "Drinks, snacks and processed food are now the largest food item: 9.84% of rural and 11.09% of urban spending in 2023-24.",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "Consumption survey 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Extent",
+   "h": "Cereals shrink",
+   "t": "Cereals take only 4.99% of rural spending.",
+   "s": [
+    [
+     "Consumption survey 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Extent",
+   "h": "Body",
+   "t": "Overweight adults rose to 30.7% of women and 27.3% of men in NFHS-6.",
+   "s": [
+    [
+     "Outlook on NFHS-6",
+     "https://www.outlookindia.com/national/indias-double-burden-malnutrition-declines-as-obesity-and-diabetes-climb"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Rising income",
+   "t": "Rural spending per person rose 45% in real terms between 2011-12 and 2023-24.",
+   "s": [
+    [
+     "PIB on the World Bank’s 2026 poverty brief",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344145&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Cheap calories",
+   "t": "Sugar, palm oil and flour are cheap and well advertised, fruit and dal are not (our reading).",
+   "s": [
+    [
+     "Consumption survey 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Causes",
+   "h": "Less movement",
+   "t": "Machines, screens and desk jobs (standard text).",
+   "s": [
+    [
+     "Outlook on NFHS-6",
+     "https://www.outlookindia.com/national/indias-double-burden-malnutrition-declines-as-obesity-and-diabetes-climb"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Extent: packaged food",
-   "t": "Sales of ultra-processed food rose from 0.9 billion dollars in 2006 to nearly 38 billion in 2019.",
+   "k": "Implications",
+   "h": "Double burden",
+   "t": "29.3% of children under five are stunted while adults grow heavier, often in the same home.",
    "s": [
     [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
+     "NFHS-6 key findings, May 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2266600&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Extent: body weight",
-   "t": "30.7% of women and 27.3% of men are obese or overweight (NFHS-6).",
+   "k": "Implications",
+   "h": "Diabetes",
+   "t": "17.8% of women and 20.9% of men had high blood sugar or took medicine for it.",
    "s": [
     [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
+     "Outlook on NFHS-6",
+     "https://www.outlookindia.com/national/indias-double-burden-malnutrition-declines-as-obesity-and-diabetes-climb"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Extent: children",
-   "t": "Overweight in children under five rose from 1.5% (2005-06) to 3.4% (2019-21).",
+   "k": "Implications",
+   "h": "Cost",
+   "t": "Life-long illness eats the income of a poor home. Families still pay 42.7% of health spending.",
    "s": [
     [
-     "Drishti IAS: Child Nutrition Report 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/child-nutrition-report-2025"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Cause: income and cities",
-   "t": "People buy more, travel less on foot and eat out more.",
-   "s": [
-    [
-     "Drishti IAS: Household consumption survey 2023-24",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+     "National Health Accounts 2023-24, PIB",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348661&reg=1&lang=1"
     ]
    ]
   },
   {
-   "k": "data",
-   "h": "Cause: policy",
-   "t": "Support for rice and wheat pushed out millets and pulses. Refined food became the cheap food.",
+   "k": "way",
+   "h": "Front-of-pack warning",
+   "t": "A plain red mark for high sugar, salt and fat (our suggestion).",
    "s": [
     [
-     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
+     "Outlook on NFHS-6",
+     "https://www.outlookindia.com/national/indias-double-burden-malnutrition-declines-as-obesity-and-diabetes-climb"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Dal and millets in ration",
+   "t": "Add them to the public distribution basket, as the NITI and WFP study suggests.",
+   "s": [
+    [
+     "NITI Aayog and WFP on hunger, December 2026",
      "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Cause: marketing",
-   "t": "India has no compulsory warning label on the front of the pack.",
-   "s": [
-    [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Implication: double burden",
-   "t": "29.3% of young children are stunted while adult obesity grows, often in the same home.",
-   "s": [
-    [
-     "Drishti IAS: NFHS-6 and nutrition",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/building-a-nutritionally-secure-india"
-    ]
    ],
    "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Implication: disease",
-   "t": "101 million people have diabetes. Heart disease comes about ten years earlier than elsewhere.",
-   "s": [
-    [
-     "Drishti on obesity",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-obesity-burden-in-india"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Implication: money",
-   "t": "Obesity cost India about 29 billion dollars in 2019, or about 1% of GDP.",
-   "s": [
-    [
-     "Drishti IAS: Child Nutrition Report 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/child-nutrition-report-2025"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Warning labels and tax",
-   "t": "Clear red marks for high sugar, salt and fat, with a higher tax (Economic Survey 2024-25).",
-   "s": [
-    [
-     "Drishti on ultra-processed food",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/surge-in-india-s-ultra-processed-food-market"
-    ],
-    [
-     "Drishti on obesity",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/rising-obesity-burden-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Clean school zones",
-   "t": "No sale or advertisement of junk food in and near schools.",
-   "s": [
-    [
-     "Drishti IAS: Child Nutrition Report 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/child-nutrition-report-2025"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Bring back millets",
-   "t": "Serve them in school meals and rations.",
-   "s": [
-    [
-     "NITI Aayog, Fighting Hunger and Malnutrition, Dec 2026",
-     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
-    ]
-   ]
   }
  ],
  "cse-mains-2011-gs1-03a": [
   {
-   "k": "data",
-   "h": "Design: groups first",
-   "t": "At least one woman from every poor rural home joins a self-help group. Groups join into village and cluster federations.",
+   "k": "Why SGSY failed",
+   "h": "Little credit",
+   "t": "Only 22% of its groups got bank credit for income work, the Radhakrishna Committee found.",
    "s": [
     [
-     "Parliament reply: SGSY and NRLM",
-     "https://eparlib.nic.in/bitstream/123456789/595105/1/98416.pdf"
+     "Rural Ministry on SGSY and NRLM",
+     "https://eparlib.nic.in/bitstream/123456789/640728/1/140377.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Design: long support",
-   "t": "Trained staff at national, State, district and block level, unlike the one-time subsidy of SGSY.",
+   "k": "Why SGSY failed",
+   "h": "Low-skill trades",
+   "t": "Most groups stayed in low-technology, low-income work.",
    "s": [
     [
-     "Parliament reply: SGSY and NRLM",
-     "https://eparlib.nic.in/bitstream/123456789/595105/1/98416.pdf"
+     "Rural Ministry on SGSY and NRLM",
+     "https://eparlib.nic.in/bitstream/123456789/640728/1/140377.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Design: money",
-   "t": "Revolving fund, interest subsidy and repeated bank loans, to repay costly debt first and build assets later.",
+   "k": "Why SGSY failed",
+   "h": "No staff of its own",
+   "t": "Too few dedicated professionals, and uneven spread across States.",
    "s": [
     [
-     "Parliament reply: SGSY and NRLM",
-     "https://eparlib.nic.in/bitstream/123456789/595105/1/98416.pdf"
+     "Rural Ministry on SGSY and NRLM",
+     "https://eparlib.nic.in/bitstream/123456789/640728/1/140377.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What NRLM’s design changes",
+   "h": "Who joins",
+   "t": "The village identifies the poor. SGSY used only the BPL list.",
+   "s": [
+    [
+     "RBI circular on NRLM, 2013",
+     "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=8075"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What NRLM’s design changes",
+   "h": "Whole village",
+   "t": "One woman from each poor home, a “saturation approach”.",
+   "s": [
+    [
+     "RBI circular on NRLM, 2013",
+     "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=8075"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What NRLM’s design changes",
+   "h": "Layers of support",
+   "t": "Groups join into village and cluster federations, with constant hand-holding.",
+   "s": [
+    [
+     "RBI circular on NRLM, 2013",
+     "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=8075"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "What NRLM’s design changes",
+   "h": "Repeat loans",
+   "t": "Many small loans over years, not one subsidy.",
+   "s": [
+    [
+     "RBI circular on NRLM, 2013",
+     "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=8075"
     ]
    ]
   },
   {
-   "k": "committee",
-   "h": "Radhakrishna Committee, 2009",
-   "t": "Found SGSY weak in training, groups and credit, and helped to shape the new mission.",
+   "k": "Did it do better?",
+   "h": "Yes",
+   "t": "19% higher income in a nine-State study, and 10.05 crore women as members by December 2026.",
    "s": [
     [
-     "NABARD data, 2025-26, as reported",
-     "https://battleias.com/self-help-groups-upsc/"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "What was wrong with SGSY",
-   "t": "Groups were many in the south, but few in the north and east, where more poor people live.",
-   "s": [
-    [
-     "Parliament reply: SGSY and NRLM",
-     "https://eparlib.nic.in/bitstream/123456789/595105/1/98416.pdf"
-    ]
-   ]
-  },
-  {
-   "k": "report",
-   "h": "Did it do better? Yes, on income",
-   "t": "Income rose 19% in villages that got the mission about 2.5 years earlier.",
-   "s": [
-    [
-     "3ie: Impact of NRLM",
-     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "report",
-   "h": "Yes, on debt",
-   "t": "32% fewer families had high-cost informal loans.",
-   "s": [
-    [
-     "3ie: Impact of NRLM",
-     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "report",
-   "h": "But not on all",
-   "t": "No clear effect on women’s say at home, or on average spending.",
-   "s": [
-    [
-     "3ie: Impact of NRLM",
-     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
-    ]
-   ],
-   "top": 1
-  },
-  {
-   "k": "data",
-   "h": "Scale now",
-   "t": "Over 10 crore women in about 91 lakh groups by February 2025.",
-   "s": [
-    [
-     "Drishti IAS: India’s welfare architecture",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-welfare-architecture-equity-efficiency-and-empowerment"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Design risks",
-   "t": "Targets can create paper groups, and the poorest may be left out as they cannot save each week.",
-   "s": [
-    [
-     "3ie: Impact of NRLM",
+     "3ie evaluation of the livelihoods mission",
      "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ],
     [
-     "J-PAL: Graduating the ultra-poor in India",
-     "https://www.povertyactionlab.org/evaluation/graduating-ultra-poor-india"
+     "Rural Development Ministry, year review 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350162&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "way",
-   "h": "Help the poorest first",
-   "t": "Give an asset and weekly support before group loans, as in the Bengal study.",
+   "k": "Did it do better?",
+   "h": "With limits",
+   "t": "Women’s say in home decisions did not change overall.",
    "s": [
     [
-     "J-PAL: Graduating the ultra-poor in India",
-     "https://www.povertyactionlab.org/evaluation/graduating-ultra-poor-india"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "From loans to markets",
-   "t": "Clusters for packing, branding and online sale of group products.",
-   "s": [
-    [
-     "3ie: Impact of NRLM",
+     "3ie evaluation of the livelihoods mission",
      "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Shift from count to income",
+   "t": "Judge blocks by rise in members’ income, not number of groups (our suggestion).",
+   "s": [
+    [
+     "3ie evaluation of the livelihoods mission",
+     "https://www.3ieimpact.org/sites/default/files/2020-10/NRLP-NRLM-IE-Brief.pdf"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2011-gs2-03a": [

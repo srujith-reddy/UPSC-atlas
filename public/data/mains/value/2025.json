@@ -2541,279 +2541,235 @@
  ],
  "cse-mains-2025-gs2-17": [
   {
-   "k": "data",
-   "h": "Agree: panchayats decide little",
-   "t": "The national devolution score is 43.9%. Most panchayat money comes tied to purposes fixed above.",
+   "k": "How far the statement is true",
+   "h": "Plans from above",
+   "t": "The new rural job law lets the Centre fix each State’s normative allocation.",
    "s": [
     [
-     "Drishti IAS: Status of devolution, 2024",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/status-of-devolution-to-panchayats-in-states-2024-report"
-    ],
-    [
-     "Drishti IAS: Empowered panchayats",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
+     "PRS on the VB-G RAM G Bill, 2025",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2025/Summary-Viksit_Bharat_GRamG_Bill_2025.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Agree: money flows down with orders",
-   "t": "About 80% of panchayat revenue is from the Centre and 15% from States (RBI, 2022-23).",
+   "k": "How far the statement is true",
+   "h": "Money tied",
+   "t": "Most transfers to panchayats are for set purposes, and their own income is small.",
    "s": [
     [
-     "Drishti IAS: RBI on panchayat finances",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/finances-of-panchayati-raj-institutions"
+     "RBI report on panchayat finances, November 2026",
+     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0FPMRE19112026D9CAB329A48F434B8CC8711F716B89E1.PDF"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Agree: one design for all",
-   "t": "Biometric checks in Jharkhand were ordered from above. They shut out some of the poor, and the village had no power to fix it.",
+   "k": "How far the statement is true",
+   "h": "Result",
+   "t": "Rajasthan was declared free of open defecation while many homes had no toilet. The village would have known.",
    "s": [
     [
-     "NBER: Aadhaar checks in Jharkhand ration shops",
-     "https://www.nber.org/papers/w26744.pdf"
+     "Study of homes without toilets, 2025",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180355"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Against: Kerala’s People’s Plan",
-   "t": "Local bodies got funds and planned through ward meetings, so the problem and the decision sat in the same place.",
+   "k": "Where decisions did move closer",
+   "h": "Aspirational Districts",
+   "t": "The Collector’s team sets the plan. Many districts did better than similar ones.",
    "s": [
     [
-     "SDG16 Plus on Kerala",
-     "https://www.sdg16.plus/policies/participatory-development-plan-kerala-india/"
+     "UNDP appraisal of Aspirational Districts, 2021",
+     "https://www.undp.org/sites/g/files/zskgke326/files/2023-06/adp_report.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Against: Aspirational Districts",
-   "t": "The Collector sets priorities from local data. A UNDP study found gains over similar districts.",
+   "k": "Where decisions did move closer",
+   "h": "73rd Amendment",
+   "t": "Articles 243G and 243ZD ask for plans from the village and district up.",
    "s": [
     [
-     "UNDP appraisal of Aspirational Districts",
-     "https://niti.gov.in/sites/default/files/2023-03/Aspirational-Districts-Programme-An-Appraisal.pdf"
+     "Text of Article 243G",
+     "https://www.constitutionofindia.net/articles/article-243g-powers-authority-and-responsibilities-of-panchayats/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "practice",
-   "h": "Against: community-led sanitation",
-   "t": "In Mosmoil village, Bangladesh (2000), people mapped their own problem and built their own toilets.",
+   "k": "Where decisions did move closer",
+   "h": "Flexi-fund",
+   "t": "25% of scheme money is for the State’s own ideas.",
    "s": [
     [
-     "ADB: Kamal Kar and CLTS",
-     "https://www.adb.org/features/kamal-kar-community-led-total-sanitation"
+     "PRS on the Chief Ministers’ report on schemes, 2015",
+     "https://prsindia.org/files/policy/policy_committee_reports/1451889228_Report%20Summary-CSS.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Why some decisions stay at the top",
-   "t": "Disease control, big dams, tax and equity between regions need a wider view. Local elites can also capture funds.",
+   "k": "Why not leave all to the village",
+   "h": "Scale and fairness",
+   "t": "Disease control, grids and rights need a higher level. Local elites may capture benefits (our reading).",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "Text of Article 243G",
+     "https://www.constitutionofindia.net/articles/article-243g-powers-authority-and-responsibilities-of-panchayats/"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Local does not mean ready",
-   "t": "61.2% of panchayats are only “aspirants” in the Advancement Index, and Gram Sabha attendance is low.",
-   "s": [
-    [
-     "Drishti IAS: Panchayat Advancement Index",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/panchayat-advancement-index"
-    ],
-    [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Decide at the lowest able level",
-   "t": "Follow subsidiarity: the Centre sets goals, the State funds, the panchayat chooses the method.",
+   "h": "Rule of the nearest level",
+   "t": "Any work that one panchayat can do shall not be decided above it (our suggestion).",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "Text of Article 243G",
+     "https://www.constitutionofindia.net/articles/article-243g-powers-authority-and-responsibilities-of-panchayats/"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Untied money",
-   "t": "Give a share of every scheme as free funds for local needs.",
+   "h": "Staff follow funds",
+   "t": "Place the engineer, nurse and clerk under the local body that pays them (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Empowered panchayats",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/building-viksit-bharat-through-empowered-panchayats"
+     "RBI report on panchayat finances, November 2026",
+     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/0FPMRE19112026D9CAB329A48F434B8CC8711F716B89E1.PDF"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Two-way data",
-   "t": "Let village data reach the State and come back as a village report card.",
-   "s": [
-    [
-     "Drishti IAS: Panchayat Advancement Index",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/panchayat-advancement-index"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2025-gs2-16": [
   {
-   "k": "data",
-   "h": "The paradox",
-   "t": "Poverty in the midst of plenty: Jharkhand, Odisha and Chhattisgarh are rich in minerals but have many poor people.",
+   "k": "How unequal ownership is",
+   "h": "Wealth",
+   "t": "The top tenth of homes hold 50.8% of rural and 55.7% of urban wealth.",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "Business Standard on the wealth survey, 2021",
+     "https://www.business-standard.com/amp/article/economy-policy/india-s-income-divide-narrows-wealth-divide-persists-survey-data-121092000448_1.html"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Wealth is held by a few",
-   "t": "The top 1% own about 40% of India’s wealth. The top 10% own about 65%.",
+   "k": "How unequal ownership is",
+   "h": "Land is wealth",
+   "t": "Land makes up 69% of rural assets, so the landless own very little.",
    "s": [
     [
-     "Drishti IAS: World Inequality Report 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-inequality-report-2026"
+     "Debt and Investment Survey 2019, PIB",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753935"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Income too",
-   "t": "The top 10% get 58% of income, and the bottom half gets 15%.",
+   "k": "How unequal ownership is",
+   "h": "Farmer and others",
+   "t": "A cultivator’s home owns ₹22.07 lakh on average, others in villages ₹7.85 lakh.",
    "s": [
     [
-     "Drishti IAS: World Inequality Report 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-inequality-report-2026"
+     "Debt and Investment Survey 2019, PIB",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753935"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Land and enterprise",
-   "t": "Scheduled Castes own 6.8% and Scheduled Tribes 2.1% of registered small firms.",
+   "k": "How it causes poverty",
+   "h": "No security, no loan",
+   "t": "Without land there is no cheap credit, so no investment (standard text).",
    "s": [
     [
-     "Scroll: caste and small firms",
-     "https://scroll.in/latest/1021823/scroll_in"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Another view: consumption",
-   "t": "The Gini index of consumption is low (0.237 rural and 0.284 urban in 2023-24). Surveys miss the richest, so both pictures can be true.",
-   "s": [
-    [
-     "Drishti IAS: Household consumption survey 2023-24",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+     "Debt and Investment Survey 2019, PIB",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753935"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "How unequal assets keep people poor",
-   "t": "No land means no cheap loan. No loan means no business or good school. The next generation starts with nothing.",
+   "k": "How it causes poverty",
+   "h": "Weak bargaining",
+   "t": "A worker with no asset must take the wage offered (our reading).",
    "s": [
     [
-     "Drishti IAS: Inequality in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unjust-disparities-a-closer-look-at-inequality-in-india"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Assets can break the trap",
-   "t": "In West Bengal, very poor families were given goats or other assets, training and weekly support. They were still better off after ten years.",
-   "s": [
-    [
-     "J-PAL: Graduating the ultra-poor in India",
-     "https://www.povertyactionlab.org/evaluation/graduating-ultra-poor-india"
+     "Debt and Investment Survey 2019, PIB",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753935"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Not only ownership",
-   "t": "Poor schooling matters as well: 21.3% of people with no education are poor, against 7.4% of those with college (World Bank).",
+   "k": "The paradox of poverty",
+   "h": "Poverty amid plenty",
+   "t": "Granaries feed 80 crore people, yet 35.5% cannot afford a healthy diet.",
    "s": [
     [
-     "Drishti IAS: World Bank poverty brief, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Schemes that give assets",
-   "t": "Forest rights titles, SVAMITVA property cards, Mudra and Stand-Up India loans.",
-   "s": [
-    [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
+     "NITI Aayog and WFP on hunger, December 2026",
+     "https://www.niti.gov.in/sites/default/files/2026-12/Fighting-Hunger-and-Malnutrition-The-India-Story.pdf"
     ],
     [
-     "Drishti IAS: Stand-Up India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/stand-up-india-scheme-1"
+     "Down To Earth on the UN food report, July 2026",
+     "https://www.downtoearth.org.in/governance/hunger-declines-but-still-100-million-go-hungry-in-india-shows-un-data"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "The paradox of poverty",
+   "h": "Rich land, poor people",
+   "t": "Mineral districts of Jharkhand, Odisha and Chhattisgarh have many of the poorest tribes (standard text).",
+   "s": [
+    [
+     "UNDP, Multidimensional Poverty Index 2026, India",
+     "https://www.hdr.undp.org/sites/default/files/Country-Profiles/MPI2026/IND.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "One major cause, not the only one",
+   "h": "Others",
+   "t": "Illness, poor schooling and low-paid jobs also trap people. Consumption inequality is low: Gini 0.237 rural.",
+   "s": [
+    [
+     "Consumption survey 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Local share of mineral wealth",
-   "t": "Let Gram Sabhas decide how District Mineral Foundation money is spent.",
+   "h": "Women’s names on land",
+   "t": "Joint title in every government house and plot (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 2 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-2-2025"
+     "Debt and Investment Survey 2019, PIB",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1753935"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Joint land titles",
-   "t": "Put the wife’s name on every new title and property card.",
+   "h": "Share of mineral money",
+   "t": "Pay a part of mineral funds as yearly dividend to local families (our suggestion).",
    "s": [
     [
-     "Drishti IAS: From devolution to self-governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/democratic-decentralisation-in-india-from-devolution-to-self-governance"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "An asset plus support",
-   "t": "Take the Bengal model to the poorest families through self-help groups.",
-   "s": [
-    [
-     "J-PAL: Graduating the ultra-poor in India",
-     "https://www.povertyactionlab.org/evaluation/graduating-ultra-poor-india"
+     "UNDP, Multidimensional Poverty Index 2026, India",
+     "https://www.hdr.undp.org/sites/default/files/Country-Profiles/MPI2026/IND.pdf"
     ]
    ]
   }

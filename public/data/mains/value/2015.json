@@ -2582,142 +2582,123 @@
  ],
  "cse-mains-2015-gs2-13": [
   {
-   "k": "committee",
-   "h": "Tendulkar Committee, 2009",
-   "t": "Moved from calories to a wider basket. For 2011-12 the line was Rs 816 (rural) and Rs 1,000 (urban) a month.",
+   "k": "What each estimate says",
+   "h": "Tendulkar line",
+   "t": "Rural poverty 50.1%, 41.8%, 25.7% and urban 31.8%, 25.7%, 13.7% in 1993-94, 2004-05 and 2011-12.",
    "s": [
     [
-     "Drishti IAS: Poverty in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/poverty-in-india-1"
+     "Planning Commission note on poverty, 2011-12",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=97365&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "committee",
-   "h": "Rangarajan Committee, 2014",
-   "t": "Higher lines: Rs 972 (rural) and Rs 1,407 (urban). It counted more poor people in the same year.",
+   "k": "What each estimate says",
+   "h": "Rangarajan line",
+   "t": "A higher line gave 29.5% for 2011-12, against 21.9%, yet the trend was also down (standard text).",
    "s": [
     [
-     "Drishti IAS: Poverty in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/poverty-in-india-1"
+     "Planning Commission note on poverty, 2011-12",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=97365&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The base year",
-   "t": "Tendulkar’s method gave 21.9% for 2011-12: 25.7% rural and 13.7% urban.",
+   "k": "What each estimate says",
+   "h": "World Bank, 2023",
+   "t": "At $4.20 a day: 16.1% in all, 19.3% rural and 8.6% urban.",
    "s": [
     [
-     "Drishti IAS: Poverty in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/poverty-in-india-1"
-    ],
-    [
-     "Drishti IAS: Poverty estimation",
-     "https://www.drishtiias.com/to-the-points/paper3/poverty-estimation-in-india"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "All show a fall",
-   "t": "World Bank: 27.1% in 2011 to 2.6% in 2023 (3 dollars a day). NITI Aayog’s index: 11.28% in 2022-23.",
+   "k": "What each estimate says",
+   "h": "Beyond income",
+   "t": "The multidimensional rate fell from 53.8% in 2005-06 to 16.4% in 2019-21.",
    "s": [
     [
-     "Drishti IAS: World Bank poverty brief, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
-    ],
-    [
-     "Drishti IAS: Poverty in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/poverty-in-india-1"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Rural fell faster",
-   "t": "One study found a fall of 22.5 points in villages and 12.6 points in cities between 2011-12 and 2023-24.",
+   "k": "Why to be critical",
+   "h": "Line matters",
+   "t": "At $8.30 a day, 80% of Indians were still poor in 2023.",
    "s": [
     [
-     "Drishti IAS: Poverty in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/poverty-in-india-1"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "But rural is still higher",
-   "t": "At 4.20 dollars a day, 19.3% of rural and 8.6% of urban people are poor.",
+   "k": "Why to be critical",
+   "h": "Surveys changed",
+   "t": "The Bank says part of the recent gain may come from better measurement.",
    "s": [
     [
-     "Drishti IAS: World Bank poverty brief, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-banks-india-poverty-and-equity-brief"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason for doubt: the method",
-   "t": "The survey grew from 347 to 405 items and from one visit to three, which can raise reported spending. No pilot was run to measure this.",
+   "k": "Why to be critical",
+   "h": "No official line now",
+   "t": "India has not published its own poverty estimate since the 2011-12 one.",
    "s": [
     [
-     "The India Forum: Great Indian Poverty Debate",
-     "https://www.theindiaforum.in/economy/great-indian-poverty-debate"
+     "Al Jazeera on India’s poverty data, November 2026",
+     "https://aljazeera.com/news/2026/11/3/how-india-pulled-500-million-people-out-of-poverty-as-inequality-deepens"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason for doubt: low lines",
-   "t": "A low line counts only survival. It leaves out rent, health and schooling costs in cities.",
+   "k": "Rural and urban",
+   "h": "Gap narrowed",
+   "t": "Urban spending was 84% above rural in 2011-12 and 70% above in 2023-24.",
    "s": [
     [
-     "Drishti IAS: Poverty in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/poverty-in-india-1"
+     "PIB on household consumption and poverty, 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jun/doc202567566001.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Reason for doubt: numbers and need",
-   "t": "Many live just above the line and can fall back after an illness or a bad crop.",
+   "k": "Rural and urban",
+   "h": "Urban poverty hides",
+   "t": "City poor pay rent, water and travel, which one line may miss (our reading).",
    "s": [
     [
-     "Drishti IAS: India’s healthcare system, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-healthcare-system"
+     "Consumption survey 2023-24",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097601&reg=48&lang=2"
     ]
    ]
   },
   {
    "k": "way",
-   "h": "One official line",
-   "t": "Fix a new line from the 2023-24 survey, with separate city costs, and revise it every five years.",
+   "h": "One accepted line",
+   "t": "Set a national line by an expert group and update it with each survey (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Poverty in India",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/poverty-in-india-1"
-    ],
-    [
-     "Drishti IAS: Household consumption survey 2023-24",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/household-consumption-expenditure-survey-2023-24"
+     "World Bank, India poverty brief, October 2026",
+     "https://documents1.worldbank.org/curated/en/099722104222534584/pdf/IDU-25f34333-d3a3-44ae-8268-86830e3bc5a5.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Use two measures together",
-   "t": "Read income poverty with the multidimensional index, State by State.",
-   "s": [
-    [
-     "Drishti summary: National MPI 2023",
-     "https://www.drishtiias.com/summary-of-important-reports/national-multidimensional-poverty-index-2023"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2015-gs2-14": [
