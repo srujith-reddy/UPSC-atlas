@@ -3421,621 +3421,540 @@
  ],
  "cse-mains-2020-gs3-03": [
   {
-   "k": "data",
-   "h": "Transport: loss on the way",
-   "t": "30 to 40% of fruits and vegetables are lost.",
+   "k": "Transport",
+   "h": "Rough start",
+   "t": "The first mile from field to road is often a mud track (our reading).",
    "s": [
     [
-     "Drishti IAS: RBI on farmers’ share",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/middlemen-gain-as-farmers-earn-less-in-agri-produce-rbi"
+     "RBI Bulletin on farm supply chains",
+     "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22326"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Transport: cold chain",
-   "t": "India has 32 million tonnes of cold storage, against a need of 35 to 40.",
+   "k": "Transport",
+   "h": "Heat",
+   "t": "Few cooled trucks. Up to 15% of guava and 6 to 11% of others are lost (last figure our sum).",
    "s": [
     [
-     "Drishti IAS: Agri-marketing, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-agri-marketing-amid-trade-uncertainty"
+     "PIB on the post-harvest loss study",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2151371&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Transport: few cold vehicles",
-   "t": "Government projects had added only 1,525 cold trucks and vans by December 2025.",
+   "k": "Transport",
+   "h": "Trucks over trains",
+   "t": "Small lots do not fill a rake (our reading).",
    "s": [
     [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Marketing: distance",
-   "t": "A regulated market serves 406 sq km on average.",
-   "s": [
-    [
-     "PRS, Agriculture demand analysis 2025-26",
-     "https://prsindia.org/files/budget/budget_parliament/2025/DFG_Analysis_2025-26_Agriculture_&_Farmers_Welfare.pdf"
+     "RBI Bulletin on farm supply chains",
+     "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22326"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Marketing: small lots",
-   "t": "A small farmer cannot fill even one trolley, and sells to the village trader.",
+   "k": "Marketing",
+   "h": "Many hands",
+   "t": "Farmers get 33 to 70% of the final price, by crop.",
    "s": [
     [
-     "Drishti IAS: Issues with agriculture",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/issues-with-agriculture-in-india"
+     "RBI Bulletin on farm supply chains",
+     "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22326"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Marketing: low share",
-   "t": "Farmers get 33% of the price for tomatoes, 36% for onions and 37% for potatoes.",
+   "k": "Marketing",
+   "h": "Small lots",
+   "t": "A farm of 1.08 hectares has little power to bargain.",
    "s": [
     [
-     "Drishti IAS: RBI on farmers’ share",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/middlemen-gain-as-farmers-earn-less-in-agri-produce-rbi"
+     "PIB on farm size, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246182&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What works",
-   "t": "In milk, 70% reaches the farmer, through cooperatives.",
+   "k": "Marketing",
+   "h": "No store",
+   "t": "They sell at harvest when price is lowest (standard text).",
    "s": [
     [
-     "Drishti IAS: RBI on farmers’ share",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/middlemen-gain-as-farmers-earn-less-in-agri-produce-rbi"
+     "RBI paper on tomato, onion and potato, 2024",
+     "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22723"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps so far",
+   "h": "Kisan Rail and Krishi Udan",
+   "t": "Trains and planes for farm goods, 2020 (standard text).",
+   "s": [
+    [
+     "PIB on cold chains, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202875&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Steps so far",
+   "h": "Farmer groups",
+   "t": "A scheme for 10,000, with ₹18 lakh each for three years.",
+   "s": [
+    [
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Milk model for vegetables",
-   "t": "Village collection twice a day, with a cold van and quick payment.",
+   "h": "Pack-house at the village",
+   "t": "One cooled room for each five villages, run by the farmer group (our suggestion).",
    "s": [
     [
-     "Drishti IAS: RBI on farmers’ share",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/middlemen-gain-as-farmers-earn-less-in-agri-produce-rbi"
+     "PIB on cold chains, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202875&reg=3&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Solar cold rooms",
-   "t": "Small ones of 5 to 10 tonnes in weekly markets.",
-   "s": [
-    [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Book a truck by phone",
-   "t": "A shared truck service of farmer companies on e-NAM (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: e-NAM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/expansion-of-national-agriculture-market-e-nam"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs3-06": [
   {
-   "k": "case",
-   "h": "Science in daily life",
-   "t": "Phones, vaccines, clean water, electricity and weather warnings all come from science.",
+   "k": "Science in daily life",
+   "h": "From waking to sleep",
+   "t": "Phone, UPI, vaccine, gas stove and weather alert (our example).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "PIB on AI in farming, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227914&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Change: seeds",
-   "t": "ICAR released 339 crop varieties in 2025-26 for different climates.",
+   "k": "Striking changes in farming",
+   "h": "Seed",
+   "t": "High-yielding wheat, then Bt cotton in 2002 (standard text).",
    "s": [
     [
-     "Drishti IAS: Sustainable food security, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
+     "PIB on foodgrain output since 1950",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/jul/doc202272874801.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Change: gene editing",
-   "t": "Kamala and Pusa DST Rice 1 are India’s first gene-edited rice types.",
+   "k": "Striking changes in farming",
+   "h": "Gene editing",
+   "t": "Two Indian rice types of 2025. One gives 19% more yield.",
    "s": [
     [
-     "Drishti IAS: Agricultural diversification",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/enhancing-agricultural-diversification"
+     "PIB on genome-edited rice, 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126802&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Change: water",
-   "t": "Drip works at about 90% efficiency, against 35 to 40% for flood irrigation.",
+   "k": "Striking changes in farming",
+   "h": "Water",
+   "t": "Drip and sprinkler on 115 lakh hectares.",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Change: drones",
-   "t": "15,000 women’s groups are to get drones for spraying.",
-   "s": [
-    [
-     "Drishti IAS: India’s farm landscape, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/re-engineering-indias-agricultural-landscape"
+     "PIB on Per Drop More Crop, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9732_20260829_12330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Change: AI advice",
-   "t": "Bharat-VISTAAR answers farm questions in local languages.",
+   "k": "Striking changes in farming",
+   "h": "Eyes in the sky",
+   "t": "Satellites and drones judge crop loss for insurance.",
    "s": [
     [
-     "Drishti IAS: Bharat-VISTAAR",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/bharat-vistaar"
+     "PIB on crop insurance, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Change: market on a phone",
-   "t": "e-NAM connects 1,389 mandis.",
+   "k": "Striking changes in farming",
+   "h": "AI",
+   "t": "A pest watch system covers 66 crops and 432 pests.",
    "s": [
     [
-     "Drishti IAS: e-NAM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/expansion-of-national-agriculture-market-e-nam"
+     "PIB on AI in farming, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227914&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Change: machines on rent",
-   "t": "25,689 Custom Hiring Centres let small farmers rent machines.",
+   "k": "Other side",
+   "h": "Cost to nature",
+   "t": "Poisoned wells and over-used groundwater (our reading).",
    "s": [
     [
-     "Drishti IAS: Sustainable food security, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
+     "PIB on groundwater assessment 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073"
     ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "The other side",
-   "t": "In Punjab, 62.5% of groundwater samples had high uranium, and water use is 156% of recharge.",
-   "s": [
-    [
-     "Drishti IAS: Agricultural growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-agricultural-growth-story"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Science for dry farms",
-   "t": "Put more research money in millets, pulses and rain-fed land (our suggestion).",
+   "h": "Test in the farmer’s field",
+   "t": "Give State farm colleges money only for trials on small dry farms (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Sustainable food security, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
+     "PIB on AI in farming, February 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227914&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs3-13": [
   {
-   "k": "data",
-   "h": "Success: water and soil",
-   "t": "The Indo-Gangetic plain has rivers, monsoon rain and rich soil.",
+   "k": "Why it succeeded",
+   "h": "Seed and canal",
+   "t": "Dwarf wheat and rice, with Bhakra water (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "Review of the rice-wheat system",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8902641/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Success: seed",
-   "t": "Kalyan Sona and Sonalika wheat raised yields in the 1960s.",
+   "k": "Why it succeeded",
+   "h": "Sure price",
+   "t": "MSP and FCI buying. 1.84 crore farmers sold at MSP in 2024-25.",
    "s": [
     [
-     "Drishti IAS: Sustainable food security, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Success: sure buying",
-   "t": "MSP and the Food Corporation of India removed price risk. 300 lakh tonnes of wheat were bought in 2025-26.",
-   "s": [
-    [
-     "Drishti IAS: Sustainable food security, Oct 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/ensuring-sustainable-food-security"
+     "PIB on MSP, October 2025",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251010662401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Success: result",
-   "t": "Grain output reached 131 million tonnes in 1978-79.",
+   "k": "Why it succeeded",
+   "h": "Free or cheap input",
+   "t": "Power, urea and loans (standard text).",
    "s": [
     [
-     "Drishti IAS: Green Revolution",
-     "https://www.drishtiias.com/to-the-points/paper3/green-revolution-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Bane: water",
-   "t": "Punjab draws 156% of its yearly recharge.",
-   "s": [
-    [
-     "Drishti IAS: Agricultural growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-agricultural-growth-story"
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bane: health",
-   "t": "62.5% of Punjab’s groundwater samples had uranium above the safe limit.",
+   "k": "How it became a bane",
+   "h": "Groundwater",
+   "t": "Punjab’s water table fell by 8.91 metres from 2000 to 2019.",
    "s": [
     [
-     "Drishti IAS: Agricultural growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-agricultural-growth-story"
+     "Review of the rice-wheat system",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8902641/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bane: soil",
-   "t": "Fertiliser use is badly skewed, at 10.9:4.1:1 against the ideal 4:2:1.",
+   "k": "How it became a bane",
+   "h": "Smoke",
+   "t": "About 23 million tonnes of rice straw is burnt each year.",
    "s": [
     [
-     "Drishti IAS: India’s farm landscape, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/re-engineering-indias-agricultural-landscape"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Bane: air",
-   "t": "Paddy straw is burnt, as it is hard to use as fodder and time before wheat is short.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "Review of the rice-wheat system",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8902641/"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Bane: diet",
-   "t": "Cereals crowd out pulses and oilseeds. 60% of edible oil is imported.",
+   "k": "How it became a bane",
+   "h": "Diet and land",
+   "t": "Pulses and maize lost their land in Punjab (standard text).",
    "s": [
     [
-     "Drishti IAS: Agricultural diversification",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/enhancing-agricultural-diversification"
+     "PIB on crop diversification, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225974&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Correction",
-   "t": "Haryana’s Mera Pani Meri Virasat pays farmers to leave paddy.",
+   "k": "How it became a bane",
+   "h": "Grain pile",
+   "t": "Stock in July 2025 was 736.61 lakh tonnes, against a norm of 411.20.",
    "s": [
     [
-     "Haryana agriculture budget 2026-27",
-     "https://cdnbbsr.s3waas.gov.in/s386e78499eeb33fb9cac16b7555b50767/uploads/2026/03/20260320967023201.pdf"
+     "PIB on buffer stock, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146811&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Short-duration paddy",
-   "t": "Early varieties leave more days to clear straw before wheat (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Move paddy east",
-   "t": "Buy more rice from the wetter eastern States, and maize and pulses from Punjab (our suggestion).",
+   "t": "Buy more rice in Assam, Bihar and Bengal, and less in the north-west (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Agricultural growth, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/rethinking-indias-agricultural-growth-story"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Short rice",
+   "t": "Spread varieties that ripen in 110 to 125 days, to give time for straw (our suggestion).",
+   "s": [
+    [
+     "Review of the rice-wheat system",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8902641/"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs3-14": [
   {
-   "k": "data",
-   "h": "The depleting scene",
-   "t": "64% of districts show falling water tables.",
+   "k": "The depleting scene",
+   "h": "Groundwater",
+   "t": "India draws 60.63% of what it can use. 730 units are over-used.",
    "s": [
     [
-     "Drishti IAS: Mains 2024 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2024/gs-paper-3"
+     "PIB on groundwater assessment 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "The scale",
-   "t": "India gets about 4,000 billion cubic metres of rain, but can use only about 1,100.",
+   "k": "The depleting scene",
+   "h": "Farming takes most",
+   "t": "Over 80% of water used goes to farms.",
    "s": [
     [
-     "Drishti IAS: Water governance, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-shift-towards-sustainable-water-governance"
+     "PIB on Per Drop More Crop, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9732_20260829_12330401.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Storage: village ponds",
-   "t": "Mission Amrit Sarovar has built or revived about 80,000 water bodies.",
+   "k": "Store",
+   "h": "Small first",
+   "t": "Farm ponds, tanks and check dams. Watersheds raised the water table by 3 metres.",
    "s": [
     [
-     "Drishti IAS: Water governance, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-shift-towards-sustainable-water-governance"
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "Storage: older ways",
-   "t": "Talabs and pokhariya ponds have stored rain for homes for centuries.",
+   "k": "Store",
+   "h": "Old wisdom",
+   "t": "Johads of Rajasthan and ahar-pyne of Bihar (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Storage: watersheds",
-   "t": "WDC-PMKSY 2.0 aims to treat 49.5 lakh hectares.",
-   "s": [
-    [
-     "Drishti IAS: Watershed programme, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-day-to-combat-desertification-and-drought-2026"
-    ]
-   ]
-  },
-  {
-   "k": "case",
-   "h": "Recharge: Atal Bhujal in Uttar Pradesh",
-   "t": "Water rose in 344 of 549 gram panchayats.",
-   "s": [
-    [
-     "Drishti IAS: Water governance, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-shift-towards-sustainable-water-governance"
+     "PIB on watershed results, November 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188357"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Irrigation: drip",
-   "t": "About 90% efficiency, against 35 to 40% for flooding.",
+   "k": "Store",
+   "h": "Clear the silt",
+   "t": "Old dams lose room each year. Give the silt to farms (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2016 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2016/general-studies-paper-3-2016"
+     "PIB on PMKSY, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279431&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Irrigation: canals",
-   "t": "PM Krishi Sinchayee Yojana finishes delayed projects and repairs field channels.",
+   "k": "Use well",
+   "h": "Pipes in place of open channels",
+   "t": "The M-CADWM scheme of 2025 takes canal water to farms by pipe (standard text).",
    "s": [
     [
-     "Drishti IAS: PM Krishi Sinchayee Yojana",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pradhan-mantri-krishi-sinchayee-yojana-2"
+     "PIB on PMKSY, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279431&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "committee",
-   "h": "Mihir Shah Committee",
-   "t": "Manage surface water and groundwater together, under one National Water Commission.",
+   "k": "Use well",
+   "h": "Drip",
+   "t": "Can now use more of the fund for ponds too, as the 20% cap has gone.",
    "s": [
     [
-     "Drishti IAS: Federal water governance",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/federal-water-governance"
+     "PIB on Per Drop More Crop, August 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9732_20260829_12330401.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Use well",
+   "h": "Right crop",
+   "t": "Less cane in Marathwada and less paddy in Punjab (standard text).",
+   "s": [
+    [
+     "PIB on crop diversification, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2225974&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Water budget before sowing",
-   "t": "Each gram sabha should match crops to the water it has that year (our suggestion).",
+   "h": "Sell water by volume",
+   "t": "Let water user groups buy canal water in bulk by meter, as Maharashtra’s law of 2005 allows (standard text).",
    "s": [
     [
-     "Drishti IAS: Water governance, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/indias-shift-towards-sustainable-water-governance"
+     "PIB on PMKSY, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279431&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Repair before building",
-   "t": "Desilt old tanks and line leaking canals before new dams (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: PM Krishi Sinchayee Yojana",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/pradhan-mantri-krishi-sinchayee-yojana-2"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs3-04": [
   {
-   "k": "data",
-   "h": "Challenge: small and informal",
-   "t": "Over 75% of the sector is unorganised.",
+   "k": "Challenges",
+   "h": "Raw material",
+   "t": "Table tomato is watery and not fit for paste (standard text).",
    "s": [
     [
-     "Drishti IAS: Food processing in India",
-     "https://www.drishtiias.com/to-the-points/paper3/food-processing-in-india"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: cold storage",
-   "t": "Losses after harvest cost about 90,000 crore rupees.",
+   "k": "Challenges",
+   "h": "Cold chain gaps",
+   "t": "Stores exist for potato, few for fruit (standard text).",
    "s": [
     [
-     "Drishti IAS: World Food India 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-food-india-2025-1"
+     "PIB on cold chains, December 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202875&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: supply",
-   "t": "Crops are seasonal, and small farms give uneven quality.",
+   "k": "Challenges",
+   "h": "Rejected abroad",
+   "t": "Pesticide traces stop some exports (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2017 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2017/general-studies-paper-3-2017"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Opportunity: growth",
-   "t": "Worth about 382 billion dollars, and grows over 7% a year.",
-   "s": [
-    [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Opportunity: only 12 to 14% processed",
-   "t": "Most of the raw material is still sold raw.",
+   "k": "Opportunities",
+   "h": "Fast growth",
+   "t": "6.55% a year over nine years, above other factories.",
    "s": [
     [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Farmer’s income: value added",
-   "t": "Mango pulp or biscuits earn far more than mangoes or flour.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Farmer’s income: less forced sale",
-   "t": "What is dried or pulped need not be sold on a bad day.",
+   "k": "Opportunities",
+   "h": "Export",
+   "t": "Processed food is now 20.4% of farm exports.",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Farmer’s income: own units",
-   "t": "PMFME helps farmer and women’s groups set up tiny units. 59,202 units were helped.",
+   "k": "How farmers earn more",
+   "h": "Contract",
+   "t": "Potato growers of Gujarat sell to chip makers at a set price (standard text).",
    "s": [
     [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How farmers earn more",
+   "h": "Own the plant",
+   "t": "When farmers own it, as in Amul, profit returns to them (our reading).",
+   "s": [
+    [
+     "PIB, Animal Husbandry year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350248&reg=48&lang=2"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "How farmers earn more",
+   "h": "By-products",
+   "t": "Banana fibre, rice bran oil and mango seed butter (our example).",
+   "s": [
+    [
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "A share in the factory",
-   "t": "Let farmer groups own part of the plant, as in milk co-operatives (our suggestion).",
+   "h": "Shares for growers",
+   "t": "Reserve 26% of each aided plant for local farmer groups (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2020 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2020/gs-paper-3"
+     "PIB on food processing incentives, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291793&reg=48&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Price fixed before sowing",
-   "t": "A written contract with quantity, quality and price, as in the 2018 model Act.",
-   "s": [
-    [
-     "Drishti IAS: Food processing in India",
-     "https://www.drishtiias.com/to-the-points/paper3/food-processing-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2020-gs3-15": [

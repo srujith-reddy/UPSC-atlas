@@ -4476,517 +4476,422 @@
  ],
  "cse-mains-2013-gs3-08": [
   {
-   "k": "data",
-   "h": "The chain",
-   "t": "Secure land leads to investment, higher output, more income and less poverty.",
+   "k": "The link",
+   "h": "Secure land, more effort",
+   "t": "A tenant who cannot be thrown out digs a well (our reading).",
    "s": [
     [
-     "Drishti IAS: Land reforms in India",
-     "https://www.drishtiias.com/to-the-points/paper3/land-reforms-in-india"
+     "LSE paper on land reform in India",
+     "https://econ.lse.ac.uk/staff/mghatak/landref.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Proof",
-   "t": "Operation Barga explains about 28% of later productivity growth in West Bengal.",
+   "k": "The link",
+   "h": "Poverty",
+   "t": "A study of 16 States (1958-92) found that tenancy reform cut poverty.",
    "s": [
     [
-     "Banerjee, Gertler and Ghatak: study of Operation Barga",
-     "https://econ.lse.ac.uk/staff/mghatak/My%20Papers/JPE.pdf"
+     "LSE paper on land reform in India",
+     "https://econ.lse.ac.uk/staff/mghatak/landref.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Loans",
-   "t": "A clear title works as security for a bank loan.",
+   "k": "The link",
+   "h": "Productivity",
+   "t": "Joining scattered plots raised output. Ceilings had little effect.",
    "s": [
     [
-     "Drishti IAS: Unlocking land potential, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-land-potential"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Difficulty: records",
-   "t": "66% of civil cases are about land, and one takes 20 years on average.",
-   "s": [
-    [
-     "Drishti IAS: Unlocking land potential, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-land-potential"
+     "LSE paper on land reform in India",
+     "https://econ.lse.ac.uk/staff/mghatak/landref.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Difficulty: design",
-   "t": "Laws that banned leasing pushed it underground.",
+   "k": "Difficulties in design",
+   "h": "State subject",
+   "t": "Land is in the State List, so laws differ (standard text).",
    "s": [
     [
-     "Drishti IAS: Unlocking land potential, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-land-potential"
+     "PIB on land reform results",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=4992&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Difficulty: escape routes",
-   "t": "Owners split land on paper and removed tenants before the law came.",
+   "k": "Difficulties in design",
+   "h": "Holes in the law",
+   "t": "Orchards and trusts were left out of ceilings (standard text).",
    "s": [
     [
-     "Drishti IAS: Land reforms in India",
-     "https://www.drishtiias.com/to-the-points/paper3/land-reforms-in-india"
+     "PIB on land reform results",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=4992&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Difficulty: State subject",
-   "t": "Each State has different limits and rules.",
+   "k": "Difficulties in doing",
+   "h": "False sales",
+   "t": "Land was put in the names of relatives (standard text).",
    "s": [
     [
-     "Drishti IAS: Land reforms in India",
-     "https://www.drishtiias.com/to-the-points/paper3/land-reforms-in-india"
+     "PIB on land reform results",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=4992&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Digital records",
-   "t": "97.27% of villages have computer land records.",
+   "k": "Difficulties in doing",
+   "h": "Records",
+   "t": "Old maps do not match the owner (standard text).",
    "s": [
     [
-     "Drishti IAS: Unlocking land potential, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-land-potential"
+     "PIB on drone land surveys, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287265&reg=1&lang=1"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Difficulties in doing",
+   "h": "Courts",
+   "t": "Cases held up lakhs of acres (standard text).",
+   "s": [
+    [
+     "PIB on land reform results",
+     "https://www.pib.gov.in/newsite/erelcontent.aspx?relid=4992&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Title that is final",
-   "t": "Move from “presumed” to guaranteed titles, with a fund to pay for mistakes.",
+   "h": "Legal lease",
+   "t": "Adopt the 2016 model law: the owner keeps title, and the tenant gets loan and insurance.",
    "s": [
     [
-     "Drishti IAS: Unlocking land potential, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-land-potential"
+     "PRS on the model land leasing law, 2016",
+     "https://prsindia.org/files/policy/policy_committee_reports/1462167280_Report%20Summary%20land%20leasing%20act,%202016.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Separate tenancy from ownership",
-   "t": "Give tenants loans and insurance without any claim on the land.",
-   "s": [
-    [
-     "Drishti IAS: Unlocking land potential, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/unlocking-indias-land-potential"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Land for women",
-   "t": "Joint names in every new grant (our suggestion).",
-   "s": [
-    [
-     "Drishti on women farmers, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/recognising-women-farmers-in-india"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-04": [
   {
-   "k": "data",
-   "h": "Hope",
-   "t": "A legal right to cheap grain for 75% of villages and 50% of cities.",
+   "k": "Worries in 2013",
+   "h": "Whom to count",
+   "t": "75% of villages and 50% of towns. Lists still rest on Census 2011.",
    "s": [
     [
-     "Drishti IAS: SARTHAK-PDS scheme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Apprehension: cost",
-   "t": "Food subsidy was 2.27 lakh crore rupees in 2025-26.",
+   "k": "Worries in 2013",
+   "h": "Cost",
+   "t": "The food subsidy is ₹2.27 lakh crore in 2026-27.",
    "s": [
     [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Apprehension: leakage",
-   "t": "28% of grain still goes astray.",
+   "k": "Worries in 2013",
+   "h": "Leakage",
+   "t": "A study told Parliament that 47% of grain went astray.",
    "s": [
     [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Apprehension: who is poor",
-   "t": "Lists are old. Over 9 crore eligible people are left out.",
+   "k": "Worries in 2013",
+   "h": "Grain is not nutrition",
+   "t": "Rice and wheat fill the stomach but lack protein (our reading).",
    "s": [
     [
-     "Drishti IAS: SARTHAK-PDS scheme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Apprehension: only grain",
-   "t": "Malnutrition also needs protein, clean water and health care.",
+   "k": "WTO concern",
+   "h": "10% limit",
+   "t": "Rice support crossed it, so India uses the “peace clause” of 2013.",
    "s": [
     [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "WTO concern: 10% cap",
-   "t": "Buying grain at MSP counts as support, and can cross the limit.",
-   "s": [
-    [
-     "Drishti IAS: WTO and farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wto-needs-to-relook-at-farm-subsidies"
+     "Third World Network from the WTO, May 2026",
+     "https://twn.my/title2/wto.info/2026/ti260508.htm"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "WTO: Bali peace clause, December 2013",
-   "t": "Members agreed not to file cases against food stocks for now.",
+   "k": "What came of it",
+   "h": "Fewer false cards",
+   "t": "2.58 crore wrong or double entries removed.",
    "s": [
     [
-     "Drishti IAS: WTO and farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wto-needs-to-relook-at-farm-subsidies"
+     "PIB on PDS reforms, November 2026",
+     "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151177&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "What came out",
-   "t": "Stunting fell to 29.3% by 2023-24, from 38.4% in 2015-16.",
+   "k": "What came of it",
+   "h": "Any shop in India",
+   "t": "Some 3.27 crore portable purchases a month.",
    "s": [
     [
-     "Drishti IAS: SDG progress report, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/20th-statistics-day-and-sdgs-national-indicator-framework-progress-report-2026"
+     "PIB on PDS reforms, November 2026",
+     "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151177&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Food plus nutrition",
-   "t": "Pulses, millets and oil in the ration of the poorest districts.",
+   "h": "Add dal and eggs",
+   "t": "Give pulses with grain in districts with the most thin children (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "A permanent WTO rule",
-   "t": "Insist on new base prices and freedom for food stocks of poor nations.",
-   "s": [
-    [
-     "Drishti IAS: WTO and farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/wto-needs-to-relook-at-farm-subsidies"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "State buying near the farm",
-   "t": "Local procurement cuts transport and brings local grains (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Anna Chakra and SCAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anna-chakra-and-scan-for-reforming-pds-system"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-05": [
   {
-   "k": "data",
-   "h": "National: inputs",
-   "t": "Fertiliser, seeds, loans at low interest, crop insurance and drip sets.",
+   "k": "Types",
+   "h": "National",
+   "t": "Fertiliser (₹1.71 lakh crore in 2026-27), crop insurance, loan interest and MSP.",
    "s": [
     [
-     "Drishti IAS: Reforming farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-agricultural-subsidies"
+     "PIB on fertiliser money, 2026-27",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221682&reg=3&lang=2"
+    ],
+    [
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "National: price and cash",
-   "t": "MSP, and 6,000 rupees a year through PM-KISAN.",
+   "k": "Types",
+   "h": "State",
+   "t": "Free power, cheap canal water, seeds and loan waivers (standard text).",
    "s": [
     [
-     "Drishti IAS: Reforming farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-agricultural-subsidies"
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "State: power, water and bonus",
-   "t": "Free or cheap power, canal water, and bonus over MSP.",
+   "k": "Distortions",
+   "h": "Soil",
+   "t": "Urea has its own cheap price, outside the nutrient-based scheme, so it is over-used.",
    "s": [
     [
-     "Drishti IAS: Reforming farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-agricultural-subsidies"
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "case",
-   "h": "State: price gap",
-   "t": "Madhya Pradesh’s Bhavantar scheme paid the gap between market price and MSP.",
+   "k": "Distortions",
+   "h": "Water",
+   "t": "Free power empties wells. 730 units are over-used.",
    "s": [
     [
-     "Drishti IAS: Reforming farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-agricultural-subsidies"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Distortion: soil",
-   "t": "N:P:K use is 10.9:4.1:1, against an ideal of 4:2:1.",
-   "s": [
-    [
-     "Drishti IAS: India’s farm landscape, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/re-engineering-indias-agricultural-landscape"
+     "PIB on groundwater assessment 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Distortion: water",
-   "t": "Extraction is above 100% in Punjab, Haryana, Rajasthan and Delhi.",
+   "k": "Distortions",
+   "h": "Crops",
+   "t": "Rice stock rose far above the norm while India buys edible oil abroad (our reading).",
    "s": [
     [
-     "Drishti IAS: Reforming farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-agricultural-subsidies"
+     "PIB on buffer stock, July 2025",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146811&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Distortion: crops",
-   "t": "Too much rice and wheat. 60% of edible oil is imported.",
+   "k": "Distortions",
+   "h": "Who gains",
+   "t": "Bigger farmers buy more bags, so they get more (our reading).",
    "s": [
     [
-     "Drishti IAS: Agricultural diversification",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/enhancing-agricultural-diversification"
+     "PIB on farm size, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246182&reg=3&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Distortion: people",
-   "t": "Only 6% gained from MSP, mainly in Punjab, Haryana and Andhra Pradesh.",
+   "k": "Why still needed",
+   "h": "Thin margin",
+   "t": "A farm of 1.08 hectares cannot bear world prices (our reading).",
    "s": [
     [
-     "Drishti IAS: Reforming farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-agricultural-subsidies"
-    ]
-   ]
-  },
-  {
-   "k": "committee",
-   "h": "Kelkar Committee, 2012",
-   "t": "Cut subsidies on fuel, food and fertiliser step by step.",
-   "s": [
-    [
-     "Drishti IAS: Reforming farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-agricultural-subsidies"
+     "PIB on farm size, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246182&reg=3&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Bring urea under nutrient subsidy",
-   "t": "Pay by nutrient, so that urea is not the cheapest choice.",
+   "h": "Bring urea under the nutrient scheme",
+   "t": "Raise its price slowly and pay the gap per hectare in cash (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Fertiliser reform, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/roadmap-for-fertiliser-reform"
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Money straight to the farmer",
-   "t": "Each could get about 35,000 rupees a year.",
-   "s": [
-    [
-     "Drishti IAS: Reforming farm subsidies",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/reforming-agricultural-subsidies"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Save and share",
-   "t": "Give half of the saved fertiliser money to the village, as PM-PRANAM gives States.",
-   "s": [
-    [
-     "Drishti IAS: Food security, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-food-security-paradigm"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-06": [
   {
-   "k": "data",
-   "h": "Meaning",
-   "t": "Modern meat and poultry production, with clean plants and cold storage.",
+   "k": "Potential",
+   "h": "Output",
+   "t": "Meat rose from 6.69 to 10.63 million tonnes in 11 years.",
    "s": [
     [
-     "Wikipedia: Pink Revolution in India",
-     "https://en.wikipedia.org/wiki/Pink_Revolution_in_India"
+     "PIB, Animal Husbandry year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350248&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: protein",
-   "t": "Meat, eggs and milk give protein that cereal diets lack (our reading).",
+   "k": "Potential",
+   "h": "Export",
+   "t": "14.2 lakh tonnes of buffalo meat worth $5.1 billion in 2025-26.",
    "s": [
     [
-     "Drishti IAS: India’s livestock sector",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-s-livestock-sector-1"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "For: earnings",
-   "t": "Buffalo meat exports were about 5.1 billion dollars in 2025-26. India is the third-largest exporter.",
-   "s": [
-    [
-     "Wikipedia: Pink Revolution in India",
-     "https://en.wikipedia.org/wiki/Pink_Revolution_in_India"
+     "APEDA on buffalo meat",
+     "https://apeda.gov.in/BuffaloMeat"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "For: rural work",
-   "t": "About 10% of rural workers are in livestock and linked work.",
+   "k": "For nutrition",
+   "h": "Protein, iron and B12",
+   "t": "Many Indian children lack all three (standard text).",
    "s": [
     [
-     "Vajiram: Pink Revolution",
-     "https://vajiramandravi.com/current-affairs/pink-revolution/"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Critical: hygiene",
-   "t": "Clean slaughterhouses, cold storage and meat testing labs are too few.",
-   "s": [
-    [
-     "Vajiram: Pink Revolution",
-     "https://vajiramandravi.com/current-affairs/pink-revolution/"
+     "PIB, Animal Husbandry year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350248&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Critical: animal feed",
-   "t": "Fodder is short, so more animals mean more pressure on land.",
+   "k": "Health risks",
+   "h": "Unclean slaughter",
+   "t": "Roadside killing without tests spreads disease (standard text).",
    "s": [
     [
-     "Drishti IAS: Livestock and feed, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-livestock-feed-crisis"
+     "APEDA on buffalo meat",
+     "https://apeda.gov.in/BuffaloMeat"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Critical: law and belief",
-   "t": "Export of cow beef is not allowed, and States have their own rules on slaughter.",
+   "k": "Health risks",
+   "h": "Antibiotics",
+   "t": "Used to fatten birds. Colistin was banned in 2019 (standard text).",
    "s": [
     [
-     "Wikipedia: Pink Revolution in India",
-     "https://en.wikipedia.org/wiki/Pink_Revolution_in_India"
+     "PIB, Animal Husbandry year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350248&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Support",
-   "t": "100% foreign investment, and a plan to modernise slaughterhouses.",
+   "k": "Other concerns",
+   "h": "Belief and law",
+   "t": "Article 48 and State laws limit cattle slaughter.",
    "s": [
     [
-     "Vajiram: Pink Revolution",
-     "https://vajiramandravi.com/current-affairs/pink-revolution/"
+     "Text of Article 48",
+     "https://www.constitutionofindia.net/articles/article-48-organisation-of-agriculture-and-animal-husbandry/"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Other concerns",
+   "h": "Water and tannery waste",
+   "t": "Kanpur shows the harm (standard text).",
+   "s": [
+    [
+     "APEDA on buffalo meat",
+     "https://apeda.gov.in/BuffaloMeat"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Poultry and eggs first",
-   "t": "They cost less, reach poor homes and use less feed than large animals (our suggestion).",
+   "h": "Modern slaughterhouse in each city",
+   "t": "With vet check, cold room and waste plant (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Livestock and feed, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/indias-livestock-feed-crisis"
+     "APEDA on buffalo meat",
+     "https://apeda.gov.in/BuffaloMeat"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "Licensed city slaughterhouses",
-   "t": "Close open slaughter by giving small butchers paid slots in clean plants (our suggestion).",
+   "h": "Eggs first",
+   "t": "Cheap and widely accepted. 111 eggs a person now, against 180 advised (last figure standard text).",
    "s": [
     [
-     "Vajiram: Pink Revolution",
-     "https://vajiramandravi.com/current-affairs/pink-revolution/"
+     "PIB, Animal Husbandry year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350248&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2013-gs3-14": [

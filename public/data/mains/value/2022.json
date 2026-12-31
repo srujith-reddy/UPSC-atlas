@@ -3565,486 +3565,422 @@
  ],
  "cse-mains-2022-gs3-03": [
   {
-   "k": "report",
-   "h": "Challenge: leakage",
-   "t": "28% of grain does not reach the right people (ICRIER, 2024).",
+   "k": "Challenges",
+   "h": "Wrong people in or out",
+   "t": "2.58 crore false entries removed. New poor families wait for the next Census.",
    "s": [
     [
-     "Drishti IAS: SARTHAK-PDS scheme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
-    ],
-    [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+     "PIB on PDS reforms, November 2026",
+     "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151177&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: who is left out",
-   "t": "Over 9 crore eligible people are outside, as lists use the 2011 Census.",
+   "k": "Challenges",
+   "h": "Leakage",
+   "t": "47% in an older study quoted in Parliament. No new public figure exists.",
    "s": [
     [
-     "Drishti IAS: SARTHAK-PDS scheme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: migrants",
-   "t": "Only 15% of migrants without a card at the new place got rations under One Nation One Ration Card.",
+   "k": "Challenges",
+   "h": "Cost",
+   "t": "FCI rents 68% of its space, and the cost of grain climbs 3% a year.",
    "s": [
     [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Challenge: only calories",
-   "t": "About 80% of homes in a six-State rural study ate less protein than needed.",
+   "k": "Challenges",
+   "h": "Shop owner’s pay",
+   "t": "Low commission tempts short weighing (our reading).",
    "s": [
     [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Challenge: dealers",
-   "t": "Low margins push them to give less.",
-   "s": [
-    [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Transparent: machines",
-   "t": "99.6% of 5.43 lakh shops have e-PoS machines.",
-   "s": [
-    [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
+     "PIB on PDS reforms, November 2026",
+     "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151177&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "SARTHAK-PDS, 2026-31",
-   "t": "25,530 crore rupees for AI, tracking and better pay for dealers.",
+   "k": "Make it work",
+   "h": "Social audit",
+   "t": "Village meeting checks the shop’s book. The food law asks for it (standard text).",
    "s": [
     [
-     "Drishti IAS: SARTHAK-PDS scheme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
+     "PIB on PDS reforms, November 2026",
+     "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151177&reg=3&lang=1"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Anna Chakra",
-   "t": "Shorter truck routes save about 250 crore rupees a year.",
+   "k": "Make it work",
+   "h": "Weighing linked to machine",
+   "t": "No sale is recorded till the right weight is on the scale (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Anna Chakra and SCAN",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/anna-chakra-and-scan-for-reforming-pds-system"
+     "PIB on PDS reforms, November 2026",
+     "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151177&reg=3&lang=1"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Make it work",
+   "h": "Example",
+   "t": "Chhattisgarh gave shops to village bodies and women’s groups (standard text).",
+   "s": [
+    [
+     "PIB on PDS reforms, November 2026",
+     "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151177&reg=3&lang=1"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "New lists every year",
-   "t": "Add names from e-Shram and births, without waiting for the Census.",
+   "h": "Show every truck",
+   "t": "Text the ward member when grain leaves the godown (our suggestion).",
    "s": [
     [
-     "Drishti IAS: SARTHAK-PDS scheme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
+     "PIB on PDS reforms, November 2026",
+     "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151177&reg=3&lang=1"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "More ways to prove identity",
-   "t": "Iris, OTP or a register, so that no old person returns empty-handed.",
-   "s": [
-    [
-     "Drishti IAS: SARTHAK-PDS scheme",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarthak-pds-scheme"
-    ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Public audit",
-   "t": "Read out sales of each shop in the Gram Sabha every three months (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Modernising the PDS, June 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/modernizing-indias-public-distribution-system"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs3-13": [
   {
-   "k": "data",
-   "h": "Upstream: before the farm gate",
-   "t": "Good seed, loans and advice come late, and small lots are hard to collect.",
+   "k": "Upstream: before the farm gate",
+   "h": "Seed",
+   "t": "Good seed can add 15 to 20% to output, but many use old saved seed.",
    "s": [
     [
-     "Drishti IAS: Issues with agriculture",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/issues-with-agriculture-in-india"
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Upstream: uneven inputs",
-   "t": "Cheap urea spoils the balance of nutrients. In some areas the ratio is 34:10:1.",
+   "k": "Upstream: before the farm gate",
+   "h": "Loan",
+   "t": "Small and tenant farmers borrow from traders, and must sell to them (standard text).",
    "s": [
     [
-     "Drishti IAS: Fertiliser reform, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/roadmap-for-fertiliser-reform"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Upstream: weak bargaining",
-   "t": "86% of farmers are small, and sell just after harvest.",
-   "s": [
-    [
-     "Drishti IAS: Food security, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reimagining-indias-food-security-paradigm"
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Downstream: too few markets",
-   "t": "One regulated market for 406 sq km. About 41,000 are needed, against 7,085.",
+   "k": "Upstream: before the farm gate",
+   "h": "Small lots",
+   "t": "68% of farms are below one hectare.",
    "s": [
     [
-     "PRS, Agriculture demand analysis 2025-26",
-     "https://prsindia.org/files/budget/budget_parliament/2025/DFG_Analysis_2025-26_Agriculture_&_Farmers_Welfare.pdf"
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Downstream: storage",
-   "t": "Need of 35 to 40 million tonnes of cold storage, against 32 million.",
+   "k": "Downstream: after the farm gate",
+   "h": "Store and cold chain",
+   "t": "Tomato and onion rot for want of it (standard text).",
    "s": [
     [
-     "Drishti IAS: Agri-marketing, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-agri-marketing-amid-trade-uncertainty"
+     "RBI paper on tomato, onion and potato, 2024",
+     "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22723"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Downstream: middlemen",
-   "t": "Farmers get 31 to 43% of what the buyer pays.",
+   "k": "Downstream: after the farm gate",
+   "h": "Mandis are far",
+   "t": "They are few and crowded in the east (standard text).",
    "s": [
     [
-     "Drishti IAS: Agri-marketing, 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/reforming-agri-marketing-amid-trade-uncertainty"
+     "RBI Bulletin on farm supply chains",
+     "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22326"
     ]
    ],
    "top": 1
   },
   {
-   "k": "scheme",
-   "h": "e-NAM",
-   "t": "Joins 1,389 mandis, with 247 goods.",
+   "k": "Downstream: after the farm gate",
+   "h": "Shopkeeper’s margin",
+   "t": "Retailers add more to the price than traders, finds an RBI survey.",
    "s": [
     [
-     "Drishti IAS: e-NAM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/expansion-of-national-agriculture-market-e-nam"
+     "RBI Bulletin on farm supply chains",
+     "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=22326"
     ]
    ],
    "top": 1
   },
   {
-   "k": "way",
-   "h": "Collect near the farm",
-   "t": "Sorting and weighing centres run by farmer companies in every five villages.",
+   "k": "Downstream: after the farm gate",
+   "h": "Little processing",
+   "t": "Most fruit is sold fresh (our reading).",
    "s": [
     [
-     "Drishti IAS: e-NAM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/expansion-of-national-agriculture-market-e-nam"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Trade between States",
-   "t": "One licence and one fee for traders in all States.",
-   "s": [
-    [
-     "Drishti IAS: e-NAM",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/expansion-of-national-agriculture-market-e-nam"
-    ]
-   ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
    "h": "Loan on stored crop",
-   "t": "Warehouse receipts let farmers wait for a better price.",
+   "t": "Push electronic warehouse receipts, so that farmers need not sell at harvest.",
    "s": [
     [
-     "Drishti IAS: Rural credit, 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/strengthening-rural-credit-for-inclusive-growth-in-india"
+     "PIB note on e-NAM, April 2026",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/apr/doc2026413845801.pdf"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "way",
+   "h": "Village haats",
+   "t": "Give rural markets a roof, a scale and e-NAM (our suggestion).",
+   "s": [
+    [
+     "PIB on e-NAM, March 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2241414&reg=3&lang=2"
+    ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs3-14": [
   {
-   "k": "data",
-   "h": "What it is",
-   "t": "Crops, animals, fish, trees or bees on one farm, where the waste of one feeds another.",
+   "k": "Meaning",
+   "h": "Many units on one farm",
+   "t": "Crop, cattle, fish, poultry, trees and bees support each other (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "Study of farm models at IARI Delhi, 2023",
+     "https://www.mdpi.com/2073-4395/13/4/955"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Why small farmers",
-   "t": "About 86% of farmers are small or marginal, so each bit of land must work more.",
+   "k": "Why for the small farmer",
+   "h": "Tiny land",
+   "t": "68% of holdings are below one hectare.",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "PRS on the agriculture budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Agriculture.pdf"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "More income",
-   "t": "In Bihar (2016-21), crop, fish, duck and goat on 0.8 hectare earned about 70% more than crops alone.",
+   "k": "Why for the small farmer",
+   "h": "Cash each week",
+   "t": "Eggs and milk pay weekly. Grain pays twice a year (our reading).",
    "s": [
     [
-     "Study: farming system models in Bihar, 2016-21",
-     "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2022.938331/full"
+     "Study of farm models at IARI Delhi, 2023",
+     "https://www.mdpi.com/2073-4395/13/4/955"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "More work at home",
-   "t": "It gave about 467 days of work a year, against 237 for rice and wheat.",
+   "k": "Why for the small farmer",
+   "h": "Proof",
+   "t": "On one-acre plots at Delhi, a mix earned about $9,446 a hectare. Rice-wheat earned $1,335.",
    "s": [
     [
-     "Study: farming system models in Bihar, 2016-21",
-     "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2022.938331/full"
+     "Study of farm models at IARI Delhi, 2023",
+     "https://www.mdpi.com/2073-4395/13/4/955"
     ]
    ],
    "top": 1
   },
   {
-   "k": "report",
-   "h": "Lower fertiliser cost",
-   "t": "Dung and plant waste put back about 56 kg of nitrogen into the soil in that study.",
+   "k": "Why for the small farmer",
+   "h": "Own inputs",
+   "t": "Dung for gas and manure cuts bills (standard text).",
    "s": [
     [
-     "Study: farming system models in Bihar, 2016-21",
-     "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2022.938331/full"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Income all year",
-   "t": "Milk, eggs, mushrooms and vegetables bring cash between two harvests.",
-   "s": [
-    [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
-    ]
-   ]
-  },
-  {
-   "k": "scheme",
-   "h": "Rainfed Area Development",
-   "t": "Gives up to 30,000 rupees a family for such farms.",
-   "s": [
-    [
-     "Drishti IAS: Regenerative agriculture",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/regenerative-agriculture-for-a-resilient-india"
+     "Study of farm models at IARI Delhi, 2023",
+     "https://www.mdpi.com/2073-4395/13/4/955"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Limit",
-   "t": "MSP covers 23 crops. Mushrooms, honey and the like have no such cover.",
+   "k": "Why for the small farmer",
+   "h": "Family labour",
+   "t": "Work for all through the year, so fewer leave (our reading).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "Study of farm models at IARI Delhi, 2023",
+     "https://www.mdpi.com/2073-4395/13/4/955"
     ]
-   ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Indian models",
+   "h": "Rice and fish",
+   "t": "Apatani farmers of Ziro, Arunachal (standard text).",
+   "s": [
+    [
+     "Study of farm models at IARI Delhi, 2023",
+     "https://www.mdpi.com/2073-4395/13/4/955"
+    ]
+   ],
+   "top": 1
   },
   {
    "k": "way",
-   "h": "One loan for the whole farm",
-   "t": "Let one Kisan Credit Card limit cover the crop, goats and fish pond together (our suggestion).",
+   "h": "One model per region",
+   "t": "Let each Krishi Vigyan Kendra run a real one-acre farm for visits (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "Study of farm models at IARI Delhi, 2023",
+     "https://www.mdpi.com/2073-4395/13/4/955"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Ready local models",
-   "t": "60 tested models exist. Show the right one on a farm in each block.",
-   "s": [
-    [
-     "Drishti: Livestock in integrated farming",
-     "https://www.drishtiias.com/state-pcs-current-affairs/livestock-in-integrated-farming-system"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs3-04": [
   {
-   "k": "data",
-   "h": "Scope: raw material",
-   "t": "India is a top producer of milk, fruits, vegetables and cereals.",
+   "k": "Scope",
+   "h": "Raw material",
+   "t": "No. 1 in milk and pulses, and No. 2 in fruit, vegetables and wheat.",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "PIB on crop output, November 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2342093&reg=48&lang=2"
+    ],
+    [
+     "PIB, Animal Husbandry year review, 2026",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350248&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Scope: untapped",
-   "t": "Only 12 to 14% of produce is processed.",
+   "k": "Scope",
+   "h": "From ready meals to millet snacks",
+   "t": "More working couples and small families (our reading).",
    "s": [
     [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Scope: market",
-   "t": "Worth about 382 billion dollars and growing over 7% a year.",
+   "k": "Scope",
+   "h": "Export",
+   "t": "14.2 lakh tonnes of buffalo meat, shrimp and basmati (last two our example).",
    "s": [
     [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
-    ]
-   ]
-  },
-  {
-   "k": "data",
-   "h": "Significance: jobs",
-   "t": "It gives 12.83% of all registered factory jobs.",
-   "s": [
-    [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
+     "APEDA on buffalo meat",
+     "https://apeda.gov.in/BuffaloMeat"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Significance: less waste",
-   "t": "6 to 15% of fruits are lost after harvest.",
+   "k": "Significance",
+   "h": "Jobs",
+   "t": "12.83% of all jobs in registered factories, the largest share.",
    "s": [
     [
-     "Drishti IAS: Food processing, Nov 2026",
-     "https://www.drishtiias.com/daily-updates/daily-news-editorials/strengthening-indias-food-processing-sector"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
-   "k": "data",
-   "h": "Significance: exports",
-   "t": "Processed food is 20.4% of 49.4 billion dollars of food exports.",
+   "k": "Significance",
+   "h": "Less waste",
+   "t": "Pulp and drying save fruit in a glut (standard text).",
    "s": [
     [
-     "Drishti IAS: World Food India 2025",
-     "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-food-india-2025-1"
+     "PIB on the post-harvest loss study",
+     "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2151371&reg=48&lang=2"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "data",
-   "h": "Significance: tiny firms",
-   "t": "Over 75% of the sector is unorganised, so growth reaches small towns.",
+   "k": "Significance",
+   "h": "Steady prices",
+   "t": "Processing takes up extra tomato and onion (our reading).",
    "s": [
     [
-     "Drishti IAS: Food processing in India",
-     "https://www.drishtiias.com/to-the-points/paper3/food-processing-in-india"
+     "RBI paper on tomato, onion and potato, 2024",
+     "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=22723"
     ]
-   ]
+   ],
+   "top": 1
   },
   {
-   "k": "scheme",
-   "h": "Support",
-   "t": "PLI of 10,900 crore rupees, PM Kisan SAMPADA and PMFME.",
+   "k": "Significance",
+   "h": "Nutrition",
+   "t": "Iron-rich rice and salt with iodine (standard text).",
    "s": [
     [
-     "Drishti IAS: Mains 2025 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2025/gs-paper-3-2025"
+     "PRS on the food budget, 2026-27",
+     "https://prsindia.org/files/budget/budget_parliament/2026/DfG_Analysis_2026-27-Food.pdf"
+    ]
+   ],
+   "top": 1
+  },
+  {
+   "k": "Caution",
+   "h": "Ultra-processed food",
+   "t": "Salt, sugar and fat feed diabetes (our reading).",
+   "s": [
+    [
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
    ],
    "top": 1
   },
   {
    "k": "way",
-   "h": "Common test labs",
-   "t": "A shared food lab in each district lets small units meet export rules (our suggestion).",
+   "h": "Front label",
+   "t": "Print a clear salt, sugar and fat warning on packs (our suggestion).",
    "s": [
     [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
+     "PIB on food processing, 2026",
+     "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2224667&reg=48&lang=2"
     ]
-   ]
-  },
-  {
-   "k": "way",
-   "h": "Healthier processed food",
-   "t": "Favour millet, pulse and fruit products over high-salt snacks (our suggestion).",
-   "s": [
-    [
-     "Drishti IAS: Mains 2022 GS 3 answers",
-     "https://www.drishtiias.com/upsc-mains-solved-papers/year/2022/gs-paper-3"
-    ]
-   ]
+   ],
+   "top": 1
   }
  ],
  "cse-mains-2022-gs3-15": [
