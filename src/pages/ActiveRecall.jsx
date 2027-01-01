@@ -68,7 +68,7 @@ function RecallIndex() {
         lede="Test your memory, one topic at a time. Read a question, answer it in your head, then tap to check." />
       <p className="recall__coverage">
         <span className="recall__coverage-icon" aria-hidden>📘</span>
-        <span><strong>Every line from your favourite standard books, tested.</strong> The questions are written line by line from those books, so practising a subject here covers 99.9% of its static portion.</span>
+        <span><strong>Every line from your favourite standard books, tested.</strong> The questions are written line by line from those books.</span>
       </p>
       <ol className="recall__how">
         <li><b>1</b><span><strong>Think first</strong> Say the answer in your head before you look.</span></li>

@@ -3501,6 +3501,7 @@ button.px-qreport__row:hover { border-color: var(--line-2); background: var(--su
 /* phones: X and other apps open the site above a bar of their own, which leaves about 540px. The buttons still fit on that first
    screen. No height condition: the bars fold away on scroll, and the page would jump */
 @media (max-width: 720px) {
+  .page.home { padding-top: 14px; }
   .home .hero--art { padding-top: 0; }
   .hero--art .display { margin-bottom: 14px; }
   .hero--art .lede { font-size: 16px; }

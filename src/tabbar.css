@@ -1,0 +1,32 @@
+/* the bottom bar on phones (src/TabBar.jsx) */
+:root { --tabbar: 0px; }
+:root[data-tabbar="on"] { --tabbar: calc(56px + env(safe-area-inset-bottom)); }
+:root[data-tabbar] .app { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+:root[data-tabbar] .topbar .menu-switch { display: none; } /* the menu is in the bottom bar */
+
+.tabbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+  height: calc(56px + env(safe-area-inset-bottom)); padding: 0 4px env(safe-area-inset-bottom);
+  background: var(--bg-2); border-top: 1px solid var(--line-2); transition: transform .2s ease;
+}
+:root[data-tabbar="away"] .tabbar { transform: translateY(100%); }
+.tabbar > * {
+  display: grid; align-content: center; justify-items: center; gap: 3px; min-width: 0; padding: 0; border: 0; background: none;
+  color: var(--text-2); font: 500 12px/1.2 var(--sans); cursor: pointer; text-decoration: none;
+}
+.tabbar > .is-on { color: var(--accent-2); font-weight: 650; }
+.tabbar > :focus-visible { outline: 2px solid var(--accent-2); outline-offset: -3px; border-radius: 12px; }
+/* the keyboard is open: the bar must not ride on top of it */
+body:has(:is(textarea, select, [contenteditable="true"], input:not([type="checkbox"], [type="radio"], [type="range"], [type="button"])):focus) .tabbar { display: none; }
+
+/* the menu opens upwards from the bar */
+.mnav.is-sheet {
+  position: fixed; top: auto; bottom: calc(56px + env(safe-area-inset-bottom)); z-index: 20; max-height: calc(100vh - 120px); max-height: calc(100dvh - 58px - 56px - env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line-2); border-bottom: 0; border-radius: 18px 18px 0 0; box-shadow: 0 -18px 40px rgba(0, 0, 0, .35); animation-name: tab-sheet;
+}
+@keyframes tab-sheet { from { opacity: 0; transform: translateY(10px); } }
+
+/* cards and messages at the bottom of the screen stand above the bar */
+:root[data-tabbar="on"] :is(.support, .rv--ask, .timer, .pl-toast, .cmdk-toast) { bottom: calc(var(--tabbar) + 12px); }
+:root[data-tabbar="on"] .pyqx__result { bottom: var(--tabbar); }
+@media (prefers-reduced-motion: reduce) { .tabbar { transition: none; } }

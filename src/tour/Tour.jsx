@@ -14,7 +14,7 @@ const SEEN = 'upscatlas.tour.v1'
 const EVENT = 'upscatlas:tour'
 export const startTour = () => window.dispatchEvent(new Event(EVENT))
 
-const nav = (path) => [`.topnav a.topnav__link[href="${path}"]`, '.menu-switch']
+const nav = (path) => [`.topnav a.topnav__link[href="${path}"]`, '.menu-switch', '.tabbar > button']
 
 const STEPS = [
   { title: 'Welcome to UPSCAtlas', icon: '👋',

@@ -26,6 +26,7 @@ import { useStudyTimer } from './studyTime.js'
 import Tour from './tour/Tour.jsx'
 import { NAV } from './nav.js'
 import BackButton from './BackButton.jsx'
+import TabBar, { useTabBar } from './TabBar.jsx'
 import Bell from './news/Bell.jsx'
 import { Page } from './pageLoaders.js'
 import { recordPage } from './recents.js'
@@ -63,8 +64,9 @@ export default function App() {
   useNotesSync(user?.id)
   useStudyTimer(user?.id)
   const notes = pathname === '/notes' || pathname.startsWith('/notes/')
-  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/museum') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/prelims/active-recall/')
+  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/essentials/museum') || pathname.startsWith('/prelims/active-recall/')
   const geo = pathname.startsWith('/geography/') // full width, but it scrolls
+  const tabs = useTabBar(pathname, fullBleed || notes || geo)
   // Focus mode: a timeline fills the whole screen, without the site's bar, its own bars or the browser's.
   // Where a browser has no full screen (iPhone), it still fills the page.
   // Every section opens in normal mode; focus lasts only while you stay in the section where you turned it on.
@@ -89,6 +91,7 @@ export default function App() {
   }, [focus])
   // phones: the main links sit in a menu; it closes on every page change and on Escape
   const [menu, setMenu] = useState(false)
+  const toggleMenu = () => setMenu((m) => !m)
   const [shutMenu, setShutMenu] = useState(null)
   useEffect(() => { setMenu(false) }, [live.location])
   // Home: at the very top the bar is clear, so the hero's light starts behind it; it turns to glass on scroll
@@ -111,6 +114,7 @@ export default function App() {
     if (focusable && focus) root.dataset.focus = 'on'
     else delete root.dataset.focus
   }, [focusable, focus])
+  const phoneMenu = <PhoneMenu pathname={live.location.pathname} search={search} user={user} close={() => setMenu(false)} sheet={tabs} />
   return (
     <div className={`app ${fullBleed ? 'app--full' : ''}`}>
       <a href="#main" className="skip" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus() }}>Skip to the page</a>
@@ -160,12 +164,14 @@ export default function App() {
           <Link to="/account" className={`topnav__link topnav__account${user ? ' is-user' : ''}`} aria-label={user ? 'My progress' : 'Sign in'}>{user
             ? <><span className="topnav__avatar" aria-hidden>{(user.name || user.email || '?').trim()[0].toUpperCase()}</span><span className="topnav__long">My progress</span><span className="topnav__short">Progress</span></>
             : 'Sign in'}</Link>
-          <MenuButton open={menu} toggle={() => setMenu((m) => !m)} />
+          <MenuButton open={menu} toggle={toggleMenu} />
           </div>
         </nav>
-        {menu && <PhoneMenu pathname={live.location.pathname} search={search} user={user} close={() => setMenu(false)} />}
+        {menu && !tabs && phoneMenu}
       </header>
       {menu && <button type="button" className="mnav__scrim" aria-label="Close menu" onClick={() => setMenu(false)} />}
+      {menu && tabs && phoneMenu}
+      {tabs && <TabBar pathname={live.location.pathname} menu={menu} toggleMenu={toggleMenu} />}
       {focusable && focus && <FocusButton on toggle={toggleFocus} />}
       <CommandBar />
       <SupportPopup />
@@ -281,10 +287,10 @@ function PageScroll() {
 }
 
 // Phones: every section opens to its own pages, so any tool is two taps away
-function PhoneMenu({ pathname, search, user, close }) {
+function PhoneMenu({ pathname, search, user, close, sheet }) {
   const [open, setOpen] = useState(() => NAV.find((n) => n.items && inSection(n, pathname))?.to ?? null)
   return (
-    <nav className="mnav" id="mobile-menu" aria-label="Main menu">
+    <nav className={`mnav${sheet ? ' is-sheet' : ''}`} id="mobile-menu" aria-label="Main menu">
       {NAV.map((n) => (
         <div key={n.to} className="mnav__sec">
           <div className="mnav__row">

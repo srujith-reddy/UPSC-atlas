@@ -35,7 +35,9 @@ function Day({ date, onNewDay }) {
   const [at, setAt] = useState(() => picks.length)   // the question on screen; SIZE = the result
   const [left] = useState(() => leftLine(date))   // a word for whoever walked out halfway
   const [start] = useState(at)
-  useQuiet(at < SIZE)   // no support card over the answers
+  // played already, on this device or on another one: straight to the result
+  const played = at < SIZE && (saved[date] != null || (!picks.length && readDaily().days[date] != null))
+  useQuiet(at < SIZE && !played)   // no support card over the answers
   const ids = set?.map((q) => q.id).join()
 
   // a set changed by an update to the site: answers to the old one do not fit, unless it was already finished
@@ -46,8 +48,6 @@ function Day({ date, onNewDay }) {
   }, [ids, date])
 
   if (bankFailed || mapFailed) return <Shell date={date}><p className="d10-note" role="alert">Today’s questions could not be loaded. Check your connection and <button type="button" className="link" onClick={() => location.reload()}>try again</button>.</p></Shell>
-  // played already, on this device or on another one: straight to the result
-  const played = at < SIZE && (saved[date] != null || (!picks.length && readDaily().days[date] != null))
   if (!set || (!ready && at < SIZE && !picks.length)) return <Shell date={date}><Spinner /></Shell>
 
   function answer(i) {
