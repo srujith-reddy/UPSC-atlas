@@ -5,6 +5,7 @@ import { Link, useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
 import { useAccount } from '../AccountContext.jsx'
 import { hardOf, letterOf, tally } from './hard.js'
+import { popupSeen } from '../popupGap.js'
 import { useQuiet } from '../support.js'
 import { recordTestAnswers } from '../planner/store.js'
 import { GUEST_TEST_LIMIT, countGuestAttempt, guestAnswered } from './guestTestLimit.js'
@@ -121,7 +122,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     if (!finished || !guest || loading) return
     const answeredNow = questions.filter(({ id }) => attempt.answers[id]).length
     const right = questions.filter(({ id, answer }) => answer && attempt.answers[id] === answer).length
-    if (answeredNow > 0 && countGuestAttempt(paper, attempt.id, answeredNow, right) >= GUEST_TEST_LIMIT) setLimitPopup(true)
+    if (answeredNow > 0 && countGuestAttempt(paper, attempt.id, answeredNow, right) >= GUEST_TEST_LIMIT) { popupSeen(); setLimitPopup(true) }
   }, [finished, guest, loading, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
   // wrong answers go to the mistakes notebook in Notes (once per attempt, even if this page is reopened)
   useEffect(() => { if (finished) onMistakes?.(attempt.answers, attempt.id) }, [finished, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
@@ -220,7 +221,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     return <TestSignInGate paper={paper} browseUrl={browseUrl} />
   }
 
-  const popup = limitPopup && !user && <LimitPopup paper={paper} onClose={() => setLimitPopup(false)} />
+  const popup = limitPopup && !user && <LimitPopup paper={paper} onClose={() => { popupSeen(); setLimitPopup(false) }} />
 
   if (!started) {
     return <StartScreen paper={paper} title={title} total={total} duration={duration} poolSize={poolSize} onPickLength={onPickLength} onStart={start} hard={hard} hardCount={hard ? questions.filter(hardOf).length : 0} />

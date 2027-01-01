@@ -1,4 +1,5 @@
 import { useEffect, useSyncExternalStore } from 'react'
+import { popupFree, popupSeen } from './popupGap.js'
 import { supabase } from './supabase.js'
 import { counted, visitorId } from './visitor.js'
 
@@ -7,6 +8,7 @@ import { counted, visitorId } from './visitor.js'
 //  - after 15 seconds or more away in a payment app or on the coffee page, or after "I've sent it": quiet for 30 days, then 5 minutes, then every 45 minutes again
 //  - back within 15 seconds: too short to pay, so nothing changes; a click on the card itself then counts as closing it
 //  - right after a test scored above 45%
+//  - never within 20 minutes of any other pop-up (popupGap.js)
 //  - never while a timed test or a timed practice round is running, nor in the minute after it (useQuiet)
 export const COFFEE_URL = 'https://buymeacoffee.com/srujithredp'
 const MIN = 60 * 1000
@@ -50,7 +52,11 @@ const set = (next) => { state = { ...state, ...next }; listeners.forEach((fn) =>
 export const useSupport = () => useSyncExternalStore((fn) => { listeners.add(fn); return () => listeners.delete(fn) }, () => state)
 export const isQuiet = () => state.quiet > 0
 
-export const showSupport = (score = null) => set({ due: { score } })
+export function showSupport(score = null) {
+  if (!popupFree()) return
+  popupSeen()
+  set({ due: { score } })
+}
 export const dropSupport = () => set({ due: null })
 /** A way to pay was used on the support page: being away for 15 seconds or more then counts like a visit to the coffee page. */
 export const payStarted = () => write(TRIP_KEY, 1)
@@ -58,7 +64,7 @@ export const payStarted = () => write(TRIP_KEY, 1)
 export function paid() { write(CLICK_KEY, Date.now() + CLICK_QUIET_MS); setTimeLeft(FIRST_MS); dropSupport() }
 /** A link to the support page, from the card, the bars or the footer. */
 export function supportOpened(event) { countClick(event?.currentTarget); if (state.due) closeSupport() }
-export function closeSupport() { setTimeLeft(EVERY_MS); dropSupport() }
+export function closeSupport() { popupSeen(); setTimeLeft(EVERY_MS); dropSupport() }
 // A click alone does not prove anything: how long the person is away decides (see below).
 export const coffeeClicked = payStarted
 

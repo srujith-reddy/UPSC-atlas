@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { useAccount } from './AccountContext.jsx'
 import { localActivity } from './progress.js'
@@ -6,7 +6,8 @@ import { supabase } from './supabase.js'
 import SignupCard from './SignupCard.jsx'
 import { loadAuthOptions } from './authOptions.js'
 import { askedGuest, spendGuest } from './guestTime.js'
-import { isQuiet, setTimeLeft, timeLeft, useQuiet, useSupport } from './support.js'
+import { popupFree, popupSeen } from './popupGap.js'
+import { isQuiet, useQuiet, useSupport } from './support.js'
 
 // Guests keep everything in this browser only. Once a guest has done 10 of anything (PYQs answered, Active Recall
 // questions seen, Practice / game questions answered), ask them to create a free account so it is not lost.
@@ -38,18 +39,11 @@ export default function SignupNudge() {
   const [due, setDue] = useState(null) // the counts when it became due
   const [late, setLate] = useState(false) // 5 minutes are over
   const [ready, setReady] = useState(false) // the Google button is known, so nothing moves once the card is up
-  const closed = useRef(0) // when it was last closed: the two reasons never follow each other at once
   const guest = !!supabase && !user && !loading
   const calm = !quietPath(pathname)
   const wanted = guest && calm && !!(due || late)
   const open = wanted && ready
   useQuiet(open) // the coffee and review cards wait
-  // the support card is up, or was closed in the last 2 minutes: not right behind it
-  const behind = useRef(false)
-  useEffect(() => {
-    if (chai) behind.current = true
-    else if (behind.current) { behind.current = false; closed.current = Date.now() }
-  }, [chai])
 
   useEffect(() => {
     if (!wanted || ready) return
@@ -65,7 +59,8 @@ export default function SignupNudge() {
       const now = Date.now(), spent = Math.min(now - last, 5000) // a sleeping laptop does not count
       last = now
       if (document.visibilityState !== 'visible' || !spendGuest(spent, pathname)) return
-      if (chai || due || late || !calm || now - closed.current < 2 * 60_000 || isQuiet() || document.querySelector('[role="dialog"], dialog[open]')) return
+      if (chai || due || late || !calm || !popupFree() || isQuiet() || document.querySelector('[role="dialog"], dialog[open]')) return
+      popupSeen()
       setLate(true)
     }, 1000)
     return () => clearInterval(id)
@@ -74,11 +69,12 @@ export default function SignupNudge() {
   useEffect(() => {
     if (!supabase || user || loading || due || chai) return
     const check = () => {
-      if (Date.now() - closed.current < 2 * 60_000) return
+      if (!popupFree()) return
       const c = counts()
       if (Math.max(c.pyq, c.recall, c.practice) < AFTER) return
       const hide = readHide()
       if (hide && (Date.now() < hide.until || total(c) < hide.total + AGAIN)) return
+      popupSeen()
       setDue(c)
     }
     check()
@@ -89,9 +85,8 @@ export default function SignupNudge() {
   // days: how long before it may show again (it also waits for AGAIN more answers)
   const later = (days = 2) => {
     try { localStorage.setItem(HIDE_KEY, JSON.stringify({ until: Date.now() + days * DAY, total: total(counts()) })) } catch { /* private mode */ }
-    if (late) askedGuest()
-    closed.current = Date.now()
-    setTimeLeft(Math.max(timeLeft(), 5 * 60_000)) // no coffee card right behind this one
+    askedGuest() // the 5-minute one does not come as well
+    popupSeen() // nothing right behind this one
     setDue(null); setLate(false)
   }
 

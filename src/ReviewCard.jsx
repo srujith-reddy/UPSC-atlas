@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import logo from './logo.svg'
-import { FIRST_MS, OVERALL, PARTS, finish, putOff, sendReview, spend } from './review.js'
-import { isQuiet, setTimeLeft, timeLeft, useQuiet, useSupport } from './support.js'
+import { popupFree, popupSeen } from './popupGap.js'
+import { OVERALL, PARTS, finish, putOff, sendReview, spend } from './review.js'
+import { isQuiet, useQuiet, useSupport } from './support.js'
 import './review.css'
 
 // not over a page that fills the screen, a test, a game, or the sign-in page
@@ -48,7 +49,8 @@ export default function ReviewCard() {
       const now = Date.now(), spent = Math.min(now - last, 5000) // a sleeping laptop does not count
       last = now
       if (document.visibilityState !== 'visible' || !spend(spent)) return
-      if (due || isQuiet() || BUSY.test(pathname) || document.querySelector('[role="dialog"], dialog[open]')) return
+      if (due || isQuiet() || !popupFree() || BUSY.test(pathname) || document.querySelector('[role="dialog"], dialog[open]')) return
+      popupSeen()
       setStep(0)
     }, 1000)
     return () => clearInterval(id)
@@ -56,7 +58,7 @@ export default function ReviewCard() {
 
   const close = useCallback(() => {
     if (step !== 3) putOff()
-    setTimeLeft(Math.max(timeLeft(), FIRST_MS / 3)) // no second card right behind this one
+    popupSeen() // no second card right behind this one
     setStep(null)
   }, [step])
   useEffect(() => {
