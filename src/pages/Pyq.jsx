@@ -13,10 +13,11 @@ import SubtopicSets from './PyqSets.jsx'
 import { useAccount } from '../AccountContext.jsx'
 import { guestDid } from '../visitor.js'
 import BookmarkButton from '../notes/BookmarkButton.jsx'
-import { markRight, pyqBookmarkKey, recordMistake } from '../notes/store.js'
+import { markRight, pyqBookmarkKey, recordLucky, recordMistake } from '../notes/store.js'
 import { SOLVED_YEARS } from './csatSolved/years.js'
 import HardJudge, { HardEnd, HardSwitch } from './HardJudge.jsx'
 import { hardFirst, hardOf, judged, letterOf, tally } from './hard.js'
+import { isLucky } from './Sure.jsx'
 import { HINDI_YEARS, setPyqLang, usePyqHindi } from './pyqHindi.js'
 
 const CsatSolution = lazy(() => import('./CsatSolution.jsx'))
@@ -796,8 +797,8 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
         <p className="empty"><Link to={pyqUrl(paper, filters)}>Choose filters that match questions to take a test.</Link></p>
       )}
       {takeTest && testReady && !waiting && !accountLoading && testQuestions.length > 0 && (
-        <PyqTest key={`${user?.id ?? 'guest'}:${testKey}`} onMistakes={(answers, attemptId) => {
-          for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
+        <PyqTest key={`${user?.id ?? 'guest'}:${testKey}`} onMistakes={(answers, attemptId, sure) => {
+          for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`, isLucky(sure[q.id]))
         }} paper={paper} questions={testQuestions} selectionKey={testKey} browseUrl={setId ? pyqUrl(paper, {}) : pyqUrl(paper, filters)}
           title={setId ? tags?.labels.get(setId) : [...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic)].filter(Boolean).join(', ')}
           poolSize={poolSize} onPickLength={setId ? undefined : pickLength} hard={hard}
@@ -1028,11 +1029,13 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
 
 const examLabelOf = (q) => (q.session ? `${EXAMS[q.exam]} ${q.session}` : EXAMS[q.exam])
 // a wrong answer goes to the mistakes notebook in Notes; a right answer marks an earlier mistake as fixed
-export function noteMistake(q, letter, paper, source) {
+export function noteMistake(q, letter, paper, source, lucky = false) {
   if (!q?.answer || !letter) return
   const key = pyqBookmarkKey(q.id)
-  if (letter === q.answer) markRight(key)
-  else recordMistake(key, { ...pyqBookmark(q, paper, examLabelOf(q)), yours: letter, right: q.answer }, source)
+  const item = () => ({ ...pyqBookmark(q, paper, examLabelOf(q)), yours: letter, right: q.answer })
+  if (letter !== q.answer) recordMistake(key, item(), source)
+  else if (lucky) recordLucky(key, item(), source) // right on a 50-50 or a guess
+  else markRight(key)
 }
 
 // what the Bookmarks page in Notes shows for a bookmarked question, with the link back to it

@@ -5,6 +5,7 @@ import {
   BOOKMARKS_PAGE, MISTAKES_PAGE, childrenOf, createPage, deletePage, flushNotes, getNotes, liveBookmarks, liveMistakes, movePage, pagePath,
   pagePosition, removeBookmark, removeMistake, restoreMistake, restorePages, rootPages, setBookmark, updateMistake, updatePage, useNotes,
 } from './store.js'
+import { REASONS, countReasons, reasonNames } from '../pages/WhyWrong.jsx'
 import { useNotesSyncStatus } from './sync.js'
 import { useAccount } from '../AccountContext.jsx'
 import Editor from './Editor.jsx'
@@ -448,12 +449,14 @@ const ago = (t) => {
 function MistakesView({ notes, onRemove }) {
   const [filter, setFilter] = useState('todo')
   const [kind, setKind] = useState('all')
+  const [reason, setReason] = useState('')
   const [q, setQ] = useState('')
   const all = liveMistakes(notes).sort(([, a], [, b]) => (b.n - a.n) || (b.at - a.at))
   const query = q.trim().toLowerCase()
   const keep = ([, m]) => (filter === 'all' || (filter === 'todo' ? !m.done : filter === 'done' ? m.done : m.fixed && !m.done))
-    && (kind === 'all' || m.kind === kind) && (!query || `${m.text} ${m.meta} ${m.why || ''}`.toLowerCase().includes(query))
+    && (kind === 'all' || m.kind === kind) && (!reason || m.reasons?.includes(reason)) && (!query || `${m.text} ${m.meta} ${m.why || ''}`.toLowerCase().includes(query))
   const shown = all.filter(keep)
+  const reasons = countReasons(all.map(([, m]) => m))
   const count = (f) => all.filter(([, m]) => (f === 'all' || (f === 'todo' ? !m.done : f === 'done' ? m.done : m.fixed && !m.done))).length
   return (
     <div className="nbm nmk">
@@ -467,6 +470,12 @@ function MistakesView({ notes, onRemove }) {
         <select value={kind} onChange={(e) => setKind(e.target.value)} aria-label="Source">
           <option value="all">All mistakes</option><option value="pyq">PYQs only</option><option value="recall">Active Recall only</option><option value="species">Species only</option>
         </select>
+        {reasons.length > 0 && (
+          <select value={reason} onChange={(e) => setReason(e.target.value)} aria-label="Why it was wrong">
+            <option value="">Any reason</option>
+            {reasons.map(([id, n]) => <option key={id} value={id}>{REASONS.find(([r]) => r === id)[1]} ({n})</option>)}
+          </select>
+        )}
         {all.length > 4 && <input className="nbm__search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search your mistakes…" aria-label="Search mistakes" />}
       </div>
       {!all.length ? (
@@ -495,9 +504,11 @@ function MistakeItem({ id, m, onRemove }) {
           <span className="nbm__meta">{{ pyq: 'PYQ', species: 'Species' }[m.kind] || 'Active Recall'}{m.meta ? ` · ${m.meta}` : ''}</span>
         </Link>
         <p className="nmk__facts">
-          {m.yours && <span className="nmk__bad">You chose ({m.yours.toLowerCase()})</span>}
+          {m.yours && m.yours !== m.right && <span className="nmk__bad">You chose ({m.yours.toLowerCase()})</span>}
           {m.right && <span className="nmk__good">Answer ({m.right.toLowerCase()})</span>}
-          <span className={m.n > 1 ? 'nmk__bad' : ''}>Wrong {m.n > 1 ? `${m.n} times` : 'once'}, last {ago(m.at)}</span>
+          {m.lucky && <span>Right, but you were not sure</span>}
+          {m.n > 0 && <span className={m.n > 1 ? 'nmk__bad' : ''}>Wrong {m.n > 1 ? `${m.n} times` : 'once'}, last {ago(m.at)}</span>}
+          {reasonNames(m).map((name) => <span key={name} className="nmk__reason">{name}</span>)}
           {m.fixed && <span className="nmk__good">Got it right {ago(m.fixed)}</span>}
           {!m.done && <span>{dueOf(m) <= dayNo() ? 'To revise now' : `Comes back ${dayWord(dueOf(m))}`}</span>}
         </p>

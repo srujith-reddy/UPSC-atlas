@@ -294,6 +294,7 @@
 .nmk__body { flex: 1; min-width: 0; display: grid; gap: 6px; }
 .nmk__item.is-done .nbm__text { color: var(--text-3); }
 .nmk__facts { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0; font-size: 12.5px; color: var(--text-3); }
+.nmk__reason { padding: 0 8px; border: 1px solid var(--line-2); border-radius: 6px; color: var(--text-2); }
 .nmk__bad { color: #f87171; }
 .nmk__good { color: #34d399; }
 [data-theme="light"] .nmk__bad { color: #b91c1c; }

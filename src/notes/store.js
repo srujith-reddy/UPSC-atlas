@@ -166,6 +166,7 @@ export const liveBookmarks = (s = state) => Object.entries(s.bookmarks).filter((
 // ------------------------------------------------------------------ mistakes notebook
 // item (same keys as bookmarks): { kind, text, meta, to, yours?, right?, n: times got wrong, at: last time wrong,
 //   fixed?: when answered right after that, why?: the student's note, done?: marked as learnt, last?: what recorded it,
+//   reasons?: why it was wrong (pages/WhyWrong.jsx), lucky?: right, but on a 50-50 or a guess,
 //   step?, due?, rev?: when it comes back in Revise today (revise/schedule.js) }
 
 const mistakesOf = (s = state) => { const m = s.pages[MISTAKES_PAGE]; return m && !m.del ? m.items || {} : {} }
@@ -185,14 +186,26 @@ export function recordMistake(key, item, source = '') {
   items[key] = {
     ...(cur || {}), kind: item.kind, text: String(item.text || '').slice(0, 400), meta: String(item.meta || '').slice(0, 200), to: item.to || '',
     ...(item.yours ? { yours: item.yours, right: item.right } : {}),
-    n: (cur?.n || 0) + 1, at: now, fixed: undefined, done: undefined, last: source || undefined, step: 0, due: dayNo(now) + 1,
+    n: (cur?.n || 0) + 1, at: now, fixed: undefined, done: undefined, lucky: undefined, reasons: undefined, last: source || undefined, step: 0, due: dayNo(now) + 1,
   }
+  writeMistakes(trim(items))
+}
+function trim(items) {
   const keys = Object.keys(items)
   if (keys.length > MAX_MISTAKES) {
     const drop = keys.sort((a, b) => (items[b].done ? 1 : 0) - (items[a].done ? 1 : 0) || items[a].at - items[b].at).slice(0, keys.length - MAX_MISTAKES)
     for (const k of drop) delete items[k]
   }
-  writeMistakes(items)
+  return items
+}
+// right in a test, but on a 50-50 or a guess: it comes back tomorrow like a mistake, and is not counted as one (n stays)
+export function recordLucky(key, item, source = '') {
+  const cur = mistakesOf()[key]
+  if (cur && (cur.last === source || (cur.at > 0 && !cur.done && cur.step === 0 && cur.due === dayNo() + 1))) return
+  writeMistakes(trim({ ...mistakesOf(), [key]: {
+    ...(cur || {}), kind: item.kind, text: String(item.text || '').slice(0, 400), meta: String(item.meta || '').slice(0, 200), to: item.to || '',
+    yours: item.yours, right: item.right, n: cur?.n || 0, at: cur?.n ? cur.at : Date.now(), fixed: undefined, done: undefined, lucky: true, last: source || undefined, step: 0, due: dayNo() + 1,
+  } }))
 }
 // answered right later: the notebook shows it as fixed (it stays until the student removes it)
 export function markRight(key) {
@@ -208,7 +221,7 @@ export function reviseMistake(key, ok, letter) {
   if (!cur) return
   const now = Date.now()
   writeMistakes({ ...mistakesOf(), [key]: ok ? { ...cur, ...afterRight(cur), fixed: now }
-    : { ...cur, ...afterWrong(), n: cur.n + 1, at: now, fixed: undefined, last: `r:${now}`, ...(letter ? { yours: letter } : {}) } })
+    : { ...cur, ...afterWrong(), n: cur.n + 1, at: now, fixed: undefined, lucky: undefined, last: `r:${now}`, ...(letter ? { yours: letter } : {}) } })
 }
 // its question is no longer on the site: kept in the notebook, not asked again
 export const dismissMistake = (key) => updateMistake(key, { done: Date.now() })

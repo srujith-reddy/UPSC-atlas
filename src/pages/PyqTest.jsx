@@ -5,6 +5,8 @@ import { Link, useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
 import { useAccount } from '../AccountContext.jsx'
 import { hardOf, letterOf, tally } from './hard.js'
+import { SurePicker } from './Sure.jsx'
+import { WhyWrong } from './WhyWrong.jsx'
 import { popupSeen } from '../popupGap.js'
 import { useQuiet } from '../support.js'
 import { recordTestAnswers } from '../planner/store.js'
@@ -60,6 +62,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const [now, setNow] = useState(Date.now)
   const [review, setReview] = useState(false)
   const [confirming, setConfirming] = useState(false)
+  const [leaving, setLeaving] = useState(false) // the end of the review
   const [sheet, setSheet] = useState(false)   // the question grid on a phone
   const questionTop = useRef(null)
   const started = attempt.deadline !== null
@@ -125,7 +128,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     if (answeredNow > 0 && countGuestAttempt(paper, attempt.id, answeredNow, right) >= GUEST_TEST_LIMIT) { popupSeen(); setLimitPopup(true) }
   }, [finished, guest, loading, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
   // wrong answers go to the mistakes notebook in Notes (once per attempt, even if this page is reopened)
-  useEffect(() => { if (finished) onMistakes?.(attempt.answers, attempt.id) }, [finished, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (finished) onMistakes?.(attempt.answers, attempt.id, attempt.sure ?? {}) }, [finished, attempt.id]) // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!finished || !accountId) return
     let active = true
@@ -171,13 +174,15 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     const bar = parseFloat(getComputedStyle(el ?? document.body).scrollMarginTop) || 72
     if (el && el.getBoundingClientRect().top < bar) el.scrollIntoView({ block: 'start' })
   }, [index])
-  const choose = (id, letter) => setAttempt((current) => (live(current) ? { ...current, answers: { ...current.answers, [id]: letter } } : current))
+  const choose = (id, letter) => setAttempt((current) => (live(current) ? { ...current, answers: { ...current.answers, [id]: letter },
+    earlier: { ...current.earlier, [id]: `${current.earlier?.[id] ?? ''}${current.answers[id] ?? ''}` } } : current)) // earlier: what was chosen before
   const clear = (id) => setAttempt((current) => {
     if (!live(current) || !(current.answers[id] || current.picks?.[id])) return current
-    const answers = { ...current.answers }, picks = { ...current.picks }
+    const answers = { ...current.answers }, picks = { ...current.picks }, sure = { ...current.sure }
     delete answers[id]
     delete picks[id]
-    return { ...current, answers, picks }
+    delete sure[id]
+    return { ...current, answers, picks, sure }
   })
   // hard mode: what is marked for each statement; the question counts as answered once all are marked
   const pickStatement = (q, picks) => setAttempt((current) => {
@@ -187,6 +192,8 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     else delete answers[q.id]
     return { ...current, answers, picks: { ...current.picks, [q.id]: picks } }
   })
+  // how sure they are of this answer (Sure.jsx); optional
+  const pickSure = (id, level) => setAttempt((current) => (live(current) ? { ...current, sure: { ...current.sure, [id]: level } } : current))
   const toggleMark = (id) => setAttempt((current) => (live(current) ? { ...current, marked: { ...current.marked, [id]: !current.marked?.[id] } } : current))
 
   // keyboard: A–D or 1–4 to answer, ← → to move, M to mark for review
@@ -235,7 +242,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
         {saveError && <p role="alert">Test history could not be saved. {saveError}{' '}
           <button className="link" onClick={() => setSaveRetry((value) => value + 1)}>Retry save</button>
         </p>}
-        <PyqTestResults paper={paper} questions={questions} answers={attempt.answers} elapsed={elapsed} endedAt={endedAt}
+        <PyqTestResults paper={paper} questions={questions} answers={attempt.answers} attemptId={attempt.id} sure={attempt.sure ?? {}} elapsed={elapsed} endedAt={endedAt}
           statements={hard ? questions.filter((q) => hardOf(q) && attempt.answers[q.id]).map((q) => tally(hardOf(q), attempt.picks?.[q.id])).reduce(([a, b], [c, d]) => [a + c, b + d], [0, 0]) : null}
           submitted={attempt.submitted} browseUrl={browseUrl} onReview={(i = 0) => { move(i); setReview(true); window.scrollTo(0, 0) }} onRetake={retake} />
       </>
@@ -246,6 +253,8 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const timeClass = `pyq-test__timer${low ? ' is-low' : ''}${!finished && remaining <= 60 ? ' is-last' : ''}`
   const isMarked = Boolean(attempt.marked?.[question.id])
   const isLast = index >= total - 1
+  const isWrong = (q) => Boolean(q.answer && attempt.answers[q.id] && attempt.answers[q.id] !== q.answer)
+  const wrongAfter = finished ? questions.map((q, i) => (i > index && isWrong(q) ? i : -1)).filter((i) => i >= 0) : []
   const unanswered = total - answered
   const firstOpen = questions.findIndex(({ id }) => !attempt.answers[id])
 
@@ -257,6 +266,8 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
           onStay={() => setConfirming(false)} onSubmit={submit}
           onGoOpen={firstOpen >= 0 ? () => { setConfirming(false); move(firstOpen) } : null} />
       )}
+
+      {leaving && <EndReviewDialog browseUrl={browseUrl} onStay={() => setLeaving(false)} onResults={() => { setLeaving(false); setReview(false); window.scrollTo(0, 0) }} />}
 
       {/* a phone: one slim bar that stays on screen while scrolling */}
       <div className="pyq-test__bar" role="group" aria-label="Test status">
@@ -296,6 +307,11 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
 
       <section className="pyq-test__question" aria-label="Test question" ref={questionTop}>
         {renderQuestion(question, attempt.answers[question.id], choose, finished, hard && hardOf(question) ? { picks: attempt.picks?.[question.id], onPick: pickStatement } : undefined)}
+        {finished && isWrong(question) && (
+          <WhyWrong key={question.id} q={question} hard={Boolean(hard && hardOf(question))} hadRight={Boolean(attempt.earlier?.[question.id]?.includes(question.answer))}
+            left={wrongAfter.length} onNext={() => move(wrongAfter[0])} />
+        )}
+        {!finished && !question.unscored && <SurePicker value={attempt.sure?.[question.id]} onPick={(level) => pickSure(question.id, level)} />}
         {!finished && (
           <div className="pyq-test__tools">
             <button type="button" className={`pyq-test__tool${isMarked ? ' is-on' : ''}`} aria-pressed={isMarked} onClick={() => toggleMark(question.id)}>
@@ -309,8 +325,10 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
           <span aria-label={`Question ${index + 1} of ${total}`}>{index + 1} / {total}</span>
           {isLast && !finished ? (
             <button className="btn btn--primary" onClick={() => setConfirming(true)}>Finish{unanswered ? ` (${unanswered} left)` : ''}</button>
+          ) : isLast ? (
+            <button className="btn btn--primary" onClick={() => setLeaving(true)}>Finish review</button>
           ) : (
-            <button className="btn btn--primary" disabled={isLast} onClick={() => move(index + 1)}>Next</button>
+            <button className="btn btn--primary" onClick={() => move(index + 1)}>Next</button>
           )}
         </div>
       </section>
@@ -370,6 +388,7 @@ function StartScreen({ paper, title, total, duration, poolSize, onPickLength, on
         <li><b>Timer</b> starts when you press Start: {durationText(duration)} in all, about {durationText(perQ)} a question, the real exam’s pace.</li>
         <li><b>Marking</b> like UPSC: +{marks} for a right answer, −{Math.round((marks / 3) * 100) / 100} for a wrong one, 0 if you leave it.</li>
         <li><b>Move freely</b>: skip, come back, <em>mark for review</em> and clear an answer at any time. Nothing is scored until you submit.</li>
+        <li><b>How sure?</b> Mark each answer as Sure, Almost sure, 50-50 or Guess if you like. The result shows what each one earned you.</li>
         <li><b>Safe</b>: a reload or a dropped connection keeps your answers and the clock.</li>
       </ul>
       <p className="test-start__keys">On a keyboard: {!hard && <><kbd>A</kbd>–<kbd>D</kbd> to answer, </>}<kbd>←</kbd> <kbd>→</kbd> to move, <kbd>M</kbd> to mark.</p>
@@ -468,6 +487,28 @@ function QuestionPalette({ questions, answers, marked = {}, current, finished, o
         )}
       </ul>
     </nav>
+  )
+}
+
+// After the last question of the review
+function EndReviewDialog({ browseUrl, onStay, onResults }) {
+  const dialog = useRef(null)
+  useEffect(() => {
+    const element = dialog.current
+    element.showModal()
+    return () => element.close()
+  }, [])
+  return (
+    <dialog ref={dialog} className="pyq-test__leave" aria-labelledby="end-review-title" aria-describedby="end-review-text"
+      onCancel={(event) => { event.preventDefault(); onStay() }}>
+      <h2 id="end-review-title">You have reached the end</h2>
+      <p id="end-review-text">You will leave the review. You can open it again from your report card.</p>
+      <div className="pyq-test__leave-actions">
+        <button type="button" className="btn btn--primary" autoFocus onClick={onResults}>Go to report card</button>
+        <Link className="btn" to={browseUrl}>More questions</Link>
+        <button type="button" className="btn" onClick={onStay}>Stay here</button>
+      </div>
+    </dialog>
   )
 }
 

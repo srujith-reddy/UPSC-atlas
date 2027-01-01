@@ -2,6 +2,8 @@ import { explanationFile } from '../pyqExplanations.js'
 import { useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useGoodScore } from '../support.js'
+import { SureCard } from './Sure.jsx'
+import { WhyCard } from './WhyWrong.jsx'
 
 const MARKS_PER_QUESTION = { gs: 2, csat: 2.5 }
 const AREA_THRESHOLD = 70
@@ -9,7 +11,7 @@ const AREA_THRESHOLD = 70
 const clock = (t) => { const s = Math.max(0, Math.round(t)); return s >= 3600 ? `${Math.floor(s / 3600)}h ${Math.floor((s % 3600) / 60)}m` : `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, '0')}s` }
 const fmt = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2))
 
-export default function PyqTestResults({ paper, questions, answers, elapsed, endedAt, submitted, browseUrl, onReview, onRetake, statements }) {
+export default function PyqTestResults({ paper, questions, answers, elapsed, endedAt, submitted, browseUrl, onReview, onRetake, statements, attemptId, sure }) {
   const { state } = useLocation()
   const navigate = useNavigate()
   const backUrl = state?.fromPyqFilters
@@ -119,6 +121,9 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, end
           </dl>
         </div>
       </div>
+
+      <SureCard paper={paper} attemptId={attemptId} questions={questions} answers={answers} sure={sure} marks={marks} onReview={onReview} />
+      <WhyCard questions={questions} answers={answers} onReview={onReview} />
 
       <section className="rc__card" aria-labelledby="rc-map">
         <div className="rc__card-head">
