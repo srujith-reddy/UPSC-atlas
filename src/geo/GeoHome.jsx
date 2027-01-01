@@ -5,8 +5,8 @@ import './home.css'
 // a card: [address, title, text, steps, the joke at the end of the card]
 const GROUPS = [
   { title: 'The Earth', lead: 'Start here: where we are, how we measure it and what is inside.', cards: [
-    ['earth-and-sun', 'The Earth and the Sun', 'Start here. See the planets, why the Earth leans, how it spins and goes round the Sun, and why seasons come.', 11, 'The Earth leans 23½° and still gets more done than my timetable. 😴'],
-    ['latitude-longitude', 'Latitude, longitude and time', 'Cut the Earth open, see what the angles mean, then work out time zones, the date line and the seasons.', 20, 'IST is five and a half hours ahead of Greenwich. Indian Stretchable Time is ahead of nobody. ⏰'],
+    ['earth-and-sun', 'The Earth and the Sun', 'Start here. See the planets, why the Earth leans, how it spins and goes round the Sun, and why seasons come.', 11, 'The Earth is closest to the Sun in January. I am closest to my books in May. ☀️'],
+    ['latitude-longitude', 'Latitude, longitude and time', 'Cut the Earth open, see what the angles mean, then work out time zones, the date line and the seasons.', 20, 'The Earth turns 15° in an hour. In the same hour, I turned one page. 📖'],
     ['inside-the-earth', 'Inside the Earth', 'Cut the Earth open and meet its layers. Then feel an earthquake, and see how its waves found the liquid core.', 17, 'The deepest hole ever drilled is about 12 km. Still deeper than my revision. 🕳️'],
     ['plates', 'Moving continents and plates', 'See the continents drift, stand in Kenya as the ground splits, and watch how mountains, volcanoes, islands and oceans are made.', 28, 'Plates move a few centimetres a year. So does my syllabus. 🐢'],
   ] },
