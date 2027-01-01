@@ -29,7 +29,7 @@ export function pile(items, day = dayNo()) {
 
 const isCsat = (m) => /CSAT/.test(m.meta)
 /** About how long these take, in minutes. */
-export const minutes = (items) => Math.max(1, Math.round(items.reduce((n, [, m]) => n + (m.kind === 'recall' ? 0.3 : isCsat(m) ? 1.8 : 0.9), 0)))
+export const minutes = (items) => Math.max(1, Math.round(items.reduce((n, [, m]) => n + (m.kind === 'recall' || m.kind === 'species' ? 0.3 : isCsat(m) ? 1.8 : 0.9), 0)))
 
 /** "tomorrow", "on Sunday", "on 14 Jan" */
 export function dayWord(d, day = dayNo()) {

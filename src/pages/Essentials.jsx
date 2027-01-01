@@ -93,6 +93,14 @@ export default function Essentials() {
             <span className="pill pill--live">Open</span>
           </div>
         </Link>
+        <Link to="/essentials/species" className="atlas-card">
+          <div className="atlas-card__art" style={{ background: "url('/species/golden-langur.webp') center 30% / cover no-repeat" }} aria-hidden />
+          <div className="atlas-card__body">
+            <h2>Species Atlas</h2>
+            <p>The animals and plants that matter for Prelims, in photos: where each one lives, its IUCN status and its Wildlife Act schedule. With look-alikes side by side and a photo quiz.</p>
+            <span className="pill pill--live">Open</span>
+          </div>
+        </Link>
         <Link to="/essentials/look-alikes" className="atlas-card atlas-card--lookalikes">
           <div className="atlas-card__art" aria-hidden />
           <div className="atlas-card__body">

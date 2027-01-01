@@ -28,7 +28,7 @@ export const SECTIONS = [
   [/^\/essentials\/maps/, 'maps', 'India and World maps'], [/^\/essentials\/(timeline|modern-history)/, 'timelines', 'History timelines'],
   [/^\/essentials\/environment/, 'environment', 'Environment conventions'], [/^\/essentials\/defence/, 'defence', 'Defence technology'],
   [/^\/essentials\/economy/, 'economy', 'Economy'], [/^\/essentials\/museum/, 'museum', 'Art & Culture museum'],
-  [/^\/essentials\/polity/, 'polity', 'Polity: how it works'], [/^\/essentials\/look-alikes/, 'look-alikes', 'Look-alikes'],
+  [/^\/essentials\/polity/, 'polity', 'Polity: how it works'], [/^\/essentials\/look-alikes/, 'look-alikes', 'Look-alikes'], [/^\/essentials\/species/, 'species', 'Species Atlas'],
   [/^\/geography/, 'geography', 'Geography in 3D'], [/^\/notes/, 'notes', 'Notes'], [/^\/groups/, 'groups', 'Study groups'],
   [/^\/account/, 'account', 'My progress and sign-in'], [/^\/about/, 'about', 'About'], [/^\/privacy/, 'privacy', 'Privacy'], [/^\/support/, 'support', 'Support page'],
 ]

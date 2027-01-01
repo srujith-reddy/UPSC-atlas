@@ -33,6 +33,7 @@ const PAGES = [
   [/^\/geography$/, 'GeoHome', () => import('./geo/GeoHome.jsx')],
   [/^\/geography\//, 'GeoWorld', () => import('./geo/WorldPage.jsx')],
   [/^\/essentials\/polity/, 'PolityPage', () => import('./polity/PolityPage.jsx')],
+  [/^\/essentials\/species/, 'SpeciesPage', () => import('./species/SpeciesPage.jsx')],
   [/^\/essentials\/look-alikes/, 'LookalikesPage', () => import('./lookalikes/LookalikesPage.jsx')],
   [/^\/essentials\/defence/, 'DefencePage', () => import('./defence/DefencePage.jsx')],
   [/^\/notes/, 'NotesPage', () => import('./notes/NotesPage.jsx')],

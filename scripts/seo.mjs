@@ -46,6 +46,7 @@ const PAGES = [
   ['/essentials/museum', 'Walk through 19 halls of Indian art and culture in 3D: Harappan art, stupas, Buddhism, Jainism, temples, murals, bronzes, miniatures, music and dance, with labels on the photos and past UPSC questions.', 0.9],
   ['/essentials/economy', 'Economy for UPSC Prelims, step by step: what happens when the repo rate, CRR, oil price, rupee or US rates change, with the reason for each step and PYQs.', 0.9],
   ['/essentials/polity', 'Polity for UPSC Prelims, step by step: how a Bill, an amendment, an election, a removal or an emergency works, with Articles, majorities, real cases and PYQs.', 0.9],
+  ['/essentials/species', 'Species Atlas for UPSC Prelims with photos: IUCN status, Wildlife Act schedule, CITES Appendix, where each one lives in India, look-alikes, species in the news and a photo quiz.', 0.9],
   ['/essentials/look-alikes', 'Terms that UPSC Prelims swaps, compared in pictures: bills, writs, FDI and FPI, LPG and LNG, temple styles, hydrogen colours. With PYQs and a quick game.', 0.9],
   ['/geography', 'Geography for UPSC Prelims in 3D, step by step in simple English: the Earth and the Sun, latitude and longitude, inside the Earth, plates, minerals, rocks, volcanoes and magma bodies, with NCERT points and PYQs. Free.', 0.9],
   ['/geography/earth-and-sun', 'The Earth and the Sun in 3D for UPSC: the solar system, the 23½° tilt, rotation, revolution and why seasons come, step by step in simple English.', 0.9],

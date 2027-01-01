@@ -465,7 +465,7 @@ function MistakesView({ notes, onRemove }) {
           {MISTAKE_FILTERS.map(([f, l]) => <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}>{l} <span>{count(f)}</span></button>)}
         </div>
         <select value={kind} onChange={(e) => setKind(e.target.value)} aria-label="Source">
-          <option value="all">PYQs and Active Recall</option><option value="pyq">PYQs only</option><option value="recall">Active Recall only</option>
+          <option value="all">All mistakes</option><option value="pyq">PYQs only</option><option value="recall">Active Recall only</option><option value="species">Species only</option>
         </select>
         {all.length > 4 && <input className="nbm__search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search your mistakes…" aria-label="Search mistakes" />}
       </div>
@@ -492,7 +492,7 @@ function MistakeItem({ id, m, onRemove }) {
       <div className="nmk__body">
         <Link className="nbm__open" to={m.to || '/prelims'}>
           <span className="nbm__text">{m.text}</span>
-          <span className="nbm__meta">{m.kind === 'pyq' ? 'PYQ' : 'Active Recall'}{m.meta ? ` · ${m.meta}` : ''}</span>
+          <span className="nbm__meta">{{ pyq: 'PYQ', species: 'Species' }[m.kind] || 'Active Recall'}{m.meta ? ` · ${m.meta}` : ''}</span>
         </Link>
         <p className="nmk__facts">
           {m.yours && <span className="nmk__bad">You chose ({m.yours.toLowerCase()})</span>}

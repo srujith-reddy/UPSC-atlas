@@ -18,7 +18,7 @@ const GROUPS = [
   { title: 'Understand', icon: 'globe', links: [
     ['India map', '/essentials/maps/india'], ['World map', '/essentials/maps/world'], ['Ancient and medieval timeline', '/essentials/timeline'], ['Modern India timeline', '/essentials/modern-history'],
     ['Polity: how it works', '/essentials/polity'], ['Economy: what leads to what', '/essentials/economy'], ['Environment conventions', '/essentials/environment'],
-    ['Defence technology', '/essentials/defence'], ['Look-alikes', '/essentials/look-alikes'],
+    ['Defence technology', '/essentials/defence'], ['Look-alikes', '/essentials/look-alikes'], ['Species Atlas', '/essentials/species'],
   ] },
   { title: 'Stay on track', icon: 'book', links: [
     ['Syllabus tracker and planner', '/prelims/planner'], ['PYQ trend analysis', '/prelims/analysis'], ['Notes and mistakes', '/notes'], ['Study groups', '/groups'],
@@ -28,8 +28,6 @@ const GROUPS = [
 const NEXT = [
   { title: 'Places in news', text: 'The places making headlines, each one on the map, with the rivers, borders and seas around it and the facts worth remembering.',
     icon: <><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.4" /></> },
-  { title: 'Species', text: 'The animals and plants that matter for the exam: how to recognise them, where they live, how threatened they are and how they are protected.',
-    icon: <><path d="M5 19C4 10 9 4.5 20 4c.4 10.5-5 15.5-12.5 14.5" /><path d="M4 21c2.5-5.5 6-9 11-11.5" /></> },
 ]
 
 export default function About() {

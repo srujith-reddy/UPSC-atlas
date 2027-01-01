@@ -110,7 +110,7 @@ function Round({ items, found, onEnd }) {
       <ol className="rvs-marks" aria-label={`Question ${at + 1} of ${items.length}`}>
         {items.map(([k], i) => <li key={k} className={`${i < marks.length ? (marks[i] ? 'is-right' : 'is-wrong') : ''}${i === at ? ' is-at' : ''}`} />)}
       </ol>
-      {it.type === 'pyq' ? <Pyq key={key} it={it} done={done} onAnswer={answer} onNext={next} /> : <Recall key={key} card={it.card} done={done} onAnswer={answer} onNext={next} />}
+      {it.type === 'pyq' ? <Pyq key={key} it={it} done={done} onAnswer={answer} onNext={next} /> : <Recall key={key} card={it.card} tag={it.tag} done={done} onAnswer={answer} onNext={next} />}
       {done && <Foot id={key} ok={marks[at]} last={at === items.length - 1} onNext={next} />}
     </Shell>
   )
@@ -124,11 +124,11 @@ function Pyq({ it, done, onAnswer, onNext }) {
 }
 
 const Figure = ({ figure: { src, alt, width, height } }) => <img className="rvs-fig" src={src} alt={alt} width={width} height={height} />
-function Recall({ card, done, onAnswer }) {
+function Recall({ card, tag = 'Active Recall', done, onAnswer }) {
   const [open, setOpen] = useState(false)
   return (
     <article className="qcard qcard--big">
-      <header className="qcard__head"><span className="tag tag--subject">Active Recall</span></header>
+      <header className="qcard__head"><span className="tag tag--subject">{tag}</span></header>
       <div className="qcard__stem"><p>{card.question}</p>{card.figure && <Figure figure={card.figure} />}</div>
       {!open ? <button type="button" className="btn btn--primary" onClick={() => setOpen(true)}>Show the answer</button> : (
         <>

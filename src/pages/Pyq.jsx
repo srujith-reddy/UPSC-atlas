@@ -480,10 +480,11 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     const scored = filteredQuestions.filter((q) => !q.unscored)
     return randomSeed ? seededSample(scored, randomSize, randomSeed) : scored
   }, [setId, setIds, all, filteredQuestions, randomSeed, randomSize])
+  const randomCount = testQuestions.length || randomSize // fewer when the filters match fewer
   const poolSize = useMemo(() => (setId ? 0 : filteredQuestions.filter((q) => !q.unscored).length), [setId, filteredQuestions])
   const testKey = setId ? `${testUrl}&set=${encodeURIComponent(setId)}&n=${setNo}` : randomSeed ? `${testUrl}&random=${randomSize}&seed=${randomSeed}` : testUrl
   // the start screen's length buttons: a random set of that size from the same filters
-  const pickLength = (n) => navigate(`${testUrl}&random=${n}&seed=${Math.random().toString(36).slice(2, 8)}`, { replace: true, state: { ...state, startTest: true } })
+  const pickLength = (n) => navigate(`${testUrl}&random=${n}&seed=${Math.random().toString(36).slice(2, 8)}`, { replace: true, state, preventScrollReset: true })
   const setCount = setId ? paperSets?.[setId]?.sets.length ?? 0 : 0
   const startRandom = () => navigate(`${testUrl}&random=${RANDOM_SIZE}&seed=${Math.random().toString(36).slice(2, 8)}`, { state: fromFilters })
   const questionCount = filteredQuestions.length
@@ -540,7 +541,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               navigate(-1)
             }}>Previous year questions</Link>
           </p>
-          <div className="pyq__title-row"><h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${randomSize}` : takeTest ? 'Timed test' : 'Questions'}</h1>{langHere && <LangButton hi={hi} paper={paper} />}</div>
+          <div className="pyq__title-row"><h1 className="display">{setId ? 'Sub-topic set' : randomSeed ? `Random ${randomCount}` : takeTest ? 'Timed test' : 'Questions'}</h1>{langHere && <LangButton hi={hi} paper={paper} />}</div>
           {setId ? (
             <p className="lede">{[
               PAPERS.find((item) => item.id === paper).label,
@@ -548,7 +549,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               selectedExams.length > 1 ? `${selectedExams.length} exams mixed` : EXAMS[selectedExams[0]],
             ].filter(Boolean).join(' · ')}</p>
           ) : <p className="lede">{[
-            randomSeed && `${randomSize} random questions`,
+            randomSeed && `${randomCount} random question${randomCount === 1 ? '' : 's'}`,
             PAPERS.find((item) => item.id === paper).label,
             ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(activeSection), tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs',
           ].filter(Boolean).join(' · ')}</p>}
@@ -767,7 +768,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
         }} paper={paper} questions={testQuestions} selectionKey={testKey} browseUrl={setId ? pyqUrl(paper, {}) : pyqUrl(paper, filters)}
           title={setId ? tags?.labels.get(setId) : [...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic)].filter(Boolean).join(', ')}
-          poolSize={poolSize} onPickLength={setId ? undefined : pickLength} autoStart={Boolean(state?.startTest)}
+          poolSize={poolSize} onPickLength={setId ? undefined : pickLength}
           renderQuestion={(question, chosen, choose, finished) => (
             <QuestionCard hindi={hindi} paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
               onAnswer={choose} big testMode={finished ? 'review' : 'active'} />

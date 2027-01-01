@@ -7,9 +7,10 @@ const paperOf = (m) => (/CSAT/.test(m.meta) ? 'csat' : 'gs')
 const examOf = (m) => new URLSearchParams(m.to.split('?')[1] || '').get('source') || 'cse'
 
 export async function loadQuestions(items) {
-  const found = {}, pyqs = {}, cards = {}
+  const found = {}, pyqs = {}, cards = {}, species = []
   for (const [key, m] of items) {
-    if (m.kind === 'recall') (cards[key.slice(7).split('/')[0]] ||= []).push(key)
+    if (m.kind === 'species') species.push(key)
+    else if (m.kind === 'recall') (cards[key.slice(7).split('/')[0]] ||= []).push(key)
     else (pyqs[`${examOf(m)}|${paperOf(m)}`] ||= []).push(key)
   }
   const pick = (keys, questions, paper, passages, exam) => {
@@ -35,6 +36,12 @@ export async function loadQuestions(items) {
         const [, chapter, section, id] = key.slice(7).split('/')
         const card = chapters.find((c) => c.id === chapter)?.sections.find((s) => s.id === section)?.cards.find((c) => c.id === id)
         if (card) found[key] = { type: 'recall', card }
+      }
+    }),
+    species.length && import('../species/data.js').then(({ SPECIES }) => {
+      for (const key of species) {
+        const s = SPECIES.find((x) => `species:${x.id}` === key)
+        if (s) found[key] = { type: 'recall', tag: 'Species', card: { question: 'Which species is this, and where does it live?', figure: { src: `/species/${s.id}.webp`, alt: 'The species to name' }, answer: `${s.name}. ${s.where}. ${s.facts[0]}` } }
       }
     }),
   ])

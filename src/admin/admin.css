@@ -212,3 +212,4 @@
   .ad-filters label { flex: 1 1 40%; } .ad-filters select { width: 100%; min-width: 0; }
   .ad-find { width: 100%; }
 }
+.ad-mocks .ad-photo { width: 120px; height: 90px; border-radius: 10px; object-fit: cover; }

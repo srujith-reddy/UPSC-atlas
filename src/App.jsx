@@ -32,7 +32,7 @@ import { Page } from './pageLoaders.js'
 import { recordPage } from './recents.js'
 
 const {
-  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, RevisePage, OpenMocksPage, MainsPage,
+  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, RevisePage, SpeciesPage, OpenMocksPage, MainsPage,
   MapPractice, MapsPage, TerrainPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About, Privacy, SupportPage,
 } = Page
 
@@ -273,6 +273,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/essentials/polity" element={<PolityPage />} />
           <Route path="/prelims/open-mocks" element={<OpenMocksPage />} />
           <Route path="/essentials/look-alikes" element={<LookalikesPage />} />
+          <Route path="/essentials/species" element={<SpeciesPage />} />
           <Route path="*" element={<Home />} />
         </Routes>
         </GuestWall>

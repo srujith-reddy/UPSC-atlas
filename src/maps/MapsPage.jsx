@@ -25,6 +25,18 @@ function mapPadding(map, desktop, sheetFraction = 0) {
   return { top: 24, right: 54, bottom: 24 + Math.round(map.getContainer().clientHeight * sheetFraction), left: 24 }
 }
 
+// Small areas (under about 3 km): zooms in until the whole shape fills part of the map. Returns false, and leaves the map
+// alone, when the area is larger or already big enough to see.
+const SMALL = 0.03
+function showSmall(map, [x0, y0, x1, y1], left) {
+  if (x1 - x0 > SMALL || y1 - y0 > SMALL) return false
+  const a = map.project([x0, y1]), b = map.project([x1, y0]), { clientWidth: w, clientHeight: h } = map.getContainer()
+  const big = Math.max(b.x - a.x, b.y - a.y) >= 70
+  if (big && a.x > 0 && a.y > 0 && b.x < w && b.y < h) return true
+  map.fitBounds([[x0, y0], [x1, y1]], { padding: mapPadding(map, { top: 80, bottom: 80, left, right: 400 }, 0.36), maxZoom: 14.3, duration: 1100 })
+  return true
+}
+
 function bboxOf(geom) {
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity
   const walk = (c) => {
@@ -270,7 +282,7 @@ export default function MapsPage() {
         center: region === 'world' && isMobileMap() ? [0, 15] : v.center,
         zoom: region === 'world' && isMobileMap() ? v.minZoom : v.zoom,
         minZoom: v.minZoom,
-        maxZoom: 13,
+        maxZoom: 15.5, // close enough to see the shape of the smallest park
         attributionControl: false,
         renderWorldCopies: region === 'world',
         dragRotate: false,
@@ -369,6 +381,9 @@ export default function MapsPage() {
       const f = [...feats].sort((a, b) => rank(a) - rank(b) || area(a) - area(b))[0]
       const layer = items.find((it) => f.layer.id.startsWith(it.id + '-'))?.id
       openInfo({ layer, props: f.properties })
+      // a place a few km across is only a speck from far away: go in until its shape can be seen
+      const shape = data[layer]?.poly?.features.find((x) => (f.properties.id ? x.properties.id === f.properties.id : x.properties.name === f.properties.name))
+      if (shape) showSmall(map, bboxOf(shape.geometry), 60)
     }
     const onMove = (e) => {
       if (tapRef.current) { map.getCanvas().style.cursor = 'crosshair'; return }
@@ -754,6 +769,7 @@ export default function MapsPage() {
     if (!map) return
     const [x0, y0, x1, y1] = r.bbox
     const padding = mapPadding(map, { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: 400 }, 0.36)  // the place card opens on the right
+    if (r.area && showSmall(map, r.bbox, padding.left)) return
     if (x1 - x0 < 0.02 && y1 - y0 < 0.02) {
       const offset = isMobileMap() ? [(padding.left - padding.right) / 2, (padding.top - padding.bottom) / 2] : [0, 0]
       map.flyTo({ center: [x0, y0], zoom: Math.max(map.getZoom(), 8), duration: 900, offset })

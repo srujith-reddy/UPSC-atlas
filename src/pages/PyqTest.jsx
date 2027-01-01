@@ -46,7 +46,7 @@ function formatTime(seconds) {
 
 const isTyping = (target) => target?.closest?.('input, textarea, select, [contenteditable="true"]')
 
-export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion, onMistakes, title, poolSize = 0, onPickLength, autoStart = false }) {
+export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion, onMistakes, title, poolSize = 0, onPickLength }) {
   const total = questions.length
   const duration = total * SECONDS_PER_QUESTION[paper]
   const { user, saveTest, loading, configured } = useAccount()
@@ -61,7 +61,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const [sheet, setSheet] = useState(false)   // the question grid on a phone
   const questionTop = useRef(null)
   const started = attempt.deadline !== null
-  const remaining = started ? Math.max(0, Math.ceil((attempt.deadline - now) / 1000)) : attempt.duration
+  const remaining = started ? Math.max(0, Math.min(attempt.duration, Math.ceil((attempt.deadline - now) / 1000))) : attempt.duration
   const finished = attempt.submitted || (started && remaining === 0)
   useQuiet(!finished) // no support card before or during a test
   const index = Math.max(0, Math.min(attempt.index, total - 1))
@@ -142,8 +142,6 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
     setAttempt((current) => (current.deadline !== null ? current : { ...current, deadline: Date.now() + current.duration * 1000 }))
     window.scrollTo(0, 0)
   }
-  // a length picked on the start screen is the go-ahead: that test starts at once
-  useEffect(() => { if (autoStart && !started && !gated) start() }, []) // eslint-disable-line react-hooks/exhaustive-deps
   const retake = () => {
     setReview(false)
     setNow(Date.now())
@@ -322,8 +320,11 @@ const FlagIcon = () => (
 const MARKS = { gs: 2, csat: 2.5 }
 const LENGTHS = [15, 25, 50, 100]
 function durationText(seconds) {
-  const m = Math.round(seconds / 60)
-  return m >= 60 ? `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}` : `${m} min`
+  // exact, so that it always agrees with the clock (CSAT: 15 questions are 22 min 30 s)
+  const h = Math.floor(seconds / 3600)
+  const m = Math.floor(seconds / 60) % 60
+  const s = seconds % 60
+  return [h && `${h}\u00a0h`, m && `${m}\u00a0min`, s && `${s}\u00a0s`].filter(Boolean).join(' ')
 }
 
 // Before the clock starts: what the test is, how it is marked, and a sensible length to pick.
@@ -332,6 +333,8 @@ function StartScreen({ paper, title, total, duration, poolSize, onPickLength, on
   const marks = MARKS[paper]
   const lengths = onPickLength ? LENGTHS.filter((n) => n < poolSize) : []
   const long = total > 100
+  const go = useRef(null)
+  useEffect(() => { go.current?.focus({ preventScroll: true }) }, [])
   return (
     <section className="test-start" aria-labelledby="test-start-title">
       <p className="test-start__eyebrow">{PAPER_NAMES[paper]}{title ? ` · ${title}` : ''}</p>
@@ -341,7 +344,7 @@ function StartScreen({ paper, title, total, duration, poolSize, onPickLength, on
       {lengths.length > 0 && (
         <div className="test-start__lengths" role="group" aria-label="Test length">
           {lengths.map((n) => (
-            <button key={n} type="button" className={`test-start__len${n === 100 ? ' is-paper' : ''}`} onClick={() => onPickLength(n)}>
+            <button key={n} type="button" className={`test-start__len${n === total ? ' is-on' : ''}`} aria-pressed={n === total} onClick={() => { if (n !== total) onPickLength(n) }}>
               <b>{n}</b><span>{durationText(n * perQ)}</span>{n === 100 && <small>Full paper</small>}
             </button>
           ))}
@@ -350,14 +353,14 @@ function StartScreen({ paper, title, total, duration, poolSize, onPickLength, on
       )}
 
       <ul className="test-start__rules">
-        <li><b>Timer</b> starts when you press Start: {durationText(duration)} in all, about {perQ >= 60 ? `${Math.floor(perQ / 60)} min ${perQ % 60 ? `${perQ % 60} s` : ''}` : `${perQ} s`} a question, the real exam’s pace.</li>
+        <li><b>Timer</b> starts when you press Start: {durationText(duration)} in all, about {durationText(perQ)} a question, the real exam’s pace.</li>
         <li><b>Marking</b> like UPSC: +{marks} for a right answer, −{Math.round((marks / 3) * 100) / 100} for a wrong one, 0 if you leave it.</li>
         <li><b>Move freely</b>: skip, come back, <em>mark for review</em> and clear an answer at any time. Nothing is scored until you submit.</li>
         <li><b>Safe</b>: a reload or a dropped connection keeps your answers and the clock.</li>
       </ul>
       <p className="test-start__keys">On a keyboard: <kbd>A</kbd>–<kbd>D</kbd> to answer, <kbd>←</kbd> <kbd>→</kbd> to move, <kbd>M</kbd> to mark.</p>
       <div className="test-start__go">
-        <button type="button" className="btn btn--primary test-start__btn" onClick={onStart} autoFocus>Start test</button>
+        <button ref={go} type="button" className="btn btn--primary test-start__btn" onClick={onStart}>Start test</button>
       </div>
     </section>
   )

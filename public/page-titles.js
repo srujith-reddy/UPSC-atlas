@@ -55,6 +55,7 @@
     '/geography/volcano-types': 'Types of Volcanoes in 3D for UPSC',
     '/geography/magma-bodies': 'Batholith, Dyke, Sill, Laccolith in 3D for UPSC',
     '/geography/latitude-longitude': 'Latitude, Longitude and Time in 3D for UPSC',
+    '/essentials/species': 'Species Atlas for UPSC: Photos, IUCN, WPA, CITES',
     '/essentials/look-alikes': 'Look-alikes: Confusing Terms for UPSC Prelims',
   }
 
