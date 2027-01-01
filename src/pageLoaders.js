@@ -39,6 +39,7 @@ const PAGES = [
   [/^\/account/, 'Account', () => import('./pages/Account.jsx')],
   [/^\/about/, 'About', () => import('./pages/About.jsx')],
   [/^\/privacy/, 'Privacy', () => import('./pages/Privacy.jsx')],
+  [/^\/support/, 'SupportPage', () => import('./supportPage/SupportPage.jsx')],
 ]
 
 export const Page = Object.fromEntries(PAGES.map(([, name, load]) => [name, lazy(load)]))

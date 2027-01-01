@@ -14,7 +14,7 @@ import MessageBar from './MessageBar.jsx'
 import SupportPopup from './SupportPopup.jsx'
 import ReviewCard from './ReviewCard.jsx'
 import logo from './logo.svg'
-import { COFFEE_URL, coffeeClicked, useQuiet } from './support.js'
+import { supportOpened, useQuiet } from './support.js'
 import Icon from './icons.jsx'
 import SignupNudge from './SignupNudge.jsx'
 import GuestWall from './GuestWall.jsx'
@@ -33,7 +33,7 @@ import { recordPage } from './recents.js'
 
 const {
   Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, OpenMocksPage, MainsPage,
-  MapPractice, MapsPage, TerrainPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About, Privacy,
+  MapPractice, MapsPage, TerrainPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About, Privacy, SupportPage,
 } = Page
 
 // Geography is listed under Essentials but has its own address
@@ -152,9 +152,9 @@ export default function App() {
           </div>
           <div className="topnav__tools">
           {focusable && !focus && <FocusButton on={false} toggle={toggleFocus} />}
-          <a className="coffee-link" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" onClick={coffeeClicked} aria-label="Buy me a coffee" title="Buy me a coffee">
-            <Icon name="coffee" size={17} /><span>Buy me a coffee</span>
-          </a>
+          <Link className="coffee-link" to="/support" onClick={supportOpened} aria-label="Buy me a chai" title="Buy me a chai">
+            <Icon name="coffee" size={17} /><span>Buy me a chai</span>
+          </Link>
           <button type="button" className="theme-switch search-switch" onClick={() => window.dispatchEvent(new Event('commandbar:open'))}
             aria-label="Search the site" title="Search · Ctrl+Space">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
@@ -244,6 +244,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/groups/:id" element={<GroupsPage view="group" />} />
           <Route path="/about" element={<About />} />
           <Route path="/privacy" element={<Privacy />} />
+          <Route path="/support" element={<SupportPage />} />
           <Route path="/mains" element={<MainsPage />} />
           <Route path="/essentials" element={<Essentials />} />
           <Route path="/prelims/daily" element={<DailyPage />} />
@@ -317,9 +318,9 @@ function PhoneMenu({ pathname, search, user, close, sheet }) {
       <NavLink to="/account" onClick={close} className={({ isActive }) => `mnav__link ${isActive ? 'is-active' : ''}`}>
         <span>{user ? 'My progress' : 'Sign in'}</span><small>{user ? 'Your tests, notes and plan' : 'Save progress across devices'}</small>
       </NavLink>
-      <a className="coffee-link mnav__coffee" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" onClick={() => { coffeeClicked(); close() }}>
-        <Icon name="coffee" size={18} /><span>Buy me a coffee</span>
-      </a>
+      <Link className="coffee-link mnav__coffee" to="/support" onClick={() => { supportOpened(); close() }}>
+        <Icon name="coffee" size={18} /><span>Buy me a chai</span>
+      </Link>
     </nav>
   )
 }

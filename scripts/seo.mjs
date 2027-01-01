@@ -69,6 +69,7 @@ const PAGES = [
   ['/mains', 'UPSC Mains GS PYQs 2011–2026: every question by syllabus pointer, micro-theme, year, theme and subject.', 0.8],
   ['/about', 'About UPSCAtlas, a free and focused workspace for UPSC Civil Services aspirants.', 0.4],
   ['/privacy', 'What UPSCAtlas keeps about you, why, and how to have it deleted.', 0.2],
+  ['/support', 'Support UPSCAtlas with any UPI app, from ₹29, and help keep it free for every UPSC aspirant.', 0.3],
 ]
 
 // Personal pages: kept out of search results with a noindex tag (not robots.txt,

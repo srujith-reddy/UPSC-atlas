@@ -1,7 +1,7 @@
 import logo from './logo.svg'
 import { Link } from 'react-router-dom'
 import Icon from './icons.jsx'
-import { COFFEE_URL, coffeeClicked } from './support.js'
+import { supportOpened } from './support.js'
 import { startTour } from './tour/Tour.jsx'
 
 const COLUMNS = [
@@ -24,7 +24,7 @@ export default function SiteFooter() {
           <p>A free, focused workspace for UPSC Civil Services aspirants.</p>
           <div className="site-footer__actions">
             <a href="mailto:sruzyth@gmail.com"><Icon name="mail" size={16} /> sruzyth@gmail.com</a>
-            <a href={COFFEE_URL} target="_blank" rel="noopener noreferrer" onClick={coffeeClicked}><Icon name="coffee" size={16} /> Buy me a coffee</a>
+            <Link to="/support" onClick={supportOpened}><Icon name="coffee" size={16} /> Buy me a chai</Link>
           </div>
         </div>
         {COLUMNS.map((c) => (

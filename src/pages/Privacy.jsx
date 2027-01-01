@@ -33,6 +33,7 @@ export default function Privacy() {
         <li><b>Google Analytics:</b> it uses cookies to show how the site is used.</li>
         <li><b>Your browser:</b> guest answers and settings stay on your own device.</li>
         <li><b>What you send:</b> messages, reviews and open mock details are kept so I can read and act on them. An email added to a review is used only to reply to it.</li>
+        <li><b>If you join the supporters list:</b> the name you type, how you want it shown, the amount you chose and a random number for your browser. Others see only the name as you chose and the month, and you can take your entry off from the same browser. Payments happen in your own app; the site never sees your bank details.</li>
       </ul>
 
       <h2>Who helps run the site</h2>

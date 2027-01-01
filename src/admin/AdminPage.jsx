@@ -38,7 +38,7 @@ const gameName = (id) => { const [kind, name] = id.split(':'); return kind === '
 
 const MAIN = [['visitors', 'Visitors', num, 'visitors', 'Everyone who opened the site, signed in or not. One browser is one visitor.'], ['accounts', 'New accounts', num, 'new accounts', 'People who signed up.'], ['learners', 'Learners', num, 'learners', 'Signed-in people who answered a question or spent time studying. Guests are not in this number.'], ['seconds', 'Minutes studied', minutes, 'minutes studied', 'Study time of signed-in people. Time of guests is under People, Guests.']]
 const ASKED = [['pyq', 'PYQs in practice', num, 'PYQs answered'], ['test', 'In timed tests', num, 'test questions answered'], ['daily', 'Daily 10', num, 'Daily 10 questions'], ['game', 'Practice games', num, 'game questions'], ['recall', 'Active Recall', num, 'recall cards opened']]
-const TABS = [['overview', 'Overview'], ['live', 'Live now'], ['sections', 'Sections'], ['places', 'Places'], ['signups', 'Sign-ups'], ['retention', 'Coming back'], ['questions', 'Questions'], ['people', 'People'], ['mocks', 'Open mocks'], ['reviews', 'Reviews'], ['messages', 'Messages'], ['news', 'Announcements']]
+const TABS = [['overview', 'Overview'], ['live', 'Live now'], ['sections', 'Sections'], ['places', 'Places'], ['signups', 'Sign-ups'], ['retention', 'Coming back'], ['questions', 'Questions'], ['people', 'People'], ['mocks', 'Open mocks'], ['supporters', 'Supporters'], ['reviews', 'Reviews'], ['messages', 'Messages'], ['news', 'Announcements']]
 const INBOX = 'mocks' // from here on, what people sent and what you send
 const FILTERED = ['overview', 'live', 'sections', 'places', 'signups'] // the other parts come from accounts, not from visits
 const NONE = { who: '', device: '', region: '' }
@@ -273,7 +273,7 @@ function Overview({ r, v, x, d, days, filtered }) {
       <Card title="Devices" note={`${span(days)}, visitors.`}><Ranked rows={share(r.devices, (id) => DEVICES[id])} empty="No visits counted yet." /></Card>
       <Card title="Regions" note="Read from the internet connection, so a phone can show a neighbouring state."><Ranked rows={share(r.regions.slice(0, 10), regionName)} empty="No visits counted yet." /></Card>
     </div>}
-    {!filtered && <Card title="Buy me a coffee" note="All time. A click is not a payment.">
+    {!filtered && <Card title="Buy me a chai" note="All time. A click is not a payment.">
       <p className="ad-big"><strong>{num(r.coffee.people)}</strong> people opened the link, <strong>{num(r.coffee.clicks)}</strong> clicks</p>
       {r.coffee.places.length > 0 && <Ranked rows={r.coffee.places.map((p) => ({ name: words(p.id), value: p.people, text: num(p.people) }))} />}
     </Card>}
@@ -317,6 +317,31 @@ function Mocks({ list, problem, reload }) {
     {failed && <p className="ad-none" role="alert">{failed}</p>}
     <Card title="Waiting for you" note="Nobody sees these until you approve them. Check the date and the link with the institute first.">{waiting ? items('waiting') : <p className="ad-none">Nothing is waiting.</p>}</Card>
     <Card title="On the site" note="Each one leaves the page by itself after its last date.">{showing ? items('approved') : <p className="ad-none">No open mock is showing.</p>}</Card>
+  </>
+}
+
+// people who say they have paid on /support (supabase/supporters.sql): nobody shows there until approved here
+const SHOWS = { full: 'Full name', first: 'First name only', hidden: 'Anonymous' }
+function Supporters({ list, problem, reload }) {
+  const [busy, setBusy] = useState(''), [failed, setFailed] = useState('')
+  if (problem) return <Card title="One step left"><p className="ad-note">{problem}</p></Card>
+  if (!list) return <p className="ad-none">Loading…</p>
+  const set = async (id, keep) => {
+    setBusy(id); setFailed('')
+    const { error } = await supabase.rpc('admin_supporter_set', { p_id: id, p_keep: keep })
+    if (error) setFailed(`The database answered: ${error.message}`)
+    await reload(); setBusy('')
+  }
+  const drop = (s) => { if (window.confirm(`Delete the entry of ${s.name || 'this person'}? This cannot be undone.`)) set(s.id, false) }
+  const items = (status) => <ul className="ad-words ad-mocks">{list.filter((s) => s.status === status).map((s) => <li key={s.id}>
+    <div><p><b>{s.name || 'No name given'}</b>{s.amount ? `, ₹${num(s.amount)}` : ', own amount'}</p><small>{date(s.at)} · Shown as: {SHOWS[s.show]}</small></div>
+    <div>{status === 'waiting' && <button type="button" className="ad-go" disabled={!!busy} onClick={() => set(s.id, true)}>Approve</button>}<button type="button" className="ad-no" disabled={!!busy} onClick={() => drop(s)}>{status === 'waiting' ? 'Refuse' : 'Remove'}</button></div>
+  </li>)}</ul>
+  const waiting = list.filter((s) => s.status === 'waiting').length
+  return <>
+    {failed && <p className="ad-none" role="alert">{failed}</p>}
+    <Card title="Waiting for you" note="Find the payment in your UPI app first. The amount is what they chose on the page, not proof that they paid.">{waiting ? items('waiting') : <p className="ad-none">Nothing is waiting.</p>}</Card>
+    <Card title="On the merit list" note="Others see the name as the person chose, and the month. Never the amount.">{list.length - waiting ? items('approved') : <p className="ad-none">Nobody is on the list yet.</p>}</Card>
   </>
 }
 
@@ -375,13 +400,19 @@ function Report({ r: all, days, live }) {
     else { setMocksProblem(''); setMocks(data) }
   }), [])
   useEffect(() => { loadMocks() }, [all, loadMocks])
+  const [supporters, setSupporters] = useState(null), [supportersProblem, setSupportersProblem] = useState('')
+  const loadSupporters = useCallback(() => supabase.rpc('admin_supporters').then(({ data, error }) => {
+    if (error) setSupportersProblem(error.code === 'PGRST202' ? 'Run supabase/supporters.sql in the Supabase SQL Editor to see this.' : `The database answered: ${error.message}`)
+    else { setSupportersProblem(''); setSupporters(data) }
+  }), [])
+  useEffect(() => { loadSupporters() }, [all, loadSupporters])
   const [said, setSaid] = useState(null) // the reviews with emails (supabase/admin-deeper.sql); before that is run, the words alone
   useEffect(() => { let on = true; supabase.rpc('admin_reviews').then(({ data }) => { if (on && data) setSaid(data) }, () => {}); return () => { on = false } }, [all])
   const d = deep && deep.days.length === all.days.length ? deep : null // not while another period is loading
   const filtered = !!(visits && (visits.f.who || visits.f.device || visits.f.region))
   const byDay = filtered && Object.fromEntries(visits.days.map((d) => [d.day, d.visitors]))
   const r = filtered ? { ...all, days: all.days.map((d) => ({ ...d, visitors: byDay[d.day] || 0 })), totals: { ...all.totals, visitors: visits.visitors }, prior: {}, sections: visits.sections, pages: visits.pages, devices: visits.devices, regions: visits.regions } : all
-  const count = { live: live?.length, mocks: mocks?.filter((m) => m.status === 'waiting').length, reviews: all.reviews, messages: all.messages.length }
+  const count = { live: live?.length, mocks: mocks?.filter((m) => m.status === 'waiting').length, supporters: supporters?.filter((s) => s.status === 'waiting').length, reviews: all.reviews, messages: all.messages.length }
   const need = problem ? <Card title={problem.startsWith('Run') ? 'One step left' : 'Something went wrong'}><p className="ad-note">{problem}</p></Card> : <p className="ad-none">Loading…</p>
   const regions = [...new Set([...(visits?.all_regions || []), ...(live || []).map((p) => p.region || 'unknown')])]
   return <div className="ad-body">
@@ -399,6 +430,7 @@ function Report({ r: all, days, live }) {
     {tab === 'questions' && <Questions d={d} r={all} days={days} />}
     {tab === 'people' && <People r={{ ...all, clickers: visits && !filtered ? visits.clickers : all.clickers }} days={days} />}
     {tab === 'mocks' && <Mocks list={mocks} problem={mocksProblem} reload={loadMocks} />}
+    {tab === 'supporters' && <Supporters list={supporters} problem={supportersProblem} reload={loadSupporters} />}
     {tab === 'news' && <News />}
     {tab === 'reviews' && <>
       {d && <StarSpread d={d} stars={Number(r.stars.find((s) => s.id === OVERALL)?.stars || 0)} />}

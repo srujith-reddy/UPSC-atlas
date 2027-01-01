@@ -10,7 +10,7 @@ export const ASK_MS = 5 * MIN
 export const WALL_MS = 30 * MIN
 const TIME = 'upscatlas.guestTime', ASKED = 'upscatlas.guestAsked', STAY = 'upscatlas.guestSection'
 // always open: the way in, their own notes, and study groups (which ask for an account themselves)
-const OPEN = ['home', 'menus', 'account', 'about', 'privacy', 'notes', 'groups']
+const OPEN = ['home', 'menus', 'account', 'about', 'privacy', 'support', 'notes', 'groups']
 export const isTest = (path) => path.startsWith('/prelims/pyq/test')
 
 // private mode can refuse storage: the values then last until the page is closed

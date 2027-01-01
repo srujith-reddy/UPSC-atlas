@@ -2,9 +2,9 @@ import { useEffect, useSyncExternalStore } from 'react'
 import { supabase } from './supabase.js'
 import { counted, visitorId } from './visitor.js'
 
-// When the "Buy me a coffee" card appears. Only time with the tab in view counts, added up across pages and visits:
+// When the "Buy me a chai" card appears. Its button opens the support page (supportPage/SupportPage.jsx). Only time with the tab in view counts, added up across pages and visits:
 //  - first after 5 minutes, then every 45 minutes after it is closed
-//  - after a visit of 15 seconds or more to the coffee page: quiet for 30 days, then 5 minutes, then every 45 minutes again
+//  - after 15 seconds or more away in a payment app or on the coffee page, or after "I've sent it": quiet for 30 days, then 5 minutes, then every 45 minutes again
 //  - back within 15 seconds: too short to pay, so nothing changes; a click on the card itself then counts as closing it
 //  - right after a test scored above 45%
 //  - never while a timed test or a timed practice round is running, nor in the minute after it (useQuiet)
@@ -51,9 +51,15 @@ export const isQuiet = () => state.quiet > 0
 
 export const showSupport = (score = null) => set({ due: { score } })
 export const dropSupport = () => set({ due: null })
+/** A way to pay was used on the support page: being away for 15 seconds or more then counts like a visit to the coffee page. */
+export const payStarted = () => write(TRIP_KEY, 1)
+/** They say they have paid: no card for 30 days. */
+export function paid() { write(CLICK_KEY, Date.now() + CLICK_QUIET_MS); setTimeLeft(FIRST_MS); dropSupport() }
+/** A link to the support page, from the card, the bars or the footer. */
+export function supportOpened(event) { countClick(event?.currentTarget); if (state.due) closeSupport() }
 export function closeSupport() { setTimeLeft(EVERY_MS); dropSupport() }
 // A click alone does not prove anything: how long the person is away decides (see below).
-export function coffeeClicked(event) { write(TRIP_KEY, 1); countClick(event?.currentTarget); if (state.due) closeSupport() }
+export const coffeeClicked = payStarted
 
 // One row for each click (table coffee_clicks). The visitor is a random number kept in this browser, so people can be counted, not named.
 function countClick(link) {

@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useState } from 'react'
-import { useLocation } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import Icon from './icons.jsx'
-import { COFFEE_URL, LEFT_KEY, clickedLately, closeSupport, coffeeClicked, dropSupport, isQuiet, setTimeLeft, showSupport, timeLeft, useSupport } from './support.js'
+import { LEFT_KEY, clickedLately, closeSupport, dropSupport, isQuiet, setTimeLeft, showSupport, supportOpened, timeLeft, useSupport } from './support.js'
 
-// A small "Buy me a coffee" card. When it appears is set in support.js.
+// A small "Buy me a chai" card. When it appears is set in support.js.
 export default function SupportPopup() {
   const { pathname } = useLocation()
   const { due, quiet } = useSupport()
@@ -57,19 +57,19 @@ export default function SupportPopup() {
           <h2 id="support-title" className="support__title">{good ? `Well done, you scored ${due.score}%!` : 'Love UPSCAtlas?'}</h2>
           <p id="support-text" className="support__text">
             {good
-              ? 'If UPSCAtlas helped you get here, a coffee helps keep it free for every aspirant.'
-              : 'I build it alone and keep it free for every aspirant. A coffee helps me keep it going.'}
+              ? 'That was all you! If UPSCAtlas helped a little, you can buy me a chai.'
+              : 'I make UPSCAtlas alone and keep it free for everyone. A chai keeps me going.'}
           </p>
           <p className="support__by">Srujith, creator of UPSCAtlas</p>
         </div>
       </div>
       <div className="support__actions">
-        <a className="support__cta" href={COFFEE_URL} target="_blank" rel="noopener noreferrer" onClick={coffeeClicked}>
-          <Icon name="coffee" size={18} /> Buy me a coffee
-        </a>
+        <Link className="support__cta" to="/support" onClick={supportOpened}>
+          <Icon name="coffee" size={18} /> Buy me a chai
+        </Link>
         <button type="button" className="support__later" onClick={close}>Maybe later</button>
       </div>
-      <p className="support__note">Opens Buy Me a Coffee. No sign-up needed.</p>
+      <p className="support__note">Any UPI app. Takes ten seconds.</p>
     </aside>
   )
 }

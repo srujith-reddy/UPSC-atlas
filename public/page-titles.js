@@ -24,6 +24,7 @@
     '/groups': 'Study Groups',
     '/about': 'About',
     '/privacy': 'Privacy',
+    '/support': 'Support UPSCAtlas',
     '/mains': 'Mains PYQs 2011–2026',
     '/essentials': 'Essentials',
     '/prelims/daily': 'Daily 10: Ten UPSC Prelims Questions a Day',
