@@ -12,7 +12,7 @@ const GMAIL = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encod
 
 const GROUPS = [
   { title: 'Practise', icon: 'target', links: [
-    ['Previous year questions', '/prelims/pyq'], ['Active Recall', '/prelims/active-recall'], ['Practice games', '/prelims/practice'],
+    ['Previous year questions', '/prelims/pyq'], ['Active Recall', '/prelims/active-recall'], ['Revise today', '/prelims/revise'], ['Practice games', '/prelims/practice'],
     ['Elimination tricks', '/prelims/tricks'], ['Open mocks near you', '/prelims/open-mocks'], ['Mains questions', '/mains'],
   ] },
   { title: 'Understand', icon: 'globe', links: [

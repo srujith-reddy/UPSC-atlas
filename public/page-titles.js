@@ -28,6 +28,7 @@
     '/mains': 'Mains PYQs 2011–2026',
     '/essentials': 'Essentials',
     '/prelims/daily': 'Daily 10: Ten UPSC Prelims Questions a Day',
+    '/prelims/revise': 'Revise Today: Your Mistakes Come Back Until You Know Them',
     '/prelims/practice': 'Practice',
     '/prelims/open-mocks': 'Open Mocks for UPSC Prelims Across India',
     '/prelims/practice/polity': 'Polity Recall',

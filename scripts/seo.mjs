@@ -62,6 +62,7 @@ const PAGES = [
   ['/geography/magma-bodies', 'Batholith, dyke, sill, laccolith, lopolith and phacolith in 3D for UPSC: how each one forms and how it reaches the surface, with examples.', 0.9],
   ['/essentials/defence', 'Defence technology for UPSC Prelims: missiles, aircraft, drones, stealth, warships, exercises and arms control, with every PYQ and 2024–26 current affairs.', 0.9],
   ['/prelims/daily', 'Daily 10 for UPSC Prelims: ten questions a day, the same for everyone. Seven past Prelims questions, two on the Constitution and one on the map, with explanations and a leaderboard.', 0.8],
+  ['/prelims/revise', 'Revise today for UPSC Prelims: the past questions and recall cards you got wrong come back after 1, 3, 7, 15 and 30 days, until you know them.', 0.7],
   ['/prelims/open-mocks', 'Open mock tests for UPSC Prelims held by institutes across India: dates, GS and CSAT timings, online or offline, and the cities with a centre.', 0.8],
   ['/prelims/practice', 'Short, timed practice rounds for UPSC: map games for India and the World and Polity Recall for Articles, Amendments, Parts and Schedules.', 0.7],
   ['/prelims/practice/polity', 'Polity Recall for UPSC: a game covering every Article, all 107 Amendments, the Parts, the Schedules and the Preamble.', 0.7],

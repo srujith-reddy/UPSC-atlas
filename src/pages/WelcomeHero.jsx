@@ -6,6 +6,7 @@ import { LightFall } from '../HeroArt.jsx'
 import Icon from '../icons.jsx'
 import { loadMyCalendar } from '../progress.js'
 import { readRecents } from '../recents.js'
+import ReviseStrip from '../revise/ReviseStrip.jsx'
 import { unsavedToday } from '../studyTime.js'
 import './welcome-hero.css'
 
@@ -94,6 +95,7 @@ export default function WelcomeHero({ user }) {
         <Daily />
         <Week uid={user.id} />
       </div>
+      <ReviseStrip />
     </section>
   )
 }

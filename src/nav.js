@@ -3,6 +3,7 @@ export const NAV = [
   { to: '/prelims', label: 'Prelims', hint: 'PYQs, tests, practice games, tricks, planner', items: [
     ['/prelims/pyq', 'Previous year questions', 'GS + CSAT, tests and sub-topic sets'],
     ['/prelims/daily', 'Daily 10', 'Ten questions a day. Then it roasts your score'],
+    ['/prelims/revise', 'Revise today', 'Your mistakes come back until you know them'],
     ['/prelims/practice', 'Practice games', 'Maps, Polity and Economy'],
     ['/prelims/open-mocks', 'Open mocks', 'Institutes’ mocks near you: dates, timings, cities'],
     ['/prelims/active-recall', 'Active Recall', 'Chapter-wise self-test'],
@@ -57,6 +58,7 @@ export const CSAT_LESSONS = [
 const WORDS = {
   '/prelims/pyq': 'pyq pyqs previous year papers test mock quiz question bank gs csat',
   '/prelims/daily': 'daily quiz today ten questions challenge streak leaderboard',
+  '/prelims/revise': 'revision revise mistakes wrong answers spaced repetition today review again',
   '/prelims/practice': 'game games map polity quiz play',
   '/prelims/open-mocks': 'open mock mocks test offline online institute coaching centre city all india simulator omr prelims',
   '/prelims/active-recall': 'recall revision flashcards questions chapter polity geography history environment',

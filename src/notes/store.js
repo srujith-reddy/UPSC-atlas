@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { afterRight, afterWrong, dayNo, dueOf } from '../revise/schedule.js'
 
 // Notes and bookmarks, kept in this browser (localStorage) so they work signed out; sync.js copies them to the
 // signed-in user's account. This module has no editor code, so the PYQ and Active Recall pages can import it cheaply
@@ -164,7 +165,8 @@ export const liveBookmarks = (s = state) => Object.entries(s.bookmarks).filter((
 
 // ------------------------------------------------------------------ mistakes notebook
 // item (same keys as bookmarks): { kind, text, meta, to, yours?, right?, n: times got wrong, at: last time wrong,
-//   fixed?: when answered right after that, why?: the student's note, done?: marked as learnt, last?: what recorded it }
+//   fixed?: when answered right after that, why?: the student's note, done?: marked as learnt, last?: what recorded it,
+//   step?, due?, rev?: when it comes back in Revise today (revise/schedule.js) }
 
 const mistakesOf = (s = state) => { const m = s.pages[MISTAKES_PAGE]; return m && !m.del ? m.items || {} : {} }
 export const liveMistakes = (s = state) => Object.entries(mistakesOf(s))
@@ -183,7 +185,7 @@ export function recordMistake(key, item, source = '') {
   items[key] = {
     ...(cur || {}), kind: item.kind, text: String(item.text || '').slice(0, 400), meta: String(item.meta || '').slice(0, 200), to: item.to || '',
     ...(item.yours ? { yours: item.yours, right: item.right } : {}),
-    n: (cur?.n || 0) + 1, at: now, fixed: undefined, done: undefined, last: source || undefined,
+    n: (cur?.n || 0) + 1, at: now, fixed: undefined, done: undefined, last: source || undefined, step: 0, due: dayNo(now) + 1,
   }
   const keys = Object.keys(items)
   if (keys.length > MAX_MISTAKES) {
@@ -195,9 +197,21 @@ export function recordMistake(key, item, source = '') {
 // answered right later: the notebook shows it as fixed (it stays until the student removes it)
 export function markRight(key) {
   const cur = mistakesOf()[key]
-  if (!cur || cur.fixed) return
-  writeMistakes({ ...mistakesOf(), [key]: { ...cur, fixed: Date.now() } })
+  // a mistake that was due counts as revised, wherever it was answered
+  const due = cur && !cur.done && dueOf(cur) <= dayNo()
+  if (!cur || (cur.fixed && !due)) return
+  writeMistakes({ ...mistakesOf(), [key]: { ...cur, ...(due ? afterRight(cur) : {}), fixed: Date.now() } })
 }
+// answered in Revise today
+export function reviseMistake(key, ok, letter) {
+  const cur = mistakesOf()[key]
+  if (!cur) return
+  const now = Date.now()
+  writeMistakes({ ...mistakesOf(), [key]: ok ? { ...cur, ...afterRight(cur), fixed: now }
+    : { ...cur, ...afterWrong(), n: cur.n + 1, at: now, fixed: undefined, last: `r:${now}`, ...(letter ? { yours: letter } : {}) } })
+}
+// its question is no longer on the site: kept in the notebook, not asked again
+export const dismissMistake = (key) => updateMistake(key, { done: Date.now() })
 export function updateMistake(key, change) {
   const cur = mistakesOf()[key]
   if (!cur) return

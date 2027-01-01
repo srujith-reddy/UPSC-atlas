@@ -9,6 +9,7 @@ import Icon from '../icons.jsx'
 import { TELEGRAM_URL } from '../telegram.js'
 import { HeroSigns, LightFall } from '../HeroArt.jsx'
 import { useAccount } from '../AccountContext.jsx'
+import ReviseStrip from '../revise/ReviseStrip.jsx'
 import WelcomeHero, { savedSignIn } from './WelcomeHero.jsx'
 
 const PHASES = [
@@ -159,6 +160,7 @@ export default function Home() {
         </div>
       </section>}
 
+      {!member && <ReviseStrip />}
       {!member && <Resume />}
 
       <ul className="now">

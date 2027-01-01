@@ -13,7 +13,7 @@ const TABS = [
   ['/prelims/active-recall', 'Recall', 'recall'],
 ]
 // Here the bar goes away while a test or a game is running, so nothing sits under the answers.
-const PLAY = ['/prelims/pyq/test', '/prelims/daily', '/prelims/practice/', '/essentials/economy']
+const PLAY = ['/prelims/pyq/test', '/prelims/daily', '/prelims/revise', '/prelims/practice/', '/essentials/economy']
 const PHONE = '(max-width: 720px) and (min-height: 400px)' // not on a phone held sideways: no height to spare
 const SHORT = '(max-height: 620px)' // a page opened inside X or Telegram
 

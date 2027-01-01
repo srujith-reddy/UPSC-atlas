@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
+import { dayNo, dayWord, dueOf, pile } from '../revise/schedule.js'
 import {
   BOOKMARKS_PAGE, MISTAKES_PAGE, childrenOf, createPage, deletePage, flushNotes, getNotes, liveBookmarks, liveMistakes, movePage, pagePath,
   pagePosition, removeBookmark, removeMistake, restoreMistake, restorePages, rootPages, setBookmark, updateMistake, updatePage, useNotes,
@@ -458,6 +459,7 @@ function MistakesView({ notes, onRemove }) {
     <div className="nbm nmk">
       <h1 className="nb-title nb-title--static">Mistakes</h1>
       <p className="npage__meta"><span>Every PYQ you answer wrong and every Active Recall card you mark “Missed” lands here by itself. Write why you got it wrong, revise it, and mark it learnt. Questions you keep getting wrong come first.</span></p>
+      {pile(all).due.length > 0 && <Link className="btn btn--primary nmk__revise" to="/prelims/revise">Revise today</Link>}
       <div className="nmk__bar">
         <div className="nmk__seg" role="group" aria-label="Show">
           {MISTAKE_FILTERS.map(([f, l]) => <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}>{l} <span>{count(f)}</span></button>)}
@@ -497,12 +499,13 @@ function MistakeItem({ id, m, onRemove }) {
           {m.right && <span className="nmk__good">Answer ({m.right.toLowerCase()})</span>}
           <span className={m.n > 1 ? 'nmk__bad' : ''}>Wrong {m.n > 1 ? `${m.n} times` : 'once'}, last {ago(m.at)}</span>
           {m.fixed && <span className="nmk__good">Got it right {ago(m.fixed)}</span>}
+          {!m.done && <span>{dueOf(m) <= dayNo() ? 'To revise now' : `Comes back ${dayWord(dueOf(m))}`}</span>}
         </p>
         <textarea className="nmk__why" rows={1} value={why} onChange={(e) => setWhy(e.target.value)} maxLength={600}
           placeholder="Why did I get it wrong? (confused with…, misread “only”, did not know…)" aria-label="Why I got it wrong" />
       </div>
       <div className="nmk__acts">
-        <button type="button" className={`pl-btn nmk__learnt${m.done ? ' is-on' : ''}`} aria-pressed={!!m.done} onClick={() => updateMistake(id, { done: m.done ? undefined : Date.now() })}>
+        <button type="button" className={`pl-btn nmk__learnt${m.done ? ' is-on' : ''}`} aria-pressed={!!m.done} onClick={() => updateMistake(id, m.done ? { done: undefined, step: 0, due: dayNo() + 1 } : { done: Date.now() })}>
           {m.done ? 'Learnt ✓' : 'Mark learnt'}
         </button>
         <button type="button" className="pl-del" aria-label="Remove from the notebook" title="Remove from the notebook" onClick={() => onRemove(id)}>×</button>

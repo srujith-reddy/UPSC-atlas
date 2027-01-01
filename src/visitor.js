@@ -21,7 +21,7 @@ export const markOwner = () => write(OWNER, '1')
 // [address, id in the database, name on the owner's page]
 export const SECTIONS = [
   [/^\/$/, 'home', 'Home'], [/^\/(prelims|essentials)\/?$/, 'menus', 'Prelims and Essentials menus'],
-  [/^\/prelims\/pyq/, 'pyq', 'Previous year questions'], [/^\/prelims\/daily/, 'daily', 'Daily 10'],
+  [/^\/prelims\/pyq/, 'pyq', 'Previous year questions'], [/^\/prelims\/daily/, 'daily', 'Daily 10'], [/^\/prelims\/revise/, 'revise', 'Revise today'],
   [/^\/(prelims|essentials)\/practice|^\/essentials\/maps\/[^/]+\/practice/, 'games', 'Practice games'], [/^\/prelims\/active-recall/, 'recall', 'Active Recall'],
   [/^\/prelims\/open-mocks/, 'open-mocks', 'Open mocks'], [/^\/prelims\/tricks/, 'tricks', 'Elimination tricks'], [/^\/prelims\/analysis/, 'analysis', 'PYQ trend analysis'], [/^\/prelims\/csat/, 'csat', 'CSAT guide'],
   [/^\/prelims\/(planner|syllabus)/, 'planner', 'Syllabus and planner'], [/^\/mains/, 'mains', 'Mains questions'],

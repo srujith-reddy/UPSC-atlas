@@ -11,6 +11,8 @@ const CONTENT = {
         text: 'Filter by year, subject and topic, practise with answers, or take a timed test marked the UPSC way.' },
         { label: 'Active Recall', to: '/prelims/active-recall', note: 'Practice', icon: 'recall',
         text: 'Chapter-by-chapter questions to test yourself, so revision sticks instead of fading.' },
+        { label: 'Revise today', to: '/prelims/revise', note: 'New', icon: 'shuffle',
+        text: 'The questions you got wrong come back after 1, 3, 7, 15 and 30 days, until you know them.' },
         { label: 'Practice games', to: '/prelims/practice', note: 'Timed', icon: 'play',
         text: 'Timed map games for India and the World, and Polity Recall for every Article, Amendment, Part and Schedule.' },
         { label: 'Open mocks', to: '/prelims/open-mocks', note: 'New', icon: 'map',

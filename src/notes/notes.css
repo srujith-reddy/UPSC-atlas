@@ -309,3 +309,4 @@
 .nmk__body { padding-bottom: 10px; }
 .nmk__facts, .nmk__why { margin-left: 12px; width: calc(100% - 12px); }
 .nmk__acts { padding: 10px 4px 0 0; }
+.nmk__revise { display: inline-flex; margin: 0 0 16px; }
