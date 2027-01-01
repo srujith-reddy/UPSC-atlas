@@ -50,6 +50,7 @@ export function Rich({ text, plain }) {
 }
 
 export function PyqCard({ q, compact }) {
+  const { show } = usePyqs()
   const [pick, setPick] = useState(null)
   const shown = pick !== null
   const go = (e) => {
@@ -58,6 +59,7 @@ export function PyqCard({ q, compact }) {
     if (!el) return
     e.preventDefault()
     document.querySelector('.dfn-modal__x')?.click()
+    if (show) { show(id); return } // phones: open that chapter
     setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50)
   }
   return (

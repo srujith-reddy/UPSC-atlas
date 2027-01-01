@@ -15,6 +15,19 @@ const photoOf = (m) => m?.exhibits.find((e) => e.photo && SIZES[e.photo])?.photo
 const MapIcon = () => <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z" /><circle cx="12" cy="10" r="2.3" /></svg>
 const Arrow = ({ back, up, down }) => <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d={up ? 'M5 15l7-7 7 7' : down ? 'M5 9l7 7 7-7' : back ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'} /></svg>
 
+// all the halls, in the order of the walk. Opens under the bar
+function Halls({ id, onPick, onClose }) {
+  const box = useRef(null)
+  useEffect(() => { const el = box.current.querySelector('[aria-current]'); el?.focus({ preventScroll: true }); el?.scrollIntoView({ block: 'nearest' }) }, [])
+  const row = (k, num, name) => <li key={k}><button type="button" aria-current={k === id ? 'page' : undefined} onClick={() => onPick(k)}><span>{num}</span>{name}</button></li>
+  return (
+    <>
+      <div className="mu-shade" onClick={onClose} />
+      <div className="mu-halls" id="mu-halls" ref={box}><ol>{row('', '', 'Entrance')}{MUSEUM.map((m, i) => row(m.id, i + 1, m.name))}</ol></div>
+    </>
+  )
+}
+
 function Credit({ photo, note }) {
   const p = PHOTOS[photo]
   if (!p) return null
@@ -111,10 +124,12 @@ export default function MuseumPage() {
   const [roam, setRoam] = useState(false) // walking freely, without the guide
   const [walked, setWalked] = useState(false) // the walking hint goes away after the first steps
   const [ahead, setAhead] = useState(0)   // while walking: the work in front of the visitor
+  const [halls, setHalls] = useState(false) // the list of all halls is open
   const [list, setList] = useState(false) // the list of this hall is open
   const [map, setMap] = useState(null)
+  const [zoomed, setZoomed] = useState(false) // the picture is enlarged
   const through = useRef(null)            // walked through a doorway: 1 forward, -1 back
-  const box = useRef(null), canvas = useRef(null), panel = useRef(null), tabs = useRef(null), lines = useRef(null), marks = useRef([])
+  const box = useRef(null), canvas = useRef(null), panel = useRef(null), lines = useRef(null), marks = useRef([])
   const eng = useRef(null), now = useRef({}), startAt = useRef(0)
   const n = hall?.exhibits.length || 0
   const x = at >= 1 && at <= n ? hall?.exhibits[at - 1] : null
@@ -149,14 +164,14 @@ export default function MuseumPage() {
   const free = () => { setList(false); setMap(null); eng.current?.roam() }
   const back = () => go(hall ? eng.current?.nearest() || 1 : 0)
   const showMap = (m) => { if (near) { setNear(false); eng.current?.look(false) } setList(false); setMap(m) }
-  now.current = { hall, n, h, at, x, pts, near, go, pass, roam, ahead, list, walked, free, back }
+  now.current = { hall, n, h, at, x, pts, near, zoomed, halls, go, pass, roam, ahead, list, walked, free, back }
 
   // the 3D engine: made once, kept while the visitor walks from hall to hall
   useEffect(() => {
     let off = false, e
     import('./museum3d.js').then(({ mountMuseum }) => {
       if (off) return
-      try { e = mountMuseum(canvas.current, { onFrame: draw, onArrive: () => setMoving(false), onPick: (i) => now.current.go(i), onDoor: (way) => now.current.pass(way),
+      try { e = mountMuseum(canvas.current, { onFrame: draw, onArrive: () => setMoving(false), onPick: (i) => now.current.go(i), onDoor: (way) => now.current.pass(way), onZoom: (k) => setZoomed(k > 1), onStep: () => { if (now.current.hall && now.current.at === 0) now.current.go(1) },
         onRoam: () => { setRoam(true); setNear(false); setOpen(false); setMoving(false) } }) } catch { setFlat(true); setDark(false); return }
       eng.current = e
       if (import.meta.env.DEV) window.__museum = e
@@ -168,7 +183,7 @@ export default function MuseumPage() {
   function start() {
     if (!eng.current) return
     const way = through.current; through.current = null
-    setNear(false); setMoving(!way); setAt(0); setOpen(false); setRoam(!!way); setAhead(0); setList(false); setMap(null)
+    setNear(false); setMoving(!way); setAt(0); setOpen(false); setRoam(!!way); setAhead(0); setList(false); setMap(null); setHalls(false)
     document.fonts.ready.then(() => { eng.current?.show(specRef.current, 0, true, specRef.current.lobby && way > 0 ? null : way); if (specRef.current.lobby && way > 0) setRoam(false); measure(); requestAnimationFrame(() => setDark(false)) })
   }
   useEffect(() => { start() }, [spec]) // eslint-disable-line react-hooks/exhaustive-deps
@@ -221,9 +236,12 @@ export default function MuseumPage() {
   useEffect(() => {
     const key = (e) => {
       if (e.target.closest?.('input, textarea, [role="dialog"]') || e.ctrlKey || e.metaKey || e.altKey) return
-      const { hall: H, at: a, go: g, near: z, roam: on, ahead: front, list: shown, free: start0, back: leave } = now.current
+      const { hall: H, at: a, go: g, near: z, zoomed: big, halls: menu, roam: on, ahead: front, list: shown, free: start0, back: leave } = now.current
+      if (e.key === 'Escape' && menu) return setHalls(false)
       if (e.key === 'Escape' && shown) return setList(false)
-      if (e.target.closest?.('.mu-panel, .mu-list, .mu-map')) return
+      if (e.target.closest?.('.mu-panel, .mu-list, .mu-map, .mu-halls')) return
+      if (e.key === 'Escape' && big) return eng.current?.zoom(0)
+      if (!on && a > 0 && (e.key === '+' || e.key === '=' || e.key === '-')) return eng.current?.zoom(e.key === '-' ? 1 / 1.5 : 1.5)
       const way = STEPS[e.code]
       if (way && (on || !TURN.includes(e.code))) { // walking keys start the free walk by themselves
         e.preventDefault(); if (!on) start0()
@@ -235,38 +253,37 @@ export default function MuseumPage() {
       if (e.key === 'ArrowLeft') { e.preventDefault(); g(a - 1) }
       if (e.key === 'Escape' && z) g(a)
     }
-    const lift = (e) => { const way = STEPS[e.code]; if (way) eng.current?.hold(way, false); if (e.key === 'Shift') eng.current?.hold('fast', false) }
+    const lift = (e) => { const way = STEPS[e.code]; if (way) eng.current?.hold(way, false); if (e.key === 'Shift') eng.current?.hold('fast', false); if (e.key === 'Meta' || e.key === 'Alt') eng.current?.release() }
     const stop = () => eng.current?.release()
-    window.addEventListener('keydown', key); window.addEventListener('keyup', lift); window.addEventListener('blur', stop)
-    return () => { window.removeEventListener('keydown', key); window.removeEventListener('keyup', lift); window.removeEventListener('blur', stop) }
+    window.addEventListener('keydown', key); window.addEventListener('keyup', lift); window.addEventListener('blur', stop); window.addEventListener('contextmenu', stop)
+    return () => { window.removeEventListener('keydown', key); window.removeEventListener('keyup', lift); window.removeEventListener('blur', stop); window.removeEventListener('contextmenu', stop) }
   }, [])
-  const wheel = useRef(0)
-  const onWheel = (e) => { // one turn of the wheel over the hall is one step of the walk
-    if (roam) return eng.current?.nudge(Math.max(-1.6, Math.min(1.6, e.deltaY * 0.012)))
-    if (!hall || Math.abs(e.deltaY) < 12 || e.timeStamp - wheel.current < 900) return
-    wheel.current = e.timeStamp; go(at + (e.deltaY > 0 ? 1 : -1))
-  }
   useEffect(() => { document.title = id && hall ? `${hall.name}: Art & Culture Museum · UPSCAtlas` : 'Art & Culture Museum in 3D for UPSC · UPSCAtlas' }, [id, hall])
-  useEffect(() => { const t = tabs.current, el = t?.querySelector('[aria-current]'); if (el) t.scrollTo({ left: el.offsetLeft - t.clientWidth / 2 + el.clientWidth / 2, behavior: 'smooth' }) }, [id])
 
   const hold = (way) => { // a button that walks for as long as it is held
     const off = () => eng.current?.hold(way, false)
     return { onPointerDown: (e) => { e.currentTarget.setPointerCapture(e.pointerId); eng.current?.hold(way, true) }, onPointerUp: off, onPointerCancel: off, onLostPointerCapture: off, onContextMenu: (e) => e.preventDefault(),
-      onKeyDown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); eng.current?.hold(way, true) } }, onKeyUp: off }
+      onKeyDown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); eng.current?.hold(way, true) } }, onKeyUp: off, onBlur: off }
   }
 
   return (
     <div className="mu" ref={box}>
-      <canvas ref={canvas} onWheel={onWheel} aria-label={hall ? `${hall.name}, a 3D museum hall` : 'The museum entrance in 3D'} role="img" />
+      <canvas ref={canvas} aria-label={hall ? `${hall.name}, a 3D museum hall` : 'The museum entrance in 3D'} role="img" />
       {flat && x?.photo && <img className="mu-flat" src={`/museum/${x.photo}.webp`} alt={x.title} />}
       <div className="mu-marks" aria-hidden={!pts}>
         <svg ref={lines}><path className="mu-under" /><path />{pts && pts.map((p, i) => p ? <circle key={`${x.id}${i}`} r="4" /> : <circle key={`${x.id}${i}`} r="0" />)}</svg>
         {pts && x.labels.map(([t, more], i) => pts[i] && <p key={x.id + t} ref={(el) => { marks.current[i] = el }} className="mu-mark"><b>{t}</b>{h > 1 && <span>{more}</span>}</p>)}
       </div>
-      <nav className="mu-tabs" ref={tabs} aria-label="Museum halls">
-        <button type="button" aria-current={hall ? undefined : 'page'} onClick={() => hall && enter('')}>Entrance</button>
-        {MUSEUM.map((m) => <button key={m.id} type="button" aria-current={m.id === id ? 'page' : undefined} onClick={() => m.id !== id && enter(m.id)}>{m.name}</button>)}
+      <nav className="mu-bar" aria-label="Museum halls">
+        <button type="button" className="mu-home" disabled={!hall} onClick={() => enter('')}>Art &amp; Culture Museum</button>
+        <div className="mu-pick">
+          <button type="button" aria-label="Previous hall" disabled={!hall} onClick={() => enter(MUSEUM[h - 1]?.id)}><Arrow back /></button>
+          <button type="button" className="mu-now" aria-expanded={halls} aria-controls="mu-halls" onClick={() => { setList(false); setHalls((v) => !v) }}><span>{hall ? hall.name : 'Choose a hall'}</span><Arrow down /></button>
+          <button type="button" aria-label="Next hall" disabled={h === MUSEUM.length - 1} onClick={() => enter(MUSEUM[h + 1].id)}><Arrow /></button>
+        </div>
+        <p>{hall ? `Hall ${h + 1} of ${MUSEUM.length}` : `${MUSEUM.length} halls`}</p>
       </nav>
+      {halls && <Halls id={id || ''} onClose={() => setHalls(false)} onPick={(k) => { setHalls(false); if (k !== (id || '')) enter(k) }} />}
       {!hall && !roam && <div className="mu-hello">
         <p>Walk through {MUSEUM.length} halls of Indian art and culture. Start at the door, or choose any hall above.</p>
         <div className="mu-ways"><button type="button" className="mu-go" onClick={() => go(1)}>Enter {MUSEUM[0].name}<Arrow /></button><button type="button" className="mu-free" onClick={free}>Walk freely</button></div>
@@ -281,6 +298,10 @@ export default function MuseumPage() {
         <button type="button" className="mu-pull" onClick={() => setOpen((v) => !v)} aria-expanded={open}>{open ? 'Show the hall' : 'Read more'}</button>
         {x ? <Exhibit key={x.id} x={x} i={at - 1} n={n} pointed={window.innerWidth >= 900 ? pts : null} onMap={ownMap ? () => showMap(ownMap) : null} /> : <HallEnd key={hall.id} hall={hall} onMap={() => showMap(sitesMap(hall))} />}
       </aside>}
+      {x && !roam && !map && !flat && <div className={`mu-zoomer${near ? ' is-near' : ''}`}>
+        <button type="button" aria-label="Zoom in" onClick={() => eng.current?.zoom(1.6)}>+</button>
+        <button type="button" aria-label="Zoom out" disabled={!zoomed} onClick={() => eng.current?.zoom(1 / 1.6)}>−</button>
+      </div>}
       {roam && <div className="mu-roam">
         {ahead > 0 && hall?.exhibits[ahead - 1] && <button type="button" className="mu-go" onClick={() => go(ahead)}>Read: {hall.exhibits[ahead - 1].title}</button>}
         {!walked && <p>{matchMedia('(pointer: coarse)').matches ? 'Tap the floor to walk there. Drag to look around.' : 'Click the floor, or use the arrow keys, to walk. Drag to look around.'}</p>}

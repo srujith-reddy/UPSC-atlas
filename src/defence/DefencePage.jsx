@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { getData } from '../getData.js'
 import { Link } from 'react-router-dom'
 import { UPDATED, SOURCES } from './content.js'
@@ -6,10 +6,12 @@ import { SECTIONS } from './chapters.js'
 import { Widget } from './widgets.jsx'
 import { PyqContext, PyqCard, Rich, TermSeen, usePyqs } from './shared.jsx'
 import { lookup } from './glossary.js'
+import { useMedia } from '../useMedia.js'
 import './defence.css'
 
 // Defence technology for UPSC Prelims: a dense reference handbook. Each chapter is a two-column grid of
 // titled tables and fact cards, with that chapter's PYQs as chips in its header.
+// On phones the chapters are folded and one is open at a time: the page is then a list of chapters, not 160 screens.
 
 const TABLES = SECTIONS.reduce((n, s) => n + s.blocks.filter((b) => b.t === 'table' || b.t === 'facts').length, 0)
 
@@ -18,6 +20,10 @@ export default function DefencePage() {
   const [openId, setOpenId] = useState(null)
   const [active, setActive] = useState(SECTIONS[0].id)
   const navRef = useRef(null)
+  const phone = useMedia('(max-width: 760px)')
+  const [chapter, setChapter] = useState(() => { const id = window.location.hash.slice(1); return SECTIONS.some((s) => s.id === id) ? id : null }) // the one open on a phone
+  const jump = useRef(Boolean(chapter)) // after the next draw, go to the top of the open chapter
+  const here = phone ? chapter : active
 
   useEffect(() => {
     let live = true
@@ -39,13 +45,29 @@ export default function DefencePage() {
   // keep the active chip in view in the chapter bar
   useEffect(() => {
     const bar = navRef.current
-    const chip = bar?.querySelector(`[data-id="${active}"]`)
+    const chip = bar?.querySelector(`[data-id="${here}"]`)
     if (chip && bar.scrollWidth > bar.clientWidth) bar.scrollTo({ left: chip.offsetLeft - bar.clientWidth / 2 + chip.clientWidth / 2, behavior: 'smooth' })
-  }, [active])
+  }, [here])
 
-  const ctx = useMemo(() => ({ list: pyqs, byId: new Map(pyqs.map((q) => [q.id, q])), open: setOpenId }), [pyqs])
+  const show = (id) => {
+    setChapter(id)
+    jump.current = true
+    history.replaceState(history.state, '', `#${id}`)
+  }
+  useEffect(() => {
+    if (!jump.current) return
+    jump.current = false
+    document.getElementById(chapter)?.scrollIntoView({ behavior: 'instant', block: 'start' })
+  }, [chapter])
+
+  const ctx = useMemo(() => ({ list: pyqs, byId: new Map(pyqs.map((q) => [q.id, q])), open: setOpenId, show: phone ? show : null }), [pyqs, phone])
   const go = (id) => (e) => {
     e.preventDefault()
+    if (phone) {
+      if (id === chapter) document.getElementById(id)?.scrollIntoView({ block: 'start' })
+      else show(id)
+      return
+    }
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
     history.replaceState(null, '', `#${id}`)
   }
@@ -69,7 +91,7 @@ export default function DefencePage() {
 
         <nav className="dfn-bar" aria-label="Chapters" ref={navRef}>
           {SECTIONS.map((s, i) => (
-            <a key={s.id} href={`#${s.id}`} data-id={s.id} className={active === s.id ? 'is-on' : ''} onClick={go(s.id)}>
+            <a key={s.id} href={`#${s.id}`} data-id={s.id} className={here === s.id ? 'is-on' : ''} onClick={go(s.id)}>
               <span>{i + 1}</span>{s.short}
             </a>
           ))}
@@ -79,16 +101,27 @@ export default function DefencePage() {
           {SECTIONS.map((s, i) => {
             const pyq = s.blocks.find((b) => b.t === 'pyq')
             const rest = s.blocks.filter((b) => b.t !== 'pyq')
+            const open = !phone || chapter === s.id, next = SECTIONS[i + 1]
             return (
-              <section key={s.id} id={s.id} className="dfn-sec">
+              <section key={s.id} id={s.id} className={`dfn-sec${phone ? ' is-fold' : ''}${open ? ' is-open' : ''}`}>
                 <div className="dfn-sec__head">
                   <span className="dfn-sec__n">{String(i + 1).padStart(2, '0')}</span>
-                  <h2>{s.title}</h2>
-                  {pyq?.ids?.length > 0 && <PyqChips ids={pyq.ids} />}
+                  <h2>{phone
+                    ? <button type="button" className="dfn-sec__fold" aria-expanded={open} aria-controls={`${s.id}-body`}
+                        onClick={() => { if (!open) { show(s.id); return } setChapter(null); history.replaceState(history.state, '', window.location.pathname) }}>
+                        {s.title}
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="m6 9 6 6 6-6" /></svg>
+                      </button>
+                    : s.title}</h2>
+                  {open && pyq?.ids?.length > 0 && <PyqChips ids={pyq.ids} />}
                 </div>
-                <div className="dfn-grid">
-                  {rest.map((b, j) => <Block key={j} b={b} />)}
-                </div>
+                <Fold id={`${s.id}-body`} shut={!open} onFound={() => setChapter(s.id)}>
+                  {phone && <InThisChapter id={s.id} blocks={rest} />}
+                  <div className="dfn-grid">
+                    {rest.map((b, j) => <Block key={j} b={b} at={`${s.id}-${j}`} />)}
+                  </div>
+                  {phone && next && <button type="button" className="btn dfn-next" onClick={() => show(next.id)}>Next: {next.short}</button>}
+                </Fold>
               </section>
             )
           })}
@@ -106,13 +139,43 @@ export default function DefencePage() {
   )
 }
 
+// A folded chapter stays in the page, so the browser's own search still finds its words (and opens it, where the browser can).
+function Fold({ id, shut, onFound, children }) {
+  const box = useRef(null)
+  const found = useRef(onFound)
+  found.current = onFound
+  useLayoutEffect(() => {
+    const el = box.current
+    if (shut) el.setAttribute('hidden', 'until-found')
+    else el.removeAttribute('hidden')
+  }, [shut])
+  useEffect(() => {
+    const el = box.current, on = () => found.current()
+    el.addEventListener('beforematch', on)
+    return () => el.removeEventListener('beforematch', on)
+  }, [])
+  return <div id={id} ref={box} className="dfn-fold">{children}</div>
+}
+
+// what a card is called, for the row of links at the top of an open chapter
+const cardName = (b) => b.t === 'basics' ? 'Basics' : b.t === 'trap' ? 'Common traps' : b.t === 'mnemonic' ? 'Remember' : b.title
+function InThisChapter({ id, blocks }) {
+  const cards = blocks.map((b, j) => [cardName(b), `${id}-${j}`]).filter(([name]) => name)
+  if (cards.length < 4) return null
+  return (
+    <nav className="dfn-in" aria-label="In this chapter">
+      {cards.map(([name, to]) => <button key={to} type="button" onClick={() => document.getElementById(to)?.scrollIntoView({ block: 'start' })}>{name}</button>)}
+    </nav>
+  )
+}
+
 /* ---------------------------------------------------------------- blocks */
 
 // each card underlines a hard word only the first time it appears in that card
-function Card({ title, wide, className = '', children }) {
+function Card({ id, title, wide, className = '', children }) {
   return (
     <TermSeen.Provider value={new Map()}>
-      <article className={`dfn-card${wide ? ' is-wide' : ''} ${className}`}>
+      <article id={id} className={`dfn-card${wide ? ' is-wide' : ''} ${className}`}>
         {title && <h3 className="dfn-card__title">{title}</h3>}
         {children}
       </article>
@@ -180,13 +243,13 @@ function TermTip() {
   )
 }
 
-function Block({ b }) {
+function Block({ b, at }) {
   switch (b.t) {
     case 'lead': return <TermSeen.Provider value={new Map()}><p className="dfn-lead is-wide"><Rich text={b.text} /></p></TermSeen.Provider>
     case 'table': {
       const wide = b.wide ?? b.head.length >= 4
       return (
-        <Card title={b.title} wide={wide} className={b.head.length >= 4 ? 'dfn-card--stack' : ''}>
+        <Card id={at} title={b.title} wide={wide} className={b.head.length >= 4 ? 'dfn-card--stack' : ''}>
           <div className="dfn-tbl">
             <table>
               <thead><tr>{b.head.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>
@@ -198,29 +261,29 @@ function Block({ b }) {
       )
     }
     case 'basics': return (
-      <Card title="First, the basics in plain words" wide className="dfn-card--basics">
+      <Card id={at} title="First, the basics in plain words" wide className="dfn-card--basics">
         <div className="dfn-basics">
           {b.items.map(([k, v]) => <div key={k}><h4>{k}</h4><p><Rich text={v} /></p></div>)}
         </div>
       </Card>
     )
     case 'facts': return (
-      <Card title={b.title} wide={b.wide}>
+      <Card id={at} title={b.title} wide={b.wide}>
         <dl className="dfn-kv">{b.rows.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><Rich text={v} /></dd></div>)}</dl>
       </Card>
     )
     case 'list': return (
-      <Card title={b.title} wide={b.wide}>
+      <Card id={at} title={b.title} wide={b.wide}>
         <ul className="dfn-list">{b.items.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
       </Card>
     )
     case 'trap': return (
-      <Card title="How UPSC twists it" className="dfn-card--trap">
+      <Card id={at} title="How UPSC twists it" className="dfn-card--trap">
         <ul className="dfn-list">{b.items.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
       </Card>
     )
     case 'mnemonic': return (
-      <Card title="Remember" className="dfn-card--mnemonic">
+      <Card id={at} title="Remember" className="dfn-card--mnemonic">
         <p className="dfn-card__p"><Rich text={b.text} /></p>
       </Card>
     )

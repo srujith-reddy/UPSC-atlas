@@ -11,10 +11,11 @@ import { lookOf } from './looks.js'
 import { SIZES } from '../sizes.js'
 
 const W = 8.4, H = 4.7, EYE = 1.62, MID = 1.86
+const UNDER = 0.8 // walls go on below the floor, so the blurred reflection at their foot finds wall and not darkness
 const clamp = THREE.MathUtils.clamp, lerp = THREE.MathUtils.lerp, smooth = THREE.MathUtils.smoothstep
 const ease = (t) => t * t * t * (t * (t * 6 - 15) + 10)
 
-export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor }) {
+export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor, onStep, onZoom }) {
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   const small = Math.min(window.innerWidth, window.innerHeight) < 600
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' })
@@ -33,7 +34,7 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
   scene.environmentIntensity = 0.3
   scene.add(new THREE.HemisphereLight('#fff1de', '#8a7058', 0.9)) // for frames, rails and lamps; the walls have their own light
   const key = new THREE.DirectionalLight('#ffe3bd', 1.1); key.position.set(0, 5, 2); scene.add(key)
-  const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 60)
+  const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 130)
 
   // floor reflection: the hall is drawn once more from below, smaller, and blurred by the roughness of the stone
   const mirror = new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter })
@@ -50,6 +51,8 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
   const cam = { p: new THREE.Vector3(0, EYE, 4), yaw: 0, pitch: 0, fov: 45, fx: 0.5, fy: 0.5 }
   const look = { yaw: 0, pitch: 0, ty: 0, tp: 0 }
   let move = null
+  // zooming into a picture: k times larger, x and y are how far the middle of the view has slid over it, in pixels; t.. are where it is going
+  const zoom = { k: 1, x: 0, y: 0, tk: 1, tx: 0, ty: 0 }, MOST = 6
   // walking freely: keys or a press on the floor move the visitor, dragging turns the head
   let roam = false, target = null, ahead = 0, turn = 0, atDoor = false
   const held = {}, vel = new THREE.Vector3(), want = new THREE.Vector3()
@@ -75,37 +78,39 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
 
   // the walls are built in pieces, one for each lamp on that side
   function shell(h, len, z0, lamps, width = W, height = H) {
-    const { look: k } = h
+    const { look: k } = h, over = k.rock ? 1 : 0.04 // walls, floor and ceiling run on behind each other, or the swelling rock leaves black gaps at the edges
     lampLight.uTall.value = height
     const wallM = keep(h, surface(k.wall, k.paint, { relief: k.rock ? 1.5 : 1 }))
-    const mid = z0 - len / 2, size = k.rock ? 2.8 : k.wall === 'plastered_wall_04' ? 2.4 : k.wall === 'marble_01' ? 3.2 : 2.2
+    const mid = z0 - len / 2, tall = height + over + UNDER, size = k.rock ? 2.8 : k.wall === 'plastered_wall_04' ? 2.4 : k.wall === 'marble_01' ? 3.2 : 2.2
     for (const s of [-1, 1]) {
       const mine = lamps.filter((l) => l.side === s).sort((a, b) => b.z - a.z)
       let from = z0
       for (let i = 0; i < Math.max(1, mine.length); i++) {
         const to = i < mine.length - 1 ? (mine[i].z + mine[i + 1].z) / 2 : z0 - len, w = from - to
-        const geo = k.rock ? rockPlane(w, height, s * 3 + 5, 0.42, s < 0 ? -from : to) : new THREE.PlaneGeometry(w, height)
-        const m = mesh(h, lampOf(tile(geo, w, height, size, s < 0 ? -from : to), mine[i]?.lamp, mine[i]?.target), wallM, s * width / 2, height / 2, (from + to) / 2); m.rotation.y = -s * Math.PI / 2
+        const geo = k.rock ? rockPlane(w, tall, s * 3 + 5, 0.42, s < 0 ? -from : to) : new THREE.PlaneGeometry(w, tall)
+        const m = mesh(h, lampOf(tile(geo, w, tall, size, s < 0 ? -from : to), mine[i]?.lamp, mine[i]?.target), wallM, s * width / 2, tall / 2 - UNDER, (from + to) / 2); m.rotation.y = -s * Math.PI / 2
         from = to
       }
-      if (!k.rock) mesh(h, new THREE.BoxGeometry(0.03, 0.13, len), h.metal, s * (width / 2 - 0.015), 0.065, mid)
+      if (!k.rock) mesh(h, new THREE.BoxGeometry(0.03, 0.13 + UNDER, len), h.metal, s * (width / 2 - 0.015), (0.13 - UNDER) / 2, mid)
     }
+    const wide = width + over * 2, long = len + over * 2
     const ceilM = keep(h, k.rock ? surface(k.wall, '#b9a490', { flat: true, sky: 0.3 }) : surface(null, '#857d74', { flat: true, sky: 0.3 }))
-    const ceil = mesh(h, lampOf(k.rock ? tile(rockPlane(width, len, 9, 0.5), width, len, size) : new THREE.PlaneGeometry(width, len)), ceilM, 0, height, mid); ceil.rotation.x = Math.PI / 2
+    const ceil = mesh(h, lampOf(k.rock ? tile(rockPlane(wide, long, 9, 0.5), wide, long, size) : new THREE.PlaneGeometry(wide, long)), ceilM, 0, height, mid); ceil.rotation.x = Math.PI / 2
     if (!k.rock) for (let z = z0 - 1.2; z > z0 - len; z -= 2.4) mesh(h, h.beamGeo ||= lampOf(new THREE.BoxGeometry(width, 0.16, 0.14)), h.beamM ||= keep(h, surface(null, '#5d5349', { flat: true, sky: 0.3 })), 0, height - 0.08, z)
     const fl = keep(h, surface(k.floor, k.floor === 'herringbone_parquet' ? '#b99a7c' : k.floor === 'clay_floor_001' ? '#c8b09a' : '#d6cfc5', { mirror: mu, flat: true, sky: 0.4 }))
-    h.floor = mesh(h, lampOf(tile(new THREE.PlaneGeometry(width, len), width, len, k.floor.startsWith('granite') ? 2.4 : 2)), fl, 0, 0, mid); h.floor.rotation.x = -Math.PI / 2
+    h.floor = mesh(h, lampOf(tile(new THREE.PlaneGeometry(wide, long), wide, long, k.floor.startsWith('granite') ? 2.4 : 2)), fl, 0, 0, mid); h.floor.rotation.x = -Math.PI / 2
     h.shine = k.floor === 'clay_floor_001' ? 0.28 : k.floor === 'herringbone_parquet' ? 0.75 : 1
     return { wallM, size }
   }
 
   function doorway(h, z, back, name, sub, wallM, size, width = W, height = H) { // a wall across the hall with an opening
-    const dw = 2.5, dh = 3.05, side = (width - dw) / 2
+    const dw = 2.5, dh = 3.05, over = h.look.rock ? 1 : 0.04, side = (width - dw) / 2 + over, tall = height + over
     const face = back ? Math.PI : 0, lamp = new THREE.Vector3(0, height - 0.3, z + (back ? -1.9 : 1.9)), aim = new THREE.Vector3(0, 2.6, z)
-    for (const s of [-1, 1]) { const m = mesh(h, lampOf(tile(new THREE.PlaneGeometry(side, height), side, height, size), lamp, aim), wallM, s * (dw + side) / 2, height / 2, z); m.rotation.y = face }
-    const top = mesh(h, lampOf(tile(new THREE.PlaneGeometry(dw, height - dh), dw, height - dh, size), lamp, aim), wallM, 0, (height + dh) / 2, z); top.rotation.y = face
+    for (const s of [-1, 1]) { const m = mesh(h, lampOf(tile(new THREE.PlaneGeometry(side, tall + UNDER), side, tall + UNDER, size), lamp, aim), wallM, s * (dw + side) / 2, (tall - UNDER) / 2, z); m.rotation.y = face }
+    const top = mesh(h, lampOf(tile(new THREE.PlaneGeometry(dw, tall - dh), dw, tall - dh, size), lamp, aim), wallM, 0, (tall + dh) / 2, z); top.rotation.y = face
     for (const s of [-1, 1]) mesh(h, new THREE.BoxGeometry(0.12, dh + 0.12, 0.34), h.frame, s * (dw / 2 + 0.06), (dh + 0.12) / 2, z)
     mesh(h, new THREE.BoxGeometry(dw, 0.12, 0.34), h.frame, 0, dh + 0.06, z)
+    mesh(h, new THREE.BoxGeometry(dw + 0.24, UNDER + 0.02, 0.34), h.frame, 0, 0.01 - UNDER / 2, z) // the sill
     const t = keep(h, print([{ text: name, size: 84, weight: 700, colour: '#f6ead2', max: 1 }, ...(sub ? [{ text: sub, size: 44, weight: 500, colour: '#d9c7a4', max: 1, gap: 6 }] : [])], { w: 1400, h: 230, top: 12 }))
     const sign = mesh(h, new THREE.PlaneGeometry(4.2, 0.69), keep(h, new THREE.MeshBasicMaterial({ map: t, transparent: true, toneMapped: false })), 0, dh + 0.62, z + (back ? -0.2 : 0.2)); sign.rotation.y = face
     return { dw, dh }
@@ -178,18 +183,20 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
       if (!changed || !i) return
       const z = zs[i] + 1.8
       {
-        mesh(h, lampOf(new THREE.BoxGeometry(W, 0.42, 0.3)), wallM, 0, H - 0.21, z)
-        for (const s of [-1, 1]) mesh(h, lampOf(new THREE.BoxGeometry(0.2, H, 0.3)), wallM, s * (W / 2 - 0.1), H / 2, z)
+        const over = h.look.rock ? 1 : 0
+        mesh(h, lampOf(new THREE.BoxGeometry(W + over * 2, 0.42 + over, 0.3)), wallM, 0, H - 0.21 + over / 2, z)
+        for (const s of [-1, 1]) mesh(h, lampOf(new THREE.BoxGeometry(0.2 + over, H, 0.3)), wallM, s * (W / 2 - 0.1 + over / 2), H / 2, z)
       }
       const t = keep(h, print([{ text: x.room, size: 72, weight: 700, max: 1 }], { w: 1024, h: 120, top: 0 }))
       mesh(h, new THREE.PlaneGeometry(2.9, 0.34), keep(h, new THREE.MeshBasicMaterial({ map: t, transparent: true, toneMapped: false })), 0, H - 0.21, z + 0.16)
     })
     doorway(h, end, false, spec.next?.name || 'Entrance hall', '', wallM, size)
-    // through the door: the first work of the next hall
-    const view = keep(h, new THREE.MeshBasicMaterial({ color: '#0d0b09', toneMapped: false })), door = mesh(h, new THREE.PlaneGeometry(2.5, 3.05), view, 0, 1.525, end - 0.12); door.userData.stop = n + 2
+    // through the door: the first work of the next hall, or the lit stone of the entrance
+    const stone = (z, way) => lampOf(tile(new THREE.PlaneGeometry(2.5, 3.05), 2.5, 3.05, 2.6), new THREE.Vector3(0, 2.95, z + way * 1.7), new THREE.Vector3(0, 1.4, z))
+    const view = spec.next?.photo ? keep(h, new THREE.MeshBasicMaterial({ color: '#0d0b09', toneMapped: false })) : keep(h, surface('marble_01', '#d8cbb6')), door = mesh(h, spec.next?.photo ? new THREE.PlaneGeometry(2.5, 3.05) : stone(end - 0.12, 1), view, 0, 1.525, end - 0.12); door.userData.stop = n + 2
     if (spec.next?.photo) h.frames.push({ w: 0, pic: view, photo: spec.next.photo, z: end, crop: 2.5 / 3.05, always: true })
     doorway(h, z0, true, spec.prev?.name || 'Entrance hall', '', wallM, size)
-    const behind = keep(h, new THREE.MeshBasicMaterial({ color: '#0d0b09', toneMapped: false })), gate = mesh(h, new THREE.PlaneGeometry(2.5, 3.05), behind, 0, 1.525, z0 + 0.12); gate.rotation.y = Math.PI; gate.userData.stop = -1
+    const behind = spec.prev?.photo ? keep(h, new THREE.MeshBasicMaterial({ color: '#0d0b09', toneMapped: false })) : keep(h, surface('marble_01', '#d8cbb6')), gate = mesh(h, spec.prev?.photo ? new THREE.PlaneGeometry(2.5, 3.05) : stone(z0 + 0.12, -1), behind, 0, 1.525, z0 + 0.12); gate.rotation.y = Math.PI; gate.userData.stop = -1
     if (spec.prev?.photo) h.frames.push({ w: 0, pic: behind, photo: spec.prev.photo, z: z0, crop: 2.5 / 3.05, always: true })
     h.walk = { x: W / 2 - 1.15, far: end + 0.6, near: z0 - 0.6, door: 1.15, back: true }
     h.stops.push({ pos: new THREE.Vector3(0, EYE, end + 6.2), to: new THREE.Vector3(0, 2.05, end), w: 4.4, h: 3.9 })
@@ -251,8 +258,8 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     const h = start('lobby'), width = 11, height = 5.6, len = 13, z0 = 8
     h.id = 'lobby'
     const { wallM, size } = shell(h, len, z0, [-1, 1].flatMap((side) => [-2, -5.2, -8.4].map((d) => { const z = z0 + d; return { side, z, target: new THREE.Vector3(side * 5.5, 1.9, z), lamp: new THREE.Vector3(side * 3.6, height - 0.3, z) } })), width, height), back = z0 - len
-    for (const s of [-1, 1]) mesh(h, lampOf(tile(new THREE.PlaneGeometry(width / 2, height), width / 2, height, size, s < 0 ? 0 : width / 2), new THREE.Vector3(s * 1.9, height - 0.3, back + 2.2), new THREE.Vector3(s * 1.9, 2.7, back)), wallM, s * width / 4, height / 2, back)
-    for (const s of [-1, 1]) { const m = mesh(h, lampOf(tile(new THREE.PlaneGeometry(width / 2, height), width / 2, height, size), new THREE.Vector3(s * 2.4, height - 0.3, z0 - 2.2), new THREE.Vector3(s * 2.4, 2.4, z0)), wallM, s * width / 4, height / 2, z0); m.rotation.y = Math.PI }
+    for (const s of [-1, 1]) mesh(h, lampOf(tile(new THREE.PlaneGeometry(width / 2, height + UNDER), width / 2, height + UNDER, size, s < 0 ? 0 : width / 2), new THREE.Vector3(s * 1.9, height - 0.3, back + 2.2), new THREE.Vector3(s * 1.9, 2.7, back)), wallM, s * width / 4, (height - UNDER) / 2, back)
+    for (const s of [-1, 1]) { const m = mesh(h, lampOf(tile(new THREE.PlaneGeometry(width / 2, height + UNDER), width / 2, height + UNDER, size), new THREE.Vector3(s * 2.4, height - 0.3, z0 - 2.2), new THREE.Vector3(s * 2.4, 2.4, z0)), wallM, s * width / 4, (height - UNDER) / 2, z0); m.rotation.y = Math.PI }
     h.walk = { x: 3.5, far: back + 0.9, near: z0 - 0.9, door: 1.4, back: false }
     stoneGate(h, back)
     spec.doors.forEach((d, i) => {
@@ -305,7 +312,7 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
   }
   function moveTo(i, quick) {
     const spin = cam.yaw + look.yaw
-    roam = false; target = null; ring.visible = false; canvas.style.touchAction = ''
+    roam = false; target = null; ring.visible = false; release(); unzoom()
     const to = poseOf(i), from = { p: cam.p.clone(), yaw: Math.atan2(Math.sin(spin), Math.cos(spin)), pitch: cam.pitch + look.pitch, fov: cam.fov, fx: cam.fx, fy: cam.fy }
     look.yaw = look.pitch = look.ty = look.tp = 0
     while (to.yaw - from.yaw > Math.PI) to.yaw -= Math.PI * 2
@@ -316,6 +323,26 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     if (dist < 0.05 && Math.abs(to.yaw - from.yaw) < 0.01 && !quick && !still) move.time = 0.8
     wake()
   }
+  const release = () => { for (const k in held) held[k] = false }
+
+  // ---- zoom --------------------------------------------------------------------------------------------------------
+  const onWork = () => !roam && !move && !!hall?.frames[at - 1]?.g && !hall.frames[at - 1].always
+  function unzoom() { if (zoom.tk === 1) return; zoom.tk = 1; zoom.tx = zoom.ty = 0; onZoom?.(1); wake() }
+  function limit() { // the middle of the view stays on the picture
+    let hx = size.w / 2, hy = size.h / 2
+    if (onWork()) { const s = hall.stops[at], half = size.h / 2 / (s.to.distanceTo(s.pos) * Math.tan(THREE.MathUtils.degToRad(cam.fov / 2))); hx = s.w / 2 * half; hy = s.h / 2 * half }
+    const f = 1 - 1 / zoom.tk
+    zoom.tx = clamp(zoom.tx, -hx * f, hx * f); zoom.ty = clamp(zoom.ty, -hy * f, hy * f)
+  }
+  function zoomBy(f, px = cam.fx * size.w, py = cam.fy * size.h) { // what is under (px, py) stays there
+    let k = clamp(zoom.tk * f, 1, MOST); if (k < 1.03) k = 1
+    if (k === zoom.tk) return
+    const a = 1 / zoom.tk - 1 / k
+    zoom.tx += (px - cam.fx * size.w) * a; zoom.ty += (py - cam.fy * size.h) * a; zoom.tk = k
+    if (k === 1) zoom.tx = zoom.ty = 0; else { if (!roam) look.ty = look.tp = 0; target = null; ring.visible = false }
+    limit(); onZoom?.(k); wake()
+  }
+  const slide = (dx, dy) => { zoom.tx -= dx / zoom.tk; zoom.ty -= dy / zoom.tk; limit(); wake() }
   function stepMove(dt) {
     move.t = Math.min(1, move.t + dt / move.time)
     const { from: a, to: b, t } = move, e = ease(t)
@@ -337,11 +364,12 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
   function setRoam() {
     if (roam || !hall) return
     cam.yaw += look.yaw; cam.pitch += look.pitch; look.yaw = look.pitch = look.ty = look.tp = 0
+    release(); unzoom()
     roam = true; close = false; move = null; target = null; atDoor = false; ahead = 0; vel.set(0, 0, 0)
-    canvas.style.touchAction = 'none'; onRoam?.(true); wake()
+    onRoam?.(true); wake()
   }
   const inside = (v3) => { const k = hall.walk; v3.x = clamp(v3.x, -k.x, k.x); v3.z = clamp(v3.z, k.far, k.near); return v3 }
-  function walkTo(x, z) { target = inside(new THREE.Vector3(x, EYE, z)); ring.position.set(target.x, 0.012, target.z); ring.visible = true; wake() }
+  function walkTo(x, z) { unzoom(); target = inside(new THREE.Vector3(x, EYE, z)); ring.position.set(target.x, 0.012, target.z); ring.visible = true; wake() }
   function stepWalk(dt) {
     const k = hall.walk, t = Math.min(dt, 0.25), spin = (held.left ? 1 : 0) - (held.right ? 1 : 0)
     turn = lerp(turn, spin * 1.5, 1 - Math.exp(-t * 9)); look.ty += turn * t; look.yaw += turn * t
@@ -394,7 +422,8 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     camera.position.copy(cam.p)
     camera.rotation.set(cam.pitch + look.pitch, cam.yaw + look.yaw, 0, 'YXZ')
     camera.fov = cam.fov; camera.aspect = size.w / size.h
-    camera.setViewOffset(size.w, size.h, (0.5 - cam.fx) * size.w, (0.5 - cam.fy) * size.h, size.w, size.h)
+    const k = zoom.k, slip = (f, full, mid) => ((0.5 - f) * full + f * full * (1 - 1 / k) + mid) * k
+    camera.setViewOffset(size.w * k, size.h * k, slip(cam.fx, size.w, zoom.x), slip(cam.fy, size.h, zoom.y), size.w, size.h)
     camera.updateProjectionMatrix(); camera.updateMatrixWorld()
   }
   const flip = new THREE.Matrix4().makeScale(1, -1, 1), bias = new THREE.Matrix4().set(0.5, 0, 0, 0.5, 0, 0.5, 0, 0.5, 0, 0, 0.5, 0.5, 0, 0, 0, 1)
@@ -430,13 +459,15 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     const walking = roam && !!stepWalk(dt); if (walking) busy = true
     const ly = look.ty - look.yaw, lp = look.tp - look.pitch
     if (Math.abs(ly) + Math.abs(lp) > 0.0004) { const k = 1 - Math.exp(-dt * 7); look.yaw += ly * k; look.pitch += lp * k; busy = true }
+    const zooming = Math.abs(zoom.tk / zoom.k - 1) > 0.0015 || Math.abs(zoom.tx - zoom.x) + Math.abs(zoom.ty - zoom.y) > 0.2
+    if (zooming) { const k = still ? 1 : 1 - Math.exp(-dt * 12); zoom.k = lerp(zoom.k, zoom.tk, k); zoom.x = lerp(zoom.x, zoom.tx, k); zoom.y = lerp(zoom.y, zoom.ty, k); busy = true } else { zoom.k = zoom.tk; zoom.x = zoom.tx; zoom.y = zoom.ty }
     place()
     const more = light(now, dt)
-    const calm = !move && !walking && Math.abs(look.ty - look.yaw) + Math.abs(look.tp - look.pitch) < 0.0004
+    const calm = !move && !walking && !zooming && Math.abs(look.ty - look.yaw) + Math.abs(look.tp - look.pitch) < 0.0004
     sharp(calm ? full : ratio)
     if (calm || (odd = !odd)) reflect()
     renderer.render(scene, camera)
-    onFrame?.({ moving: !!move, at, project, roam, ahead, walking: vel.lengthSq() > 0.2 })
+    onFrame?.({ moving: !!move || zoom.k > 1.02, at, project, roam, ahead, walking: vel.lengthSq() > 0.2 })
     // a slow machine gets fewer pixels, never a slower walk
     if ((move || walking) && !slept && dt > 0.002) { pace = lerp(pace, dt, 0.12); if (++count > 14 && pace > 0.036 && ratio > 0.75) { ratio = Math.max(0.75, ratio * 0.82); count = 0; pace = 0.02 } }
     if (busy || more) raf = requestAnimationFrame(frame); else last = 0
@@ -450,6 +481,7 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     renderer.setSize(r.width, r.height, false)
     mirror.setSize(Math.round(r.width * 0.42), Math.round(r.height * 0.42))
     if (hall && !roam) { if (move) move.to = poseOf(at); else { Object.assign(cam, poseOf(at)) } }
+    if (zoom.tk > 1) limit()
     wake()
   }
   const ro = new ResizeObserver(resize); ro.observe(canvas.parentElement)
@@ -464,25 +496,65 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     if (pic && (!floor || pic.distance < floor.distance)) return { stop: pic.object.userData.stop }
     return floor && floor.distance < 22 ? { floor: floor.point } : null
   }
-  const down = (e) => { drag = { x: e.clientX, y: e.clientY, yaw: look.ty, pitch: look.tp, far: false }; canvas.setPointerCapture(e.pointerId) }
-  const drop0 = () => { drag = null }
+  const spot = (x, y) => { const r = canvas.getBoundingClientRect(); return [x - r.left, y - r.top] }
+  const fingers = new Map(); let pinch = null
+  const hold0 = (p, far) => { drag = { x: p.x, y: p.y, lx: p.x, ly: p.y, yaw: look.ty, pitch: look.tp, far } }
+  const span = () => { const [a, b] = [...fingers.values()]; return { d: Math.max(20, Math.hypot(a.x - b.x, a.y - b.y)), x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 } }
+  const down = (e) => {
+    canvas.setPointerCapture(e.pointerId); fingers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+    if (fingers.size === 2) { drag = null; pinch = span() } else if (fingers.size === 1) hold0({ x: e.clientX, y: e.clientY }, false)
+  }
+  const lift = (e) => { // true while other fingers stay down, or after a pinch
+    const two = !!pinch; fingers.delete(e.pointerId)
+    if (two && fingers.size < 2) { pinch = null; const p = [...fingers.values()][0]; if (p) hold0(p, true); else drag = null }
+    return two
+  }
+  const drop0 = (e) => { lift(e); if (!fingers.size) drag = null }
   const go = (e) => {
+    if (fingers.has(e.pointerId)) fingers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+    if (pinch) {
+      if (fingers.size < 2 || move) return
+      const s = span(); if (roam || onWork()) { zoomBy(s.d / pinch.d, ...spot(s.x, s.y)); if (zoom.tk > 1) slide(s.x - pinch.x, s.y - pinch.y) }
+      pinch = s; return
+    }
     if (!drag) { if (e.pointerType === 'mouse') canvas.style.cursor = hit(e) ? 'pointer' : 'grab'; return }
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y
     if (Math.hypot(dx, dy) > 6) drag.far = true
     if (!drag.far || move) return
+    if (zoom.tk > 1) { slide(e.clientX - drag.lx, e.clientY - drag.ly); drag.lx = e.clientX; drag.ly = e.clientY; drag.yaw = look.ty - dx * (roam ? 0.0042 : 0.0032); drag.pitch = look.tp - dy * (roam ? 0.003 : 0.0024); return } // a large picture slides under the hand
     if (roam) { look.ty = drag.yaw + dx * 0.0042; look.tp = clamp(drag.pitch + dy * 0.003, -0.75 - cam.pitch, 0.75 - cam.pitch) }
     else { look.ty = clamp(drag.yaw + dx * 0.0032, -1.5, 1.5); look.tp = clamp(drag.pitch + dy * 0.0024, -0.5, 0.5) }
     wake()
   }
-  const up = (e) => { const d = drag; drag = null; if (d && !d.far) { const s = hit(e); if (s?.stop) onPick?.(s.stop); else if (s?.floor) { setRoam(); walkTo(s.floor.x, s.floor.z) } } }
+  const up = (e) => { if (lift(e)) return; const d = drag; drag = null; if (d && !d.far) { const s = hit(e)
+    if (!roam && !move && s?.stop === at && onWork() && (close || zoom.tk > 1)) { if (zoom.tk > 1) unzoom(); else zoomBy(2.5, ...spot(e.clientX, e.clientY)); return } // the picture in full view: a press makes it larger, the next one puts it back
+    if (zoom.tk > 1) return unzoom()
+    if (s?.stop) onPick?.(s.stop); else if (s?.floor) { setRoam(); walkTo(s.floor.x, s.floor.z) } } }
   canvas.addEventListener('pointerdown', down); canvas.addEventListener('pointermove', go); canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', drop0)
-  const seen = () => { if (!document.hidden) { last = 0; wake() } }
+  // the wheel (or two fingers on a touchpad) makes the picture larger. Only in a free walk does it walk
+  let rolled = 0, rolling = ''
+  const roll = (e) => {
+    e.preventDefault()
+    if (!hall || move) return
+    const d = clamp(e.deltaY * (e.deltaMode === 1 ? 32 : e.deltaMode === 2 ? 300 : 1), -140, 140), fresh = e.timeStamp - rolled > 260; rolled = e.timeStamp
+    if (fresh) rolling = ''
+    const f = ahead && hall.frames[ahead - 1], by = f && Math.hypot(f.side * W / 2 - cam.p.x, f.z - cam.p.z) < 4.2
+    if (zoom.tk > 1 || e.ctrlKey || onWork() || (roam && by && d < 0 && rolling !== 'walk')) { rolling = 'zoom'; if (roam || onWork()) zoomBy(Math.exp(-d * (e.ctrlKey ? 0.011 : 0.0024)), ...spot(e.clientX, e.clientY)); return }
+    if (rolling === 'zoom') return // the same turn that made the picture small again does not walk on
+    if (roam) { rolling = 'walk'; nudge(clamp(d * 0.012, -1.6, 1.6)) } else if (fresh && d > 0) onStep?.()
+  }
+  const noPage = (e) => e.preventDefault() // iPhone: two fingers must not enlarge the whole page
+  canvas.style.touchAction = 'none'; canvas.addEventListener('wheel', roll, { passive: false }); canvas.addEventListener('gesturestart', noPage)
+  function nudge(d) { // never far ahead of the feet, or one long swipe would walk down the whole hall
+    const yaw = cam.yaw + look.yaw, to = (target || cam.p).clone(); to.x -= Math.sin(yaw) * d; to.z -= Math.cos(yaw) * d
+    const way = to.sub(cam.p).setY(0).clampLength(0, 2.2); walkTo(cam.p.x + way.x, cam.p.z + way.z); ring.visible = false
+  }
+  const seen = () => { if (document.hidden) release(); else { last = 0; wake() } }
   document.addEventListener('visibilitychange', seen)
 
   return {
     show(spec, i = 0, walkIn = true, free = null) { // free: the visitor walked in through a doorway, 1 from the front, -1 from the far end
-      drop(hall); move = null; roam = false; target = null; ring.visible = false; vel.set(0, 0, 0)
+      drop(hall); move = null; roam = false; target = null; ring.visible = false; vel.set(0, 0, 0); release(); unzoom(); zoom.k = 1; zoom.x = zoom.y = 0
       hall = spec.lobby ? buildLobby(spec) : buildHall(spec)
       scene.add(hall.group); lampLight.uWarm.value.set(hall.look.warm).lerp(new THREE.Color('#ffffff'), 0.42); at = i; close = false
       Object.assign(cam, poseOf(i)); look.yaw = look.pitch = look.ty = look.tp = 0
@@ -495,17 +567,22 @@ export function mountMuseum(canvas, { onFrame, onArrive, onPick, onRoam, onDoor 
     },
     go: (i) => { close = false; moveTo(i) },
     roam: setRoam,
-    hold(name, on) { if (!!held[name] === on) return; held[name] = on; wake() },
-    release() { for (const k in held) held[k] = false; wake() },
-    nudge(d) { const yaw = cam.yaw + look.yaw, from = target || cam.p; walkTo(from.x - Math.sin(yaw) * d, from.z - Math.cos(yaw) * d); ring.visible = false },
+    hold(name, on) { if (!!held[name] === on) return; held[name] = on; if (on && name !== 'fast') unzoom(); wake() },
+    release() { release(); wake() },
+    zoom: (f) => { if (f) { if (onWork()) zoomBy(f) } else unzoom() },
     nearest() { let b = 0, m = 1e9; hall?.frames.forEach((f, i) => { if (!f.side) return; const d = Math.abs(f.z - cam.p.z); if (d < m) { m = d; b = i + 1 } }); return ahead || b },
-    where: () => ({ x: cam.p.x, z: cam.p.z, yaw: cam.yaw + look.yaw, walk: hall?.walk, roam, ahead }),
+    where: () => ({ x: cam.p.x, z: cam.p.z, yaw: cam.yaw + look.yaw, walk: hall?.walk, roam, ahead, zoom: zoom.k, slid: [zoom.x, zoom.y], speed: vel.length(), moving: !!move }),
+    scene, stand(x, z, yaw, pitch) { setRoam(); cam.p.set(x, EYE, z); cam.yaw = yaw; cam.pitch = pitch; look.yaw = look.pitch = look.ty = look.tp = 0; wake() }, // for checks
     look: (on) => { close = on; moveTo(at) },
-    setFree(r) { free = r; if (hall && !roam) { if (move) move.to = poseOf(at); else moveTo(at) } },
+    setFree(r) {
+      const same = ['x', 'y', 'w', 'h'].every((k) => Math.abs(r[k] - free[k]) < 0.002); free = r
+      if (same || !hall || roam) return // a phone's own bars sliding away must not move the visitor
+      if (move) move.to = poseOf(at); else if (zoom.tk > 1) { Object.assign(cam, poseOf(at)); limit(); wake() } else moveTo(at)
+    },
     stats: () => ({ calls: renderer.info.render.calls, tris: renderer.info.render.triangles, tex: renderer.info.memory.textures, ratio }),
     dispose() {
       gone = true; cancelAnimationFrame(raf); ro.disconnect(); document.removeEventListener('visibilitychange', seen)
-      canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('pointermove', go); canvas.removeEventListener('pointerup', up); canvas.removeEventListener('pointercancel', drop0); ringGeo.dispose(); ringMat.dispose()
+      canvas.removeEventListener('pointerdown', down); canvas.removeEventListener('pointermove', go); canvas.removeEventListener('pointerup', up); canvas.removeEventListener('pointercancel', drop0); canvas.removeEventListener('wheel', roll); canvas.removeEventListener('gesturestart', noPage); ringGeo.dispose(); ringMat.dispose()
       drop(hall); freeMaps(); shadow.dispose(); mirror.dispose(); env.dispose(); pmrem.dispose(); renderer.dispose()
     },
   }

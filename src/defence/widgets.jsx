@@ -1,3 +1,4 @@
+import { useMedia } from '../useMedia.js'
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { EXERCISES, NUMBERS, RANKS, REGIMES, THEMES, TIMELINE } from './content.js'
 import { PyqCard, Rich, sectionTitle, usePyqs } from './shared.jsx'
@@ -219,15 +220,20 @@ function PyqChart() {
 
 /* ---------------------------------------------------------------- 14. PYQ list */
 
+const STEP = 6
 function PyqList() {
   const { list } = usePyqs()
   const [theme, setTheme] = useState('all')
-  const rows = list.filter((q) => theme === 'all' || q.theme === theme)
+  const phone = useMedia('(max-width: 760px)')
+  const [shown, setShown] = useState(STEP) // phones: a few at a time
+  const all = list.filter((q) => theme === 'all' || q.theme === theme)
+  const rows = phone ? all.slice(0, shown) : all
   if (!list.length) return <div className="dfn-loading" style={{ height: 200 }} />
   return (
     <div className="dfn-pyqlist">
-      <Tabs value={theme} set={setTheme} label="Theme" items={[['all', `All ${list.length}`], ...Object.entries(THEMES).map(([k, v]) => [k, `${v.label} ${list.filter((q) => q.theme === k).length}`])]} />
+      <Tabs value={theme} set={(k) => { setTheme(k); setShown(STEP) }} label="Theme" items={[['all', `All ${list.length}`], ...Object.entries(THEMES).map(([k, v]) => [k, `${v.label} ${list.filter((q) => q.theme === k).length}`])]} />
       {rows.map((q) => <div key={q.id} className="dfn-pyqlist__item"><span className="dfn-pyqlist__tag" style={{ '--c': THEMES[q.theme].color }}>{sectionTitle(q.section)}</span><PyqCard q={q} compact /></div>)}
+      {rows.length < all.length && <button type="button" className="btn" onClick={() => setShown(shown + STEP)}>Show more questions ({all.length - rows.length} left)</button>}
     </div>
   )
 }

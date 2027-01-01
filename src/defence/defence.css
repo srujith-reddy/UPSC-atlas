@@ -397,3 +397,23 @@
 /* a wide table scrolls inside its card and never widens the page */
 .dfn-w, .dfn-widget { min-width: 0; max-width: 100%; }
 .dfn-table__scroll { max-width: 100%; overflow-x: auto; }
+
+/* phones: the chapters fold, and one is open at a time */
+.dfn-sec.is-fold { padding: 0; border-bottom: 1px solid var(--line); scroll-margin-top: 116px; }
+.dfn-sec.is-fold .dfn-sec__head { position: relative; gap: 10px 12px; margin: 0; padding: 0; border: 0; }
+.dfn-sec.is-fold .dfn-sec__n { flex: none; }
+.dfn-sec.is-fold .dfn-sec__head h2 { flex: 1 1 0; min-width: 0; font-size: 17px; line-height: 1.3; letter-spacing: -0.01em; }
+.dfn-sec__fold { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 60px; padding: 10px 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
+.dfn-sec__fold::before { content: ''; position: absolute; left: 0; top: 0; width: 100%; height: 60px; } /* the number is part of the button */
+.dfn-sec__fold svg { flex: none; margin-left: auto; color: var(--text-3); transition: transform .16s; }
+.dfn-sec__fold[aria-expanded="true"] svg { transform: rotate(180deg); }
+.dfn-sec__fold:focus-visible { outline: 2px solid var(--accent-2); outline-offset: -2px; border-radius: 10px; }
+.dfn-sec.is-fold .dfn-pyqs { position: relative; flex-basis: 100%; margin: 0 0 12px; }
+.dfn-sec.is-fold.is-open { padding-bottom: 20px; }
+.dfn-sec.is-fold .dfn-card { scroll-margin-top: 126px; }
+.dfn-in { display: flex; gap: 8px; margin: 0 -14px 14px; padding: 0 14px; overflow-x: auto; scrollbar-width: none; }
+.dfn-in::-webkit-scrollbar { display: none; }
+.dfn-in button { flex: none; max-width: 240px; min-height: 40px; padding: 0 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border: 1px solid var(--line-2); border-radius: 10px; background: none; color: var(--text-2); font: 500 13.5px var(--sans); cursor: pointer; }
+.dfn-next { display: flex; justify-content: center; width: 100%; margin-top: 16px; }
+@media (max-width: 760px) { .dfn-bar a { min-height: 40px; padding-right: 14px; } .dfn-sources { margin-top: 20px; } }
+@media (prefers-reduced-motion: reduce) { .dfn-sec__fold svg { transition: none; } }
