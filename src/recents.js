@@ -12,6 +12,8 @@ const TOOLS = [
   [/^\/essentials\/maps\/[^/]+\/practice/, 'play'], [/^\/essentials\/maps\/india/, 'map'], [/^\/essentials\/maps\/world/, 'globe'],
   [/^\/essentials\/timeline/, 'timeline'], [/^\/essentials\/modern-history/, 'timeline'],
   [/^\/essentials\/environment/, 'timeline'], [/^\/essentials\/defence/, 'layers'], [/^\/notes/, 'pen'],
+  [/^\/essentials\/economy/, 'layers'], [/^\/essentials\/polity/, 'layers'], [/^\/essentials\/look-alikes/, 'layers'],
+  [/^\/essentials\/museum/, 'book'], [/^\/geography\//, 'globe'],
 ]
 
 export function readRecents() {

@@ -25,7 +25,7 @@
 .pa__card > .pa__note { color: var(--text-3); font-size: 13px; margin: 0 0 14px; }
 .pa__grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .pa__grid2 > .pa__card { margin: 0; }
-@media (max-width: 860px) { .pa__grid2 { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .pa__grid2 { grid-template-columns: minmax(0, 1fr); } }
 
 /* stat tiles */
 .pa__tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 32px; }
@@ -181,3 +181,4 @@
 .pa__dd-topic a:hover { border-color: var(--line-2); background: var(--surface-2); }
 .pa__dd-topic .pa__muted { color: var(--text-3); font-size: 12px; }
 .pa__dd-q { display: block; margin-top: 4px; font-size: 13px; line-height: 1.45; color: var(--text-2); }
+@media (max-width: 380px) { .pa__bar, .pa__bars--wide .pa__bar, .pa__bars--val .pa__bar { grid-template-columns: minmax(84px, 112px) minmax(0, 1fr) auto; gap: 8px; } }

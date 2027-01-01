@@ -171,3 +171,7 @@
 .geo-lab { display: grid; gap: 12px; margin: 0; } .geo-lab fieldset { min-width: 0; margin: 0; padding: 0; border: 0; } .geo-lab legend { margin-bottom: 6px; padding: 0; font: 500 14px/1.2 var(--sans); color: #c3d0e3; }
 .geo-lab div { display: flex; gap: 6px; } .geo-lab button { flex: 1; min-height: 42px; padding: 0 6px; border: 0; border-radius: 11px; background: rgba(255, 255, 255, .09); color: #eef3fb; font: 600 14.5px/1 var(--sans); cursor: pointer; } .geo-lab button:hover { background: rgba(255, 255, 255, .17); } .geo-lab button[aria-pressed="true"] { background: #fff; color: #0b1526; }
 @media (max-width: 900px) { .geo-lab { grid-template-columns: 1fr 1fr; gap: 8px 14px; margin: 0 0 8px; } .geo-lab fieldset:last-child { grid-column: 1 / -1; } .geo-lab legend { margin-bottom: 4px; font-size: 13px; } .geo-lab fieldset:last-child legend { position: absolute; clip-path: inset(50%); } .geo-plot.is-lab { min-height: 96px; margin: 0; } }
+/* a wide table scrolls sideways inside its own box */
+.geo-table > div { overflow-x: auto; }
+/* phones with little height, such as a page opened inside X: a shorter picture, so the words are on the first screen */
+@media (max-width: 900px) and (max-height: 620px) and (orientation: portrait) { .geo-stage:not(.is-film) { padding-top: 38svh; } .is-film .geo-view { height: 38svh; min-height: 180px; } .is-film .geo-open { top: 38svh; } }

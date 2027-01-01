@@ -8,6 +8,8 @@ import { startTour } from '../tour/Tour.jsx'
 import Icon from '../icons.jsx'
 import { TELEGRAM_URL } from '../telegram.js'
 import { HeroSigns, LightFall } from '../HeroArt.jsx'
+import { useAccount } from '../AccountContext.jsx'
+import WelcomeHero, { savedSignIn } from './WelcomeHero.jsx'
 
 const PHASES = [
   {
@@ -125,9 +127,13 @@ function DailyRow() {
 }
 
 export default function Home() {
+  const { user, loading } = useAccount()
+  // the sign-in saved in this browser decides until the account is read, so a learner never sees the guest page flash by
+  const [saved] = useState(savedSignIn)
+  const member = user || (loading && saved)
   return (
     <div className="page home">
-      <section className="hero hero--art">
+      {member ? <WelcomeHero user={member} /> : <section className="hero hero--art">
         <LightFall />
         <HeroSigns />
         <div className="hero__text">
@@ -145,17 +151,18 @@ export default function Home() {
         </p>
         <div className="hero__cta">
           <Link to="/prelims/pyq" className="btn btn--primary">Practise Prelims PYQs</Link>
+          <Link to="/essentials/maps/india" className="btn">Look at the India atlas</Link>
           <Link to="/prelims/tricks" className="btn">See which tricks work</Link>
           <button type="button" className="hero__more tour-link" onClick={startTour}>Take a 2-minute tour</button>
           <a href="#home-offer" className="hero__more">Everything inside ↓</a>
         </div>
         </div>
-      </section>
+      </section>}
 
-      <Resume />
+      {!member && <Resume />}
 
       <ul className="now">
-        <DailyRow />
+        {!member && <DailyRow />}
         <Row to="/groups" icon="users" title="Study groups" text="Prepare with friends: see each other’s progress and share notes." action="Start a group" />
         <Row href={TELEGRAM_URL} icon="telegram" title="Current affairs and updates" text="Short notes with GS paper tags, quizzes and what’s new here, on our free Telegram channel." action="Join Telegram" />
       </ul>
