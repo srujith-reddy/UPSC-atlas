@@ -2,20 +2,22 @@ import { useState } from 'react'
 
 // Jokes about the exam, the chai and the builder: never about people who do not pay.
 const LEAVES = [
-  'You will clear the cut-off. First, clear the NCERT you left in the middle.',
-  'You will highlight a full page of Polity today. Every line will look important.',
+  'You will open YouTube for one Polity lecture. You will come back after two hours, with no Polity.',
+  'You will remove three options correctly. Then you will doubt the fourth one.',
+  'You will change a right answer to a wrong one. Trust your first answer today.',
+  'You will make a new timetable. From Monday, as always.',
+  'Someone at home will ask, “How many hours did you study?” Your phone’s screen time knows the truth.',
   'A relative will ask, “Result kab hai?” Smile and pass the biscuits.',
-  'You will be stuck between two options. Read the question once more.',
-  'You will download one more topper’s notes. You will not open them.',
-  'The word “only” is coming in statement 2. Be careful with it.',
-  'You will find Lakshadweep on the map in one try.',
-  'You will make a new timetable. It will be very beautiful.',
-  'You need sleep. The chai and your mock score both agree.',
-  'Your optional misses you. Give it ten minutes.',
-  'Someone will say Prelims was easy this year. Don’t sit next to them.',
-  'You will remember the article number in the shower, with no pen.',
-  'You will finish answer writing in time today. Even the conclusion.',
-  'You will read one editorial and say “way forward” at dinner.',
+  'You will save one more PDF. It will meet the other 400 in your downloads.',
+  'You will revise Fundamental Rights again. DPSP is still waiting for its turn.',
+  'You will read a full page and remember nothing. Read it once more, this happens to everyone.',
+  'Today’s newspaper will join yesterday’s newspaper. Both are unread.',
+  'You will sit to study at 6:00. It is 6:07 now, so you will start at 7:00.',
+  'You will feel you know nothing one day before the mock. Then you will score better than last time.',
+  'Your friend will say, “I have not studied anything.” Your friend has finished two revisions.',
+  'You will read “consider the following statements” and your heart will beat faster. Breathe, you know this one.',
+  'You will take a 10 minute nap. Good morning in advance.',
+  'You will forget what you read last week. That is not failure, that is why revision exists.',
 ]
 
 /** One cup, a new prediction every time, none twice until all are seen. */
@@ -37,8 +39,8 @@ export function AskTheChai() {
         <path d="M47 62l3.4 34M60 62v34M73 62l-3.4 34" stroke="#fff" strokeOpacity=".3" strokeWidth="2.5" strokeLinecap="round" />
       </svg>
       <div>
-        <h2 id="sp-chai-title">Ask the chai about your preparation</h2>
-        <p className="sp-leaf" role="status">{now === null ? 'Your glass is ready. Think of your weakest subject and tap the button.' : LEAVES[now]}</p>
+        <h2 id="sp-chai-title">What does your chai say today?</h2>
+        <p className="sp-leaf" role="status">{now === null ? 'Your glass is ready. Tap the button to see how your study day will go.' : LEAVES[now]}</p>
         <button type="button" className="btn" onClick={pour}>{cups === 0 ? 'Read my chai' : cups < 5 ? 'Another cup' : 'One last cup, I promise'}</button>
         {cups >= 8 && <p className="sp-small">That is {cups} cups. The chai says go and revise now.</p>}
       </div>

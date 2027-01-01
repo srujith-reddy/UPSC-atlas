@@ -30,10 +30,8 @@ export default function CsatSolution({ q, hi = false, otherwise = null }) {
   return (
     <section className="qcard__sheet" aria-label="Solution on a rough sheet">
       {hi && <p className="qcard__nohi" lang="hi">इस प्रश्न का हल अभी केवल अंग्रेज़ी में उपलब्ध है।</p>}
-      <p><b>What do you notice?</b> {s.see}</p>
-      <h4>On your rough sheet, with the reason for each line</h4>
-      <Paper work={s.paper} q={q} small why={s.why || []} />
-      {s.check && <p><b>Check:</b> {s.check}</p>}
+      <h4>Solved on paper, step by step</h4>
+      <Paper work={s.paper} q={q} small why={s.why || []} see={s.see} check={s.check} tip={s.tip} />
       {s.lesson && <p>Learn this type from the basics: <Link to={`/prelims/csat/learn/${s.lesson.id}`}>{s.lesson.title}</Link></p>}
       {q.answer_src === 'provisional' && <p className="qcard__explain-note">Based on the provisional answer key. The final key may change an answer.</p>}
     </section>

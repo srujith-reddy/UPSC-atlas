@@ -47,21 +47,27 @@ const files = import.meta.glob('./*.js', { import: 'default' })
 const details = import.meta.glob('./detail/*.js', { import: 'default' })
 const hindi = import.meta.glob('../csatHindi/lessons/*.json', { import: 'default' })
 const hindiSolved = import.meta.glob('../csatSolved/hi/20*.js', { import: 'default' })
-// hi: the lesson in Hindi; what has no Hindi yet stays in English
-export async function loadLesson(id, hi = false) {
-  if (!LESSONS[id] || !files[`./${id}.js`]) return null
-  const [lesson, detail, dict] = await Promise.all([files[`./${id}.js`](), details[`./detail/${id}.js`]?.(), hi ? hindi[`../csatHindi/lessons/${id}.json`]?.() : null])
-  if (!dict) return { ...lesson, detail }
-  const l = inHindi({ ...lesson, detail }, dict)
-  // maths and reasoning PYQs have their own Hindi sheets: { see, paper, tip?, check } with the reasons in the lines
+const fullSolved = import.meta.glob('../csatSolved/en/20*.js', { import: 'default' })
+
+// maths and reasoning PYQs have full sheets of their own in both languages: { see, paper, tip?, check } with the reasons
+// in the lines. They take the place of the shorter sheets written in the lesson.
+async function withFullSheets(l, hi) {
   const years = [...new Set(l.ladder.map((x) => x.id.slice(5, 9)))]
-  const sheets = Object.assign({}, ...await Promise.all(years.map((y) => hindiSolved[`../csatSolved/hi/${y}.js`]?.())))
+  const sheets = Object.assign({}, ...await Promise.all(years.map((y) => (hi ? hindiSolved[`../csatSolved/hi/${y}.js`] : fullSolved[`../csatSolved/en/${y}.js`])?.())))
   const why = { ...l.detail?.why }
   const ladder = l.ladder.map((x) => {
     const own = sheets[x.id.slice(5)]
     if (!own) return x
     why[x.id] = []
-    return { ...x, notice: own.see, paper: own.paper, tip: own.tip, check: own.check || x.check }
+    return { ...x, notice: own.see, paper: own.paper, tip: own.tip, check: own.check || x.check, full: true }
   })
-  return { ...l, ladder, detail: l.detail && { ...l.detail, why }, dict }
+  return { ...l, ladder, detail: l.detail && { ...l.detail, why } }
+}
+
+// hi: the lesson in Hindi; what has no Hindi yet stays in English
+export async function loadLesson(id, hi = false) {
+  if (!LESSONS[id] || !files[`./${id}.js`]) return null
+  const [lesson, detail, dict] = await Promise.all([files[`./${id}.js`](), details[`./detail/${id}.js`]?.(), hi ? hindi[`../csatHindi/lessons/${id}.json`]?.() : null])
+  if (!dict) return withFullSheets({ ...lesson, detail }, false)
+  return { ...await withFullSheets(inHindi({ ...lesson, detail }, dict), true), dict }
 }

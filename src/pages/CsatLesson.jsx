@@ -228,6 +228,7 @@ export default function CsatLesson() {
             const sheet = hiPassage && lesson.dict ? onHindi(x.paper, lesson.dict, hiPassage) : x.paper
             const ready = hiPassage && sheet.every((b) => typeof b === 'string' || !('mark' in b) || b.mark)
             const { stem, options, table } = own ? { table: q.table, ...own } : q
+            const pen = x.full && !hi // a full English sheet: the first thought and the check are written on the paper too
             return (
               <article key={x.id} id={`pyq-${k + 1}`} className="cs-l__q">
                 <header>
@@ -247,9 +248,14 @@ export default function CsatLesson() {
                 <details className="cs-l__sol">
                   <summary>{say('Show the solution', 'हल देखें')}</summary>
                   <div className="cs-l__think">
-                    <p><b>{say('1. What do you notice?', '1. आपको क्या दिख रहा है?')}</b> {x.notice}</p>
-                    <p><b>{say('2. Which tool?', '2. कौन-सा तरीका?')}</b> <a href={`#tool-${x.tool}`}>{toolName[x.tool]}</a></p>
-                    {x.paper ? (
+                    {!pen && <p><b>{say('1. What do you notice?', '1. आपको क्या दिख रहा है?')}</b> {x.notice}</p>}
+                    <p><b>{pen ? 'Which tool?' : say('2. Which tool?', '2. कौन-सा तरीका?')}</b> <a href={`#tool-${x.tool}`}>{toolName[x.tool]}</a></p>
+                    {pen ? (
+                      <div>
+                        <b>Solved on paper, step by step</b>
+                        <Work work={x.paper} q={{ ...q, stem, options, passage: english }} why={[]} see={x.notice} check={x.check} tip={x.tip} />
+                      </div>
+                    ) : x.paper ? (
                       <div>
                         <b>{say(
                           <>3. On your {x.steps ? 'rough sheet' : 'question paper'}{lesson.detail && ', with the reason for each line'}</>,
@@ -259,7 +265,7 @@ export default function CsatLesson() {
                         {!lesson.detail && x.steps && <><h4>{say('In words', 'शब्दों में')}</h4><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></>}
                       </div>
                     ) : <div><b>{say('3. Step by step', '3. चरण-दर-चरण')}</b><ol className="cs__steps cs__steps--worked">{x.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>}
-                    <p><b>{say('4. Check:', '4. जाँच:')}</b> {x.check}</p>
+                    {!pen && <p><b>{say('4. Check:', '4. जाँच:')}</b> {x.check}</p>}
                   </div>
                   <p className="cs__ans">{say('Answer', 'उत्तर')}: ({q.answer}) {options[LETTER.indexOf(q.answer)]}{path && <> · <Link to={path}>{say('Open this question', 'यह प्रश्न खोलें')}</Link></>}</p>
                 </details>

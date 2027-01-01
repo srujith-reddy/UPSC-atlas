@@ -29,7 +29,7 @@ if (typeof document !== 'undefined' && !document.getElementById('paper-font')) {
   document.head.appendChild(l)
 }
 
-// On a Hindi sheet (<Paper hi>) the reasons are handwritten too, all in blue ink, and the fixed words in the figures are Hindi.
+// The reasons are handwritten too: under each line on an English sheet, beside it on a Hindi one (<Paper hi>), where the fixed words in the figures are Hindi.
 const Hindi = createContext(false)
 
 const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹ⁿᵐ⁺⁻'
@@ -311,18 +311,22 @@ function Why({ of }) {
   ))
 }
 
-// work: the lines. hi: a Hindi sheet. why: one reason per line, shown beside it (else the line’s own note, or `why` on a figure)
-// see, tip (Hindi sheets): the first thought above the lines, and the rule worth remembering below them
+// work: the lines. hi: a Hindi sheet. why: one reason per line (else the line’s own note, or `why` on a figure)
+// see, check, tip: the first thought above the lines, then a check and the rule worth remembering below them
 export default function Paper({ hi, ...sheet }) {
   return <Hindi.Provider value={Boolean(hi)}><Sheet hi={hi} {...sheet} /></Hindi.Provider>
 }
 
-function Sheet({ hi, work, small, q, why, see, tip }) {
+function Said({ label, children }) {
+  return <li className="pp__wide pp__first"><div><p><u>{label}</u>: <Ink t={children} /></p></div></li>
+}
+
+function Sheet({ hi, work, small, q, why, see, check, tip }) {
   const kind = `${small ? ' pp--sm' : ''}${hi ? ' pp--hi' : ''}`
   if (!why) return <div className={`pp${kind}`} lang={hi ? 'hi' : undefined}>{work.map((b, i) => <Block key={i} b={b} q={q} />)}</div>
   return (
     <ol className={`pp pp--why${kind}`} lang={hi ? 'hi' : undefined}>
-      {see && <li className="pp__wide pp__first"><div><p><u>पहले सोचें</u>: <Ink t={see} /></p></div></li>}
+      {see && <Said label={hi ? 'पहले सोचें' : 'Think first'}>{see}</Said>}
       {work.map((b, i) => {
         const note = why[i] || b.why || (Array.isArray(b) && b[1])
         return (
@@ -332,7 +336,8 @@ function Sheet({ hi, work, small, q, why, see, tip }) {
           </li>
         )
       })}
-      {tip && <li className="pp__wide pp__first"><div><p><u>याद रखें</u>: <Ink t={tip} /></p></div></li>}
+      {check && <Said label={hi ? 'जाँच' : 'Check'}>{check}</Said>}
+      {tip && <Said label={hi ? 'याद रखें' : 'Remember'}>{tip}</Said>}
     </ol>
   )
 }
