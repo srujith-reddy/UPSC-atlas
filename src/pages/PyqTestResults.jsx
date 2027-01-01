@@ -9,7 +9,7 @@ const AREA_THRESHOLD = 70
 const clock = (t) => { const s = Math.max(0, Math.round(t)); return s >= 3600 ? `${Math.floor(s / 3600)}h ${Math.floor((s % 3600) / 60)}m` : `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, '0')}s` }
 const fmt = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(2))
 
-export default function PyqTestResults({ paper, questions, answers, elapsed, endedAt, submitted, browseUrl, onReview, onRetake }) {
+export default function PyqTestResults({ paper, questions, answers, elapsed, endedAt, submitted, browseUrl, onReview, onRetake, statements }) {
   const { state } = useLocation()
   const navigate = useNavigate()
   const backUrl = state?.fromPyqFilters
@@ -110,6 +110,7 @@ export default function PyqTestResults({ paper, questions, answers, elapsed, end
             <li className="is-skip"><b>{skipped}</b>Skipped<small>0 marks</small></li>
             {unscored > 0 && <li className="is-nokey"><b>{unscored}</b>No answer key<small>not scored</small></li>}
           </ul>
+          {statements?.[1] > 0 && <p className="rc__hard">Hard mode: you judged <b>{statements[0]} of {statements[1]}</b> statements rightly.</p>}
           <dl className="rc__kpis">
             <div><dt>Accuracy</dt><dd>{accuracy === null ? '—' : `${accuracy}%`}</dd><dd className="rc__sub">of answered questions</dd></div>
             <div><dt>Attempted</dt><dd>{answered}<small>/{questions.length}</small></dd><dd className="rc__sub">{attemptRate === null ? '—' : `${attemptRate}% attempt rate`}</dd></div>

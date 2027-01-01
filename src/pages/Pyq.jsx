@@ -1,5 +1,5 @@
 import { explanationFile, hindiExplanationFile } from '../pyqExplanations.js'
-import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
+import { Fragment, Suspense, lazy, useEffect, useMemo, useState } from 'react'
 import Spinner from '../Spinner.jsx'
 import { getData } from '../getData.js'
 import Icon from '../icons.jsx'
@@ -15,6 +15,8 @@ import { guestDid } from '../visitor.js'
 import BookmarkButton from '../notes/BookmarkButton.jsx'
 import { markRight, pyqBookmarkKey, recordMistake } from '../notes/store.js'
 import { SOLVED_YEARS } from './csatSolved/years.js'
+import HardJudge, { HardEnd, HardSwitch } from './HardJudge.jsx'
+import { hardFirst, hardOf, judged, letterOf, tally } from './hard.js'
 import { HINDI_YEARS, setPyqLang, usePyqHindi } from './pyqHindi.js'
 
 const CsatSolution = lazy(() => import('./CsatSolution.jsx'))
@@ -87,7 +89,7 @@ function parseSource(value, paper) {
   return availableExams(paper).filter((exam) => requested.includes(exam)).join(',') || 'cse'
 }
 
-function pyqParams(paper, { years = [], subjects = [], section = '', topic = '', microTopic = '', source = 'cse', query = '', currentAffairs = false } = {}) {
+function pyqParams(paper, { years = [], subjects = [], section = '', topic = '', microTopic = '', source = 'cse', query = '', currentAffairs = false, hard = false } = {}) {
   const params = new URLSearchParams({ paper })
   for (const year of years) params.append('year', year)
   for (const subject of subjects) params.append('subject', subject)
@@ -97,6 +99,7 @@ function pyqParams(paper, { years = [], subjects = [], section = '', topic = '',
   if (microTopic) params.set('micro', microTopic)
   if (query) params.set('q', query)
   if (currentAffairs) params.set('currentAffairs', '1')
+  if (hard) params.set('hard', '1')
   return params
 }
 
@@ -173,6 +176,11 @@ function seededSample(items, count, seed) {
 function loadProgress() {
   try { return JSON.parse(localStorage.getItem(STORE)) || {} } catch { return {} }
 }
+// hard mode: what was marked in this visit, { question id: '10-' } (see hard.js)
+const HARD_STORE = 'pyq-hard-v1'
+function loadHard() {
+  try { return JSON.parse(sessionStorage.getItem(HARD_STORE)) || {} } catch { return {} }
+}
 function saveProgress(p) {
   try { localStorage.setItem(STORE, JSON.stringify(p)) } catch { /* private mode: progress not kept */ }
 }
@@ -216,10 +224,14 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     microTopic: fp.get('micro') ?? '',
     query: fp.get('q') ?? '',
     currentAffairs: paper === 'gs' && !limited && fp.get('currentAffairs') === '1',
+    // hard mode: questions with numbered statements come first, without their options; the rest follow as usual
+    hard: paper === 'gs' && fp.get('hard') === '1' && !onlyId && !fp.get('id'),
     // one question, opened from the Bookmarks page in Notes
     only: onlyId || (fp.get('id') ?? ''),
   }), [paper, fp, onlyId, yearPage, limited])
-  const { source } = chosenFilters
+  const { source, hard } = chosenFilters
+  const [hardPicks, setHardPicks] = useState(loadHard)
+  useEffect(() => { try { sessionStorage.setItem(HARD_STORE, JSON.stringify(hardPicks)) } catch { /* private mode */ } }, [hardPicks])
   // a test can be a sub-topic set (?set=<micro id>&n=2) or a random sample (?random=15&seed=x)
   const setId = takeTest ? params.get('set') ?? '' : ''
   const setNo = Math.max(1, Number(params.get('n')) || 1)
@@ -327,6 +339,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     const has = (key, value) => all.some((x) => x[key] === value)
     return {
       ...chosenFilters,
+      years: chosenFilters.years.filter((year) => has('year', year)),
       subjects: chosenFilters.subjects.filter((subject) => has('majorSubject', subject)),
       section: has('subjectId', chosenFilters.section) ? chosenFilters.section : '',
       topic: has('topicId', chosenFilters.topic) ? chosenFilters.topic : '',
@@ -397,7 +410,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
   }, [all, topic, topicGroups])
 
   const keyword = query.trim().toLowerCase()
-  const hasFilters = Boolean(years.length || subjects.length || activeSection || topic || microTopic || currentAffairs || keyword || source !== 'cse')
+  const hasFilters = Boolean(years.length || subjects.length || activeSection || topic || microTopic || currentAffairs || keyword || hard || source !== 'cse')
   // with no year or other filter, every question of the chosen exams is in play
   const hasSelection = source !== 'none'
   const filteredQuestions = useMemo(() => {
@@ -412,7 +425,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
         x.table?.rows.some((row) => row.some((cell) => String(cell).toLowerCase().includes(keyword)))))
   }, [questionsInYears, hasSelection, subjects, activeSection, topic, microTopic, keyword, currentAffairs, only, all, hi]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const list = showQuestions ? filteredQuestions : NO_QUESTIONS
+  const list = useMemo(() => (!showQuestions ? NO_QUESTIONS : hard ? hardFirst(filteredQuestions) : filteredQuestions), [showQuestions, hard, filteredQuestions])
   // Practice view: → or > for the next question, ← or < for the previous one (not while typing)
   // an old ?id= link to a GS question that now has its own page goes there instead
   useEffect(() => {
@@ -478,8 +491,9 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
       return setIds.map((id) => byId.get(id)).filter((q) => q && !q.unscored)
     }
     const scored = filteredQuestions.filter((q) => !q.unscored)
-    return randomSeed ? seededSample(scored, randomSize, randomSeed) : scored
-  }, [setId, setIds, all, filteredQuestions, randomSeed, randomSize])
+    const chosen = randomSeed ? seededSample(scored, randomSize, randomSeed) : scored
+    return hard ? hardFirst(chosen) : chosen
+  }, [setId, setIds, all, filteredQuestions, randomSeed, randomSize, hard])
   const randomCount = testQuestions.length || randomSize // fewer when the filters match fewer
   const poolSize = useMemo(() => (setId ? 0 : filteredQuestions.filter((q) => !q.unscored).length), [setId, filteredQuestions])
   const testKey = setId ? `${testUrl}&set=${encodeURIComponent(setId)}&n=${setNo}` : randomSeed ? `${testUrl}&random=${randomSize}&seed=${randomSeed}` : testUrl
@@ -496,8 +510,11 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
     updateFilters({ source: next.length ? parseSource(next.join(','), paper) : 'none', currentAffairs: currentAffairs && next.includes('geoscientist') })
   }
 
-  const attempted = list.filter((x) => !x.unscored && progress[x.id])
-  const correct = attempted.filter((x) => x.answer && progress[x.id] === x.answer)
+  const given = (x) => (hard && hardOf(x) ? letterOf(x, hardPicks[x.id]) : progress[x.id])
+  const endsAt = hard ? list.find((x) => !hardOf(x)) : undefined // the first one after the hard ones
+  const attempted = list.filter((x) => !x.unscored && given(x))
+  const correct = attempted.filter((x) => x.answer && given(x) === x.answer)
+  const marked = hard ? attempted.filter(hardOf).map((x) => tally(hardOf(x), hardPicks[x.id])).reduce(([a, b], [c, d]) => [a + c, b + d], [0, 0]) : null
   const saveAccountPractice = (change) => {
     setProgressError('')
     savePractice(change).catch((error) => setProgressError(error.message))
@@ -512,8 +529,21 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
       setGuestProgress((current) => ({ ...current, [id]: letter }))
     }
   }
+  // hard mode: the last statement marked answers the question
+  const mark = (q, picks) => {
+    if (accountLoading) return
+    setHardPicks((current) => ({ ...current, [q.id]: picks }))
+    if (judged(hardOf(q), picks)) answer(q.id, letterOf(q, picks))
+  }
+  const isEnd = (q, questions) => hard && !hardOf(q) && questions.find((x) => !hardOf(x)) === q
+  const hardFor = (q) => (hard && hardOf(q) ? { picks: hardPicks[q.id], onPick: mark } : undefined)
   const reset = () => {
-    const ids = list.map(({ id }) => id)
+    let ids = list.map(({ id }) => id)
+    if (hard) {
+      setHardPicks((current) => Object.fromEntries(Object.entries(current).filter(([id]) => !ids.includes(id))))
+      ids = list.filter((q) => !hardOf(q)).map(({ id }) => id) // the normal answers of the hard ones stay
+      if (!ids.length) return
+    }
     if (user) saveAccountPractice({ reset: ids })
     else setGuestProgress((current) => {
       const updated = { ...current }
@@ -549,6 +579,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               selectedExams.length > 1 ? `${selectedExams.length} exams mixed` : EXAMS[selectedExams[0]],
             ].filter(Boolean).join(' · ')}</p>
           ) : <p className="lede">{[
+            hard && say('Hard mode', 'कठिन मोड'),
             randomSeed && `${randomCount} random question${randomCount === 1 ? '' : 's'}`,
             PAPERS.find((item) => item.id === paper).label,
             ...selectedExams.map((exam) => EXAMS[exam]), ...years, ...subjects, tags?.labels.get(activeSection), tags?.labels.get(topic), tags?.labels.get(microTopic), currentAffairs && 'Current Affairs',
@@ -719,6 +750,7 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
                     <span className="pyqx__count-t">{!hasFilters ? say('questions in total', 'कुल प्रश्न') : questionCount === 1 ? say('question matches', 'प्रश्न मिला') : say('questions match', 'प्रश्न मिले')}</span></>
                 )}
               </div>
+              {paper === 'gs' && <HardSwitch on={hard} hi={hi} onChange={(on) => updateFilters({ hard: on })} />}
               <div className="pyqx__actions">
                 {hasSelection && testReady && testQuestions.length > 0 ? (
                   <Link className="btn btn--primary" to={testUrl} state={fromFilters}>{say('Take test', 'टेस्ट दें')}</Link>
@@ -768,11 +800,12 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           for (const q of testQuestions) if (answers[q.id]) noteMistake(q, answers[q.id], paper, `t:${attemptId}`)
         }} paper={paper} questions={testQuestions} selectionKey={testKey} browseUrl={setId ? pyqUrl(paper, {}) : pyqUrl(paper, filters)}
           title={setId ? tags?.labels.get(setId) : [...years, ...subjects, tags?.labels.get(topic), tags?.labels.get(microTopic)].filter(Boolean).join(', ')}
-          poolSize={poolSize} onPickLength={setId ? undefined : pickLength}
-          renderQuestion={(question, chosen, choose, finished) => (
+          poolSize={poolSize} onPickLength={setId ? undefined : pickLength} hard={hard}
+          renderQuestion={(question, chosen, choose, finished, hardProps) => (<>
+            {isEnd(question, testQuestions) && <HardEnd list={testQuestions} hi={hi} />}
             <QuestionCard hindi={hindi} paper={paper} showCurrentAffairs={currentAffairs} key={question.id} q={question} passages={data[paper].passages} chosen={chosen}
-              onAnswer={choose} big testMode={finished ? 'review' : 'active'} />
-          )} />
+              onAnswer={choose} big testMode={finished ? 'review' : 'active'} hard={hardProps} />
+          </>)} />
       )}
       {showQuestions && data[paper] && !waiting && (
         <section className="pyq__question-section" aria-label="Questions">
@@ -783,13 +816,17 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
               <span role="status"><strong>{list.length}</strong> of {all.length} questions</span>
               <span><strong>{attempted.length}</strong> attempted</span>
               <span><strong>{attempted.length ? Math.round((correct.length / attempted.length) * 100) : 0}%</strong> correct</span>
+              {marked?.[1] > 0 && <span><strong>{marked[0]}</strong> of {marked[1]} statements right</span>}
               {attempted.length > 0 && (
-                <button className="link" disabled={accountLoading} onClick={reset}>Reset attempts</button>
+                <ResetAttempts key={`${hard}:${list.length}`} count={attempted.length} disabled={accountLoading} onReset={reset} />
               )}
             </div>
+            <div className="pyq__views">
+            {paper === 'gs' && !only && <HardSwitch compact on={hard} hi={hi} onChange={(on) => updateFilters({ hard: on })} />}
             <div className="seg seg--inline" role="group" aria-label="Question view">
               <button className={mode === 'list' ? 'is-on' : ''} aria-pressed={mode === 'list'} onClick={() => setMode('list')}>List</button>
               <button className={mode === 'practice' ? 'is-on' : ''} aria-pressed={mode === 'practice'} onClick={() => setMode('practice')}>Practice</button>
+            </div>
             </div>
           </div>
 
@@ -802,15 +839,16 @@ export default function Pyq({ showQuestions = false, takeTest = false, onlyId = 
           {!hasSelection ? <p className="empty"><Link to={pyqUrl(paper)}>Choose a year, subject, or topic</Link> or search by keyword.</p>
             : list.length === 0 ? <p className="empty">No questions match these filters.</p> : mode === 'list' ? (
             <div className="qlist">
-              {list.slice(0, limit).map((x) => <QuestionCard hindi={hindi} paper={paper} showCurrentAffairs={currentAffairs} key={x.id} q={x} passages={data[paper].passages} chosen={progress[x.id]} onAnswer={answer} />)}
+              {list.slice(0, limit).map((x) => <Fragment key={x.id}>{x === endsAt && <HardEnd list={list} hi={hi} />}<QuestionCard hindi={hindi} paper={paper} showCurrentAffairs={currentAffairs} q={x} passages={data[paper].passages} chosen={given(x)} onAnswer={answer} hard={hardFor(x)} /></Fragment>)}
               {list.length > limit && (
                 <button className="btn more" onClick={showMore}>Show more ({list.length - limit} left)</button>
               )}
             </div>
           ) : (
             <div className="practice">
+              {list[Math.min(idx, list.length - 1)] === endsAt && <HardEnd list={list} hi={hi} />}
               <QuestionCard hindi={hindi} paper={paper} showCurrentAffairs={currentAffairs} q={list[Math.min(idx, list.length - 1)]} passages={data[paper].passages}
-                chosen={progress[list[Math.min(idx, list.length - 1)].id]} onAnswer={answer} big />
+                chosen={given(list[Math.min(idx, list.length - 1)])} onAnswer={answer} hard={hardFor(list[Math.min(idx, list.length - 1)])} big />
               <div className="practice__nav">
                 <button className="btn" disabled={idx === 0} onClick={() => setIdx(-1)} title="Previous question (← key)">Previous</button>
                 <span>{Math.min(idx, list.length - 1) + 1} / {list.length}</span>
@@ -832,6 +870,26 @@ function LangButton({ hi, paper }) {
   return (
     <button type="button" className="lang-btn" lang={hi ? 'en' : 'hi'} onClick={() => setPyqLang(hi ? 'en' : 'hi', paper)}
       title={hi ? 'Show the questions in English' : 'प्रश्न हिंदी में देखें'}>{hi ? 'English' : 'हिंदी'}</button>
+  )
+}
+
+// asks once more before the answers are cleared
+function ResetAttempts({ count, disabled, onReset }) {
+  const [asking, setAsking] = useState(false)
+  if (!asking) {
+    return (
+      <button type="button" className="btn pyq__reset" disabled={disabled} onClick={() => setAsking(true)}>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v5h5" /></svg>
+        Reset attempts
+      </button>
+    )
+  }
+  return (
+    <span className="pyq__ask" role="group" aria-label="Reset attempts">
+      Clear {count} {count === 1 ? 'answer' : 'answers'}?
+      <button type="button" className="btn pyq__reset pyq__reset--yes" disabled={disabled} autoFocus onClick={() => { setAsking(false); onReset() }}>Yes, reset</button>
+      <button type="button" className="btn pyq__reset" onClick={() => setAsking(false)}>Cancel</button>
+    </span>
   )
 }
 
@@ -879,11 +937,13 @@ function useExplanation(q, wanted, fileOf = explanationFile) {
 }
 
 // hindi: what usePyqHindi returns, on the pages that can switch to Hindi
-export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs, hindi }) {
+// hard: { picks, onPick } shows the statements to judge in place of the options
+export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMode, showCurrentAffairs, hindi, hard }) {
   const [reveal, setReveal] = useState(false)
   useEffect(() => setReveal(false), [q.id])
   const done = !!chosen
   const show = testMode === 'review' || (!testMode && (reveal || done))
+  const judge = Boolean(hard && hardOf(q))
   const examLabel = q.session ? `${EXAMS[q.exam]} ${q.session}` : EXAMS[q.exam]
   const name = (label) => (hindi ? hindi.nameOf(label) : label)
   const hi = Boolean(hindi?.hi)
@@ -930,11 +990,12 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
       )}
       {hi && !inHi && <p className="qcard__nohi" lang="hi">यह प्रश्न अभी केवल अंग्रेज़ी में उपलब्ध है।</p>}
       {inHi?.translated && <p className="qcard__nohi qcard__trans" lang="hi">अनुवाद: यह हिंदी पाठ हमारा अनुवाद है, UPSC के मूल हिंदी प्रश्न-पत्र का नहीं।</p>}
-      <QuestionStem text={inHi?.stem ?? q.stem} lang={inHi ? 'hi' : undefined} />
-      {(inHi?.table ?? q.table) && <QuestionTable table={inHi?.table ?? q.table} />}
+      {judge ? <HardJudge q={q} inHi={inHi} hi={hi} picks={hard.picks} onPick={hard.onPick} show={show} locked={show || testMode === 'review'} />
+        : <QuestionStem text={inHi?.stem ?? q.stem} lang={inHi ? 'hi' : undefined} />}
+      {!judge && (inHi?.table ?? q.table) && <QuestionTable table={inHi?.table ?? q.table} />}
       {(inHi?.img ?? q.img) && <img className="qcard__img" src={`/data/pyq/${inHi?.img ?? q.img}`} alt={`Figure for ${q.year} question ${q.num}`} loading="lazy"
         onError={(e) => { const own = `/data/pyq/${q.img}`; if (q.img && e.currentTarget.getAttribute('src') !== own) e.currentTarget.src = own }} />}
-      <ol className="qcard__opts" lang={inHi ? 'hi' : undefined}>
+      {!judge && <ol className="qcard__opts" lang={inHi ? 'hi' : undefined}>
         {q.options.map((o, i) => {
           const L = LETTERS[i]
           const isAns = show && q.answer === L
@@ -949,10 +1010,10 @@ export function QuestionCard({ q, paper, passages, chosen, onAnswer, big, testMo
             </li>
           )
         })}
-      </ol>
+      </ol>}
       {testMode !== 'active' && <footer className="qcard__foot">
         {q.answer ? (
-          show ? <span className="ans">{say('Answer:', 'उत्तर:')} <strong>({q.answer})</strong></span>
+          show ? <span className="ans">{say('Answer:', 'उत्तर:')} <strong>({q.answer})</strong>{judge && ` ${inHi?.options['abcde'.indexOf(q.answer)] ?? q.options['abcde'.indexOf(q.answer)]}`}</span>
             : <button className="link" onClick={() => setReveal(true)}>{say('Show answer', 'उत्तर देखें')}</button>
         ) : <span className="ans ans--none">{q.answer_note || 'Official answer key not available yet'}</span>}
         {show && q.answer_src === 'provisional' && <span className="qcard__src">Provisional</span>}

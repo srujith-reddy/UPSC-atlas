@@ -20,6 +20,7 @@ const write = (k, v, box = 'localStorage') => { spare[k] = String(v); try { wind
 
 const sectionOf = (path) => SECTIONS.find(([re]) => re.test(path))?.[1]
 const time = () => Number(read(TIME)) || 0
+export const guestMs = time
 let over = time() >= WALL_MS
 const listeners = new Set()
 

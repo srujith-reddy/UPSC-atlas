@@ -1,16 +1,20 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { useAccount } from './AccountContext.jsx'
+import { guestMs } from './guestTime.js'
 import Icon from './icons.jsx'
-import { LEFT_KEY, clickedLately, closeSupport, dropSupport, isQuiet, setTimeLeft, showSupport, supportOpened, timeLeft, useSupport } from './support.js'
+import { GUEST_FIRST_MS, LEFT_KEY, clickedLately, closeSupport, dropSupport, isQuiet, setTimeLeft, showSupport, supportOpened, timeLeft, useSupport } from './support.js'
 
 // A small "Buy me a chai" card. When it appears is set in support.js.
 export default function SupportPopup() {
   const { pathname } = useLocation()
   const { due, quiet } = useSupport()
+  const { user, loading, configured } = useAccount()
+  const guest = configured && !user
   const [closing, setClosing] = useState(false)
 
   useEffect(() => {
-    if (due) return
+    if (due || (configured && loading)) return
     let last = Date.now()
     const id = setInterval(() => {
       const now = Date.now()
@@ -19,10 +23,10 @@ export default function SupportPopup() {
       if (document.visibilityState !== 'visible' || clickedLately()) return
       const left = timeLeft() - spent
       setTimeLeft(left)
-      if (left <= 0 && !isQuiet()) showSupport()
+      if (left <= 0 && !isQuiet() && !(guest && guestMs() < GUEST_FIRST_MS)) showSupport()
     }, 1000)
     return () => clearInterval(id)
-  }, [due])
+  }, [due, guest, loading, configured])
 
   // closed in another tab: close here too
   useEffect(() => {
@@ -54,13 +58,12 @@ export default function SupportPopup() {
       <div className="support__body">
         <span className="support__icon" aria-hidden><Icon name="coffee" /></span>
         <div>
-          <h2 id="support-title" className="support__title">{good ? `Well done, you scored ${due.score}%!` : 'Love UPSCAtlas?'}</h2>
+          <h2 id="support-title" className="support__title">{good ? `Good work, you scored ${due.score}%` : 'UPSCAtlas is free to use'}</h2>
           <p id="support-text" className="support__text">
             {good
-              ? 'That was all you! If UPSCAtlas helped a little, you can buy me a chai.'
-              : 'I make UPSCAtlas alone and keep it free for everyone. A chai keeps me going.'}
+              ? 'If this practice is helping you, you can support the site with a chai.'
+              : 'If it is helping your preparation, you can support it with a chai.'}
           </p>
-          <p className="support__by">Srujith, creator of UPSCAtlas</p>
         </div>
       </div>
       <div className="support__actions">
@@ -69,7 +72,6 @@ export default function SupportPopup() {
         </Link>
         <button type="button" className="support__later" onClick={close}>Maybe later</button>
       </div>
-      <p className="support__note">Any UPI app. Takes ten seconds.</p>
     </aside>
   )
 }

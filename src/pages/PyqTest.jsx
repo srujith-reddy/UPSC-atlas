@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useBlocker } from 'react-router-dom'
 import PyqTestResults from './PyqTestResults.jsx'
 import { useAccount } from '../AccountContext.jsx'
+import { hardOf, letterOf, tally } from './hard.js'
 import { useQuiet } from '../support.js'
 import { recordTestAnswers } from '../planner/store.js'
 import { GUEST_TEST_LIMIT, countGuestAttempt, guestAnswered } from './guestTestLimit.js'
@@ -46,7 +47,7 @@ function formatTime(seconds) {
 
 const isTyping = (target) => target?.closest?.('input, textarea, select, [contenteditable="true"]')
 
-export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion, onMistakes, title, poolSize = 0, onPickLength }) {
+export default function PyqTest({ paper, questions, selectionKey, browseUrl, renderQuestion, onMistakes, title, poolSize = 0, onPickLength, hard = false }) {
   const total = questions.length
   const duration = total * SECONDS_PER_QUESTION[paper]
   const { user, saveTest, loading, configured } = useAccount()
@@ -171,10 +172,19 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   }, [index])
   const choose = (id, letter) => setAttempt((current) => (live(current) ? { ...current, answers: { ...current.answers, [id]: letter } } : current))
   const clear = (id) => setAttempt((current) => {
-    if (!live(current) || !current.answers[id]) return current
-    const answers = { ...current.answers }
+    if (!live(current) || !(current.answers[id] || current.picks?.[id])) return current
+    const answers = { ...current.answers }, picks = { ...current.picks }
     delete answers[id]
-    return { ...current, answers }
+    delete picks[id]
+    return { ...current, answers, picks }
+  })
+  // hard mode: what is marked for each statement; the question counts as answered once all are marked
+  const pickStatement = (q, picks) => setAttempt((current) => {
+    if (!live(current)) return current
+    const answers = { ...current.answers }, letter = letterOf(q, picks)
+    if (letter) answers[q.id] = letter
+    else delete answers[q.id]
+    return { ...current, answers, picks: { ...current.picks, [q.id]: picks } }
   })
   const toggleMark = (id) => setAttempt((current) => (live(current) ? { ...current, marked: { ...current.marked, [id]: !current.marked?.[id] } } : current))
 
@@ -194,7 +204,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
       }
       if (!active) return
       const pick = 'abcd'.indexOf(key) >= 0 ? 'abcd'.indexOf(key) : '1234'.indexOf(key)
-      if (pick >= 0 && pick < (question.options?.length ?? 4) && !question.unscored) { event.preventDefault(); choose(question.id, 'abcd'[pick]) }
+      if (!(hard && hardOf(question)) && pick >= 0 && pick < (question.options?.length ?? 4) && !question.unscored) { event.preventDefault(); choose(question.id, 'abcd'[pick]) }
       else if (key === 'm') { event.preventDefault(); toggleMark(question.id) }
     }
     window.addEventListener('keydown', onKey)
@@ -213,7 +223,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
   const popup = limitPopup && !user && <LimitPopup paper={paper} onClose={() => setLimitPopup(false)} />
 
   if (!started) {
-    return <StartScreen paper={paper} title={title} total={total} duration={duration} poolSize={poolSize} onPickLength={onPickLength} onStart={start} />
+    return <StartScreen paper={paper} title={title} total={total} duration={duration} poolSize={poolSize} onPickLength={onPickLength} onStart={start} hard={hard} hardCount={hard ? questions.filter(hardOf).length : 0} />
   }
 
   if (finished && !review) {
@@ -225,6 +235,7 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
           <button className="link" onClick={() => setSaveRetry((value) => value + 1)}>Retry save</button>
         </p>}
         <PyqTestResults paper={paper} questions={questions} answers={attempt.answers} elapsed={elapsed} endedAt={endedAt}
+          statements={hard ? questions.filter((q) => hardOf(q) && attempt.answers[q.id]).map((q) => tally(hardOf(q), attempt.picks?.[q.id])).reduce(([a, b], [c, d]) => [a + c, b + d], [0, 0]) : null}
           submitted={attempt.submitted} browseUrl={browseUrl} onReview={(i = 0) => { move(i); setReview(true); window.scrollTo(0, 0) }} onRetake={retake} />
       </>
     )
@@ -279,17 +290,17 @@ export default function PyqTest({ paper, questions, selectionKey, browseUrl, ren
         )}
         <QuestionPalette questions={questions} answers={attempt.answers} marked={attempt.marked ?? {}} current={index}
           finished={finished} onGo={(i) => move(i)} />
-        {!finished && <p className="pyq-test__keys">Keys: <kbd>A</kbd>–<kbd>D</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>M</kbd> mark</p>}
+        {!finished && <p className="pyq-test__keys">Keys: {!(hard && hardOf(question)) && <><kbd>A</kbd>–<kbd>D</kbd> answer · </>}<kbd>←</kbd> <kbd>→</kbd> move · <kbd>M</kbd> mark</p>}
       </aside>
 
       <section className="pyq-test__question" aria-label="Test question" ref={questionTop}>
-        {renderQuestion(question, attempt.answers[question.id], choose, finished)}
+        {renderQuestion(question, attempt.answers[question.id], choose, finished, hard && hardOf(question) ? { picks: attempt.picks?.[question.id], onPick: pickStatement } : undefined)}
         {!finished && (
           <div className="pyq-test__tools">
             <button type="button" className={`pyq-test__tool${isMarked ? ' is-on' : ''}`} aria-pressed={isMarked} onClick={() => toggleMark(question.id)}>
               <FlagIcon /> {isMarked ? 'Marked for review' : 'Mark for review'}
             </button>
-            <button type="button" className="pyq-test__tool" disabled={!attempt.answers[question.id]} onClick={() => clear(question.id)}>Clear answer</button>
+            <button type="button" className="pyq-test__tool" disabled={!attempt.answers[question.id] && !attempt.picks?.[question.id]} onClick={() => clear(question.id)}>Clear answer</button>
           </div>
         )}
         <div className="practice__nav pyq-test__nav">
@@ -328,7 +339,7 @@ function durationText(seconds) {
 }
 
 // Before the clock starts: what the test is, how it is marked, and a sensible length to pick.
-function StartScreen({ paper, title, total, duration, poolSize, onPickLength, onStart }) {
+function StartScreen({ paper, title, total, duration, poolSize, onPickLength, onStart, hard, hardCount }) {
   const perQ = SECONDS_PER_QUESTION[paper]
   const marks = MARKS[paper]
   const lengths = onPickLength ? LENGTHS.filter((n) => n < poolSize) : []
@@ -337,7 +348,7 @@ function StartScreen({ paper, title, total, duration, poolSize, onPickLength, on
   useEffect(() => { go.current?.focus({ preventScroll: true }) }, [])
   return (
     <section className="test-start" aria-labelledby="test-start-title">
-      <p className="test-start__eyebrow">{PAPER_NAMES[paper]}{title ? ` · ${title}` : ''}</p>
+      <p className="test-start__eyebrow">{PAPER_NAMES[paper]}{hard ? ' · Hard mode' : ''}{title ? ` · ${title}` : ''}</p>
       <h2 id="test-start-title">{total.toLocaleString('en-IN')} {total === 1 ? 'question' : 'questions'} · {durationText(duration)}</h2>
       {long && <p className="test-start__note">That is a long test. Most aspirants practise in shorter sets — pick a length below, or take all {total.toLocaleString('en-IN')} if you have the time.</p>}
 
@@ -353,12 +364,14 @@ function StartScreen({ paper, title, total, duration, poolSize, onPickLength, on
       )}
 
       <ul className="test-start__rules">
+        {hard && <li><b>Hard mode</b>: {hardCount === 0 ? 'these questions have no statements, so they all have their options.'
+          : <>{hardCount === total ? 'every question has' : `the first ${hardCount} question${hardCount === 1 ? ' has' : 's have'}`} no options. Mark every statement right or wrong; the question is right only if all of them are.{hardCount < total && ` The other ${total - hardCount} ${total - hardCount === 1 ? 'has its' : 'have their'} options.`}</>}</li>}
         <li><b>Timer</b> starts when you press Start: {durationText(duration)} in all, about {durationText(perQ)} a question, the real exam’s pace.</li>
         <li><b>Marking</b> like UPSC: +{marks} for a right answer, −{Math.round((marks / 3) * 100) / 100} for a wrong one, 0 if you leave it.</li>
         <li><b>Move freely</b>: skip, come back, <em>mark for review</em> and clear an answer at any time. Nothing is scored until you submit.</li>
         <li><b>Safe</b>: a reload or a dropped connection keeps your answers and the clock.</li>
       </ul>
-      <p className="test-start__keys">On a keyboard: <kbd>A</kbd>–<kbd>D</kbd> to answer, <kbd>←</kbd> <kbd>→</kbd> to move, <kbd>M</kbd> to mark.</p>
+      <p className="test-start__keys">On a keyboard: {!hard && <><kbd>A</kbd>–<kbd>D</kbd> to answer, </>}<kbd>←</kbd> <kbd>→</kbd> to move, <kbd>M</kbd> to mark.</p>
       <div className="test-start__go">
         <button ref={go} type="button" className="btn btn--primary test-start__btn" onClick={onStart}>Start test</button>
       </div>

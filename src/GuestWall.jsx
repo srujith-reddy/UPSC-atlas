@@ -8,7 +8,7 @@ const SignIn = lazy(() => import('./pages/Account.jsx').then(({ AuthShell, Accou
     <div className="page account guest-wall">
       <header className="guest-wall__head">
         <h1>Sign up free to keep going</h1>
-        <p>You have used UPSCAtlas for 30 minutes as a guest. The rest of the site needs an account: it is free, and this page opens as soon as you are in.</p>
+        <p>This section needs an account. It is free, and the page opens as soon as you are in.</p>
       </header>
       <AuthShell pitch={PITCH}><AccountForm start="signup" guest={false} /></AuthShell>
     </div>
@@ -17,7 +17,7 @@ const SignIn = lazy(() => import('./pages/Account.jsx').then(({ AuthShell, Accou
 const PITCH = {
   eyebrow: 'UPSCAtlas account',
   title: 'Everything stays free.',
-  points: ['Every section, with no time limit', 'Your answers so far come with you', 'Notes and progress on every device'],
+  points: ['Every section of the site, open to you', 'Your answers so far come with you', 'Notes and progress on every device'],
 }
 
 /** In place of a new section, once a guest has spent 30 minutes here (guestTime.js). */

@@ -3,7 +3,7 @@ import { supabase } from './supabase.js'
 import { counted, visitorId } from './visitor.js'
 
 // When the "Buy me a chai" card appears. Its button opens the support page (supportPage/SupportPage.jsx). Only time with the tab in view counts, added up across pages and visits:
-//  - first after 5 minutes, then every 45 minutes after it is closed
+//  - first after 5 minutes (a guest: 10, as the sign-up pop-up comes at 5), then every 45 minutes after it is closed
 //  - after 15 seconds or more away in a payment app or on the coffee page, or after "I've sent it": quiet for 30 days, then 5 minutes, then every 45 minutes again
 //  - back within 15 seconds: too short to pay, so nothing changes; a click on the card itself then counts as closing it
 //  - right after a test scored above 45%
@@ -13,6 +13,7 @@ const MIN = 60 * 1000
 const DAY = 24 * 60 * MIN
 export const FIRST_MS = 5 * MIN
 export const EVERY_MS = 45 * MIN
+export const GUEST_FIRST_MS = 10 * MIN
 const CLICK_QUIET_MS = 30 * DAY
 const PAY_MS = 15 * 1000 // nobody can pay faster than this
 const GOOD_SCORE = 45

@@ -34,7 +34,7 @@ const quietPath = (path) => path.startsWith('/prelims/pyq/test') || path.startsW
 export default function SignupNudge() {
   const { user, loading } = useAccount()
   const { pathname } = useLocation()
-  const { quiet } = useSupport() // something timed, or focus mode, is running
+  const { quiet, due: chai } = useSupport() // the support card, and whether something timed, or focus mode, is running
   const [due, setDue] = useState(null) // the counts when it became due
   const [late, setLate] = useState(false) // 5 minutes are over
   const [ready, setReady] = useState(false) // the Google button is known, so nothing moves once the card is up
@@ -44,6 +44,12 @@ export default function SignupNudge() {
   const wanted = guest && calm && !!(due || late)
   const open = wanted && ready
   useQuiet(open) // the coffee and review cards wait
+  // the support card is up, or was closed in the last 2 minutes: not right behind it
+  const behind = useRef(false)
+  useEffect(() => {
+    if (chai) behind.current = true
+    else if (behind.current) { behind.current = false; closed.current = Date.now() }
+  }, [chai])
 
   useEffect(() => {
     if (!wanted || ready) return
@@ -59,15 +65,16 @@ export default function SignupNudge() {
       const now = Date.now(), spent = Math.min(now - last, 5000) // a sleeping laptop does not count
       last = now
       if (document.visibilityState !== 'visible' || !spendGuest(spent, pathname)) return
-      if (due || late || !calm || now - closed.current < 2 * 60_000 || isQuiet() || document.querySelector('[role="dialog"], dialog[open]')) return
+      if (chai || due || late || !calm || now - closed.current < 2 * 60_000 || isQuiet() || document.querySelector('[role="dialog"], dialog[open]')) return
       setLate(true)
     }, 1000)
     return () => clearInterval(id)
-  }, [guest, calm, due, late, pathname])
+  }, [guest, calm, due, late, chai, pathname])
 
   useEffect(() => {
-    if (!supabase || user || loading || due) return
+    if (!supabase || user || loading || due || chai) return
     const check = () => {
+      if (Date.now() - closed.current < 2 * 60_000) return
       const c = counts()
       if (Math.max(c.pyq, c.recall, c.practice) < AFTER) return
       const hide = readHide()
@@ -77,7 +84,7 @@ export default function SignupNudge() {
     check()
     const id = setInterval(check, 3000)
     return () => clearInterval(id)
-  }, [user, loading, due])
+  }, [user, loading, due, chai])
 
   // days: how long before it may show again (it also waits for AGAIN more answers)
   const later = (days = 2) => {
@@ -92,7 +99,7 @@ export default function SignupNudge() {
   const toAccount = () => later(1)
   if (late) {
     return <SignupCard eyebrow="Glad you are here" title="Make UPSCAtlas yours" perks={PERKS} onLeave={toAccount} onClose={() => later()}
-      text="A free account keeps your work on every device. As a guest you can look around for 30 minutes in all; after that, opening a new section needs an account." />
+      text="A free account keeps your notes, progress and mistakes safe, and opens every section on all your devices." />
   }
   const stats = [[due.pyq, 'PYQs answered'], [due.recall, 'Active Recall questions'], [due.practice, 'practice questions']].filter(([n]) => n)
   return <SignupCard eyebrow="Nice going" title="Don’t lose your progress" stats={stats} perks={PERKS} onLeave={toAccount} onClose={() => later()}
