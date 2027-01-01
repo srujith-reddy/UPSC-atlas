@@ -1324,6 +1324,10 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .cmdk__list code { font: 500 12.5px var(--mono); color: var(--accent-2); min-width: 190px; }
 .cmdk__foot { flex: none; display: flex; flex-wrap: wrap; gap: 14px; padding: 8px 14px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--text-3); }
 .cmdk__foot kbd { margin-right: 3px; }
+.cmdk__foot { align-items: center; }
+.cmdk__cube { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; padding: 5px 11px; border: 1px solid var(--line-2); border-radius: 9px; background: none; color: var(--text-2); font: 600 13px var(--sans); cursor: pointer; }
+.cmdk__cube:hover { border-color: var(--accent); color: var(--text); }
+@media (pointer: coarse) { .cmdk__foot > span:has(kbd) { display: none; } .cmdk__cube { min-height: 42px; margin-left: 0; flex: 1 1 auto; justify-content: center; } }
 .cmdk-toast {
   position: fixed; z-index: 101; left: 50%; bottom: 28px; transform: translateX(-50%); padding: 9px 14px; border-radius: 10px;
   font-size: 13px; background: var(--k52); border: 1px solid var(--line-2); animation: rise 0.15s ease;
@@ -1342,6 +1346,8 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .cmd-cube:active, .cmd-cube.is-dragging { cursor: grabbing; transform: scale(1.06); transition: none; }
 .cmd-cube.is-open { border-color: #34d399; }
 .cmd-cube:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+/* Geography lessons on a laptop: the view buttons stand on the right, so it waits in the empty corner above them */
+@media (min-width: 721px) { body:has(.geo-stage) .cmd-cube.is-parked { left: auto !important; right: 18px; top: calc(var(--topbar-h, 58px) + 16px) !important; } }
 .cmd-cube svg { pointer-events: none; }
 
 /* opened above the cube: the input sits next to the cube, list above it */
@@ -2473,11 +2479,6 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 
 /* ------------------------------------------------------------------ about */
 .about { max-width: 1040px; }
-.about__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.about__card { display: grid; gap: 6px; padding: 20px 22px; border: 1px solid var(--line-2); border-radius: 16px; background: var(--surface); transition: border-color 0.15s, transform 0.15s; }
-.about__card:hover { border-color: rgba(52, 211, 153, 0.5); transform: translateY(-2px); }
-.about__card h2 { margin: 0; font-size: 17px; }
-.about__card p { margin: 0; color: var(--text-2); font-size: 14px; }
 .about__contact {
   display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: 28px; margin-top: 28px;
   padding: clamp(22px, 4vw, 36px); border: 1px solid rgba(52, 211, 153, 0.3); border-radius: 20px;
@@ -2531,8 +2532,11 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 }
 .about__sign { margin: 28px 0 0; color: var(--text-3); font-size: 13.5px; text-align: center; }
 .about__sign strong { color: var(--text-2); font-weight: 600; }
+.about__chai { display: flex; flex-direction: column; align-items: center; gap: 16px; margin: 20px auto 0; text-align: center; }
+.about__chai p { margin: 0; max-width: 440px; color: var(--text-2); font-size: 15.5px; line-height: 1.6; text-wrap: balance; }
+.about__chai .btn { min-height: 46px; padding: 0 22px; gap: 9px; font-size: 15px; }
 @media (max-width: 760px) {
-  .about__grid, .about__contact { grid-template-columns: 1fr; }
+  .about__contact { grid-template-columns: 1fr; }
 }
 
 .syllabus .display { font-size: clamp(32px, 5.5vw, 56px); }
@@ -3275,7 +3279,7 @@ a.tool-card:hover .tool-card__go { color: var(--accent-2); transform: translateX
 .atlas.has-browser .atlas__busy { top: 60px; }
 @media (max-width: 820px) {
   .mode-switch, .atlas.has-browser .mode-switch, .atlas.has-states .mode-switch, .atlas.has-info .mode-switch,
-  .atlas:not(.has-browser).has-states .mode-switch, .mpx.is-setup .mode-switch, .mpx.is-report .mode-switch { left: 50%; top: 60px; }
+  .atlas:not(.has-browser).has-states .mode-switch, .atlas:not(.has-browser).has-info .mode-switch, .mpx.is-setup .mode-switch, .mpx.is-report .mode-switch { left: 50%; top: 60px; }
   .mpx .mode-switch { top: 10px; }
   .mode-switch a { height: 32px; padding: 0 13px; font-size: 12.5px; }
   .atlas__busy, .atlas.has-browser .atlas__busy { top: 104px; }
@@ -5030,8 +5034,10 @@ a, button, summary, label { -webkit-tap-highlight-color: transparent; }
   .cmdk__list button:has(b) { display: grid; gap: 1px; justify-items: start; }
 }
 @media (max-width: 720px) {
-  /* the search button is in the top bar; the cube stays only where its map commands are used */
-  body:not(:has(.atlas, .mpx)) .cmd-cube { display: none; }
+  /* until it is moved, the cube waits at the thumb, above the bottom bar and the buttons that stick to it; the maps have their own place for it */
+  body:not(:has(.atlas, .mpx)) .cmd-cube.is-parked { left: auto !important; right: 12px; top: auto !important; bottom: calc(132px + env(safe-area-inset-bottom)); }
+  /* it must not cover what is being typed */
+  body:has(.app :is(textarea, select, [contenteditable="true"], input:not([type="checkbox"], [type="radio"], [type="range"], [type="button"])):focus) .cmd-cube { visibility: hidden; }
   .mnav { max-height: calc(100dvh - 58px); overflow-y: auto; overscroll-behavior: contain; }
   .mnav__row { display: flex; gap: 4px; }
   .mnav__row .mnav__link { flex: 1; min-width: 0; }

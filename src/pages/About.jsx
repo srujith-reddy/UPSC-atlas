@@ -1,17 +1,28 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useSendMessage } from '../MessageBar.jsx'
+import Icon from '../icons.jsx'
+import { supportOpened } from '../support.js'
+import './about.css'
 
 const EMAIL = 'sruzyth@gmail.com'
 const SUBJECT = 'UPSCAtlas suggestion'
 // a mailto: link does nothing on computers without a mail app, so Gmail's web composer is offered instead
 const GMAIL = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encodeURIComponent(SUBJECT)}`
 
-const FEATURES = [
-  { title: 'Interactive Atlas', text: 'India and World maps with state profiles, rivers, passes, protected areas, oceans, seas, straits and landforms, each with exam-ready notes.', to: '/essentials/maps' },
-  { title: 'History timelines', text: 'Ancient and medieval India side by side: dynasties, rulers, battles, travellers and monuments, with maps and study notes.', to: '/essentials/timeline' },
-  { title: 'Prelims PYQs', text: 'Previous-year questions by year and topic, practice mode with saved answers, and timed tests scored the UPSC way.', to: '/prelims/pyq' },
-  { title: 'Active recall', text: 'Test yourself chapter by chapter, so revision sticks instead of fading.', to: '/prelims' },
+const GROUPS = [
+  { title: 'Practise', icon: 'target', links: [
+    ['Previous year questions', '/prelims/pyq'], ['Active Recall', '/prelims/active-recall'], ['Practice games', '/prelims/practice'],
+    ['Elimination tricks', '/prelims/tricks'], ['Open mocks near you', '/prelims/open-mocks'], ['Mains questions', '/mains'],
+  ] },
+  { title: 'Understand', icon: 'globe', links: [
+    ['India map', '/essentials/maps/india'], ['World map', '/essentials/maps/world'], ['Ancient and medieval timeline', '/essentials/timeline'], ['Modern India timeline', '/essentials/modern-history'],
+    ['Polity: how it works', '/essentials/polity'], ['Economy: what leads to what', '/essentials/economy'], ['Environment conventions', '/essentials/environment'],
+    ['Defence technology', '/essentials/defence'], ['Look-alikes', '/essentials/look-alikes'],
+  ] },
+  { title: 'Stay on track', icon: 'book', links: [
+    ['Syllabus tracker and planner', '/prelims/planner'], ['PYQ trend analysis', '/prelims/analysis'], ['Notes and mistakes', '/notes'], ['Study groups', '/groups'],
+  ] },
 ]
 
 const NEXT = [
@@ -33,22 +44,51 @@ export default function About() {
 
   return (
     <div className="page about">
-      <section className="hero hero--sm">
-        <p className="eyebrow">About</p>
-        <h1 className="display">Built for aspirants,<br /><span className="muted">one map at a time.</span></h1>
-        <p className="lede">
-          UPSCAtlas brings the places, dates and questions of the Civil Services Examination into one calm workspace,
-          so you spend your hours learning, not searching.
-        </p>
+      <section className="ab-hero">
+        <picture>
+          <source media="(max-width: 700px)" srcSet="/about/india-phone.webp" width="860" height="795" />
+          <img src="/about/india.webp" alt="India from above in the 3D map, with its mountains, plains and islands" width="1600" height="885" fetchPriority="high" />
+        </picture>
+        <div className="ab-hero__text">
+          <p className="eyebrow">About UPSCAtlas</p>
+          <h1>Built for aspirants, one map at a time.</h1>
+          <p>The places, dates and questions of the Civil Services Examination in one calm place, so your hours go into learning, not searching.</p>
+          <Link className="btn btn--primary" to="/essentials/maps/india/3d">Open this map <Icon name="arrow" size={16} /></Link>
+        </div>
+        <small>Land colours: © ESA WorldCover, Copernicus Sentinel data 2021, changed</small>
       </section>
 
-      <section className="about__grid" aria-label="What is inside">
-        {FEATURES.map((f) => (
-          <Link key={f.title} to={f.to} className="about__card">
-            <h2>{f.title}</h2>
-            <p>{f.text}</p>
+      <section className="ab-in" aria-labelledby="ab-in-title">
+        <h2 id="ab-in-title">See it, solve it, remember it</h2>
+        <div className="ab-show">
+          <Link className="ab-card ab-card--wide" to="/essentials/museum">
+            <img src="/about/museum.webp" alt="" loading="lazy" width="1200" height="540" />
+            <div><h3>Walk through Art and Culture</h3><p>A 3D museum where temples, caves, paintings and dances hang on the walls.</p></div>
           </Link>
-        ))}
+          <Link className="ab-card" to="/prelims/csat">
+            <div className="ab-sheet"><img src="/about/csat.webp" alt="" loading="lazy" width="1034" height="684" /></div>
+            <div><h3>CSAT, worked out by hand</h3><p>Every maths and reasoning question solved step by step, like a friend’s notebook.</p></div>
+          </Link>
+          <Link className="ab-card" to="/prelims/daily">
+            <div className="ab-ten" aria-hidden="true">
+              <div className="ab-ten__bar">{Array.from({ length: 10 }, (_, i) => <i key={i} className={i < 6 ? 'is-done' : undefined} />)}</div>
+              <p>Who presides over the Rajya Sabha?</p>
+              <span>The President</span>
+              <span className="is-right">The Vice-President ✓</span>
+              <span>The Speaker</span>
+            </div>
+            <div><h3>Daily 10</h3><p>Ten fresh questions a day, the same for everyone. Then it roasts your score.</p></div>
+          </Link>
+        </div>
+
+        <div className="ab-more">
+          {GROUPS.map((g) => (
+            <div key={g.title}>
+              <h3><Icon name={g.icon} size={19} /> {g.title}</h3>
+              <ul>{g.links.map(([name, to]) => <li key={to}><Link to={to}>{name}</Link></li>)}</ul>
+            </div>
+          ))}
+        </div>
       </section>
 
       <section className="cooking" aria-labelledby="cooking-title">
@@ -92,6 +132,11 @@ export default function About() {
       </section>
 
       <p className="about__sign">Built with love <span aria-hidden="true">❤️</span> by <strong>Srujith</strong>, for every aspirant on the long road to the Civil Services.</p>
+
+      <section className="about__chai">
+        <p>UPSCAtlas is free, and I build it alone. If it helped your preparation, a chai keeps me going.</p>
+        <Link className="btn btn--primary" to="/support" onClick={supportOpened}><Icon name="coffee" size={18} /> Buy me a chai</Link>
+      </section>
     </div>
   )
 }
@@ -116,7 +161,7 @@ function ContactForm() {
       {!user && (
         <div className="about__form-who">
           <input name="name" maxLength={100} autoComplete="name" placeholder="Name (optional)" aria-label="Name (optional)" />
-          <input name="email" type="email" maxLength={254} autoComplete="email" placeholder="Email for a reply (optional)" aria-label="Email for a reply (optional)" />
+          <input name="email" type="email" maxLength={254} autoComplete="email" placeholder="Email (optional)" aria-label="Email for a reply (optional)" />
         </div>
       )}
       {error && <p className="about__form-error" role="alert">{error}</p>}

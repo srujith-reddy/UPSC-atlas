@@ -9,6 +9,8 @@ import PlaceFacts from './PlaceFacts.jsx'
 import SheetGrip from './SheetGrip.jsx'
 import ModeSwitch from './ModeSwitch.jsx'
 import { GroupPicker, YearSlider } from './MapExtras.jsx'
+import { AddPlace, drawMine, MINE_COLOR, MyNote, MyPlace, MyPlacesList, PinIcon, useKeyboardRoom } from './MyPlaces.jsx'
+import { noteId, placeKey, useMine } from './mine.js'
 import Spinner from '../Spinner.jsx'
 import { getTheme } from '../theme.js'
 import { useDragDock } from '../timeline/useDragDock.js'
@@ -104,6 +106,7 @@ export default function MapsPage() {
   const [selected, setSelected] = useState(null)
   const [stateAside, setStateAside] = useState(false)   // state profile moved to the side by the user
   const atlasRef = useRef(null)
+  useKeyboardRoom(atlasRef)
   const selectedRef = useRef(null)
   selectedRef.current = selected
   const returnTo = useRef(null)  // where the user was before a place card opened: camera, panels, scroll positions
@@ -126,6 +129,11 @@ export default function MapsPage() {
   const group = groupInfo?.groups.find((g) => g.id === groupSel)
   const [pickedCountry, setPickedCountry] = useState(null)  // a member clicked in the grouping card: its borders glow
   useEffect(() => { setPickedCountry(null) }, [groupSel])
+  // the user's own places and descriptions. adding: null | {} (a new one) | { edit: place }
+  const mine = useMine()
+  const [mineShown, setMineShown] = useState(true)
+  const [adding, setAdding] = useState(null)
+  const tapRef = useRef(null)
   const baseFilters = useRef({})
   const selRef = useRef([])
   useEffect(() => { selRef.current = selStates }, [selStates])
@@ -146,6 +154,7 @@ export default function MapsPage() {
     setHillshade(pending?.mode === 'clean' ? false : true)
     if (pending) setTimeout(() => { if (window.__atlasPendingLayers === pending) window.__atlasPendingLayers = null }, 1000)
     setSelected(null)
+    setAdding(null)
     setQuery('')
     setHidden({})
     setOpenIdx({})
@@ -330,6 +339,9 @@ export default function MapsPage() {
       : /Line/.test(f.geometry.type) ? 1 : f.layer.id.endsWith('-label') ? 2 : 3)
     let clearTimer = null
     const onClick = (e) => {
+      if (tapRef.current) { tapRef.current(e.lngLat); return } // choosing where an own place goes
+      const own = map.getLayer('mine-pin') && map.queryRenderedFeatures(near(e.point, 4), { layers: ['mine-pin'] })[0]
+      if (own) { openInfo({ mine: own.properties.id }); return }
       // a click outside the selected states clears the selection (deferred so a double-click can add a state instead)
       if (region === 'india' && selRef.current.length) {
         const st = map.queryRenderedFeatures(e.point, { layers: ['india-land'] })[0]
@@ -359,11 +371,13 @@ export default function MapsPage() {
       openInfo({ layer, props: f.properties })
     }
     const onMove = (e) => {
-      const ids = clickable.filter((id) => map.getLayer(id))
+      if (tapRef.current) { map.getCanvas().style.cursor = 'crosshair'; return }
+      const ids = [...clickable, 'mine-pin'].filter((id) => map.getLayer(id))
       const f = ids.length && map.queryRenderedFeatures(near(e.point), { layers: ids })
       map.getCanvas().style.cursor = f && f.length ? 'pointer' : ''
     }
     const onDbl = (e) => {
+      if (tapRef.current) { e.preventDefault(); return }
       if (region !== 'india') return
       clearTimeout(clearTimer)
       // exact hit first; otherwise the smallest state/UT within a few pixels (tiny UTs and islands at low zoom)
@@ -380,6 +394,13 @@ export default function MapsPage() {
     return () => { clearTimeout(clearTimer); map.off('click', onClick); map.off('dblclick', onDbl); map.off('mousemove', onMove) }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, data, items, region])
+
+  // the user's pins, above every other layer (the place being changed is shown by the card's own pin)
+  useEffect(() => {
+    const map = mapRef.current
+    if (!map || !ready || !map.style?._loaded) return
+    drawMine(map, mine.places.filter((p) => p.id !== adding?.edit?.id), mineShown, getTheme() === 'light')
+  }, [mine.places, mineShown, adding, ready, data, items, region, selStates])
 
   // visibility toggles
   useEffect(() => {
@@ -473,6 +494,7 @@ export default function MapsPage() {
 
   // Open a place card. The first card remembers the view it was opened from, so Back can return to it exactly.
   function openInfo(sel) {
+    setAdding(null)
     if (!selectedRef.current) {
       const map = mapRef.current
       const scrolls = [...(atlasRef.current?.querySelectorAll('*') || [])].filter((el) => el.scrollTop > 0).map((el) => [el, el.scrollTop])
@@ -490,6 +512,33 @@ export default function MapsPage() {
     if (r.camera) mapRef.current?.flyTo({ ...r.camera, duration: 700 })
     // restore scroll positions once the panels are back on screen
     requestAnimationFrame(() => requestAnimationFrame(() => { for (const [el, top] of r.scrolls) if (el.isConnected) el.scrollTop = top }))
+  }
+
+  function startAdding(edit) {
+    closeInfo()
+    if (isMobileMap()) setPanelOpen(false)
+    setMineShown(true)
+    setAdding(edit ? { edit } : {})
+  }
+  function openMine(p) {
+    setMineShown(true)
+    openInfo({ mine: p.id })
+    if (isMobileMap()) setPanelOpen(false)
+    const map = mapRef.current
+    if (!map) return
+    map.flyTo({ center: [p.lon, p.lat], zoom: Math.max(map.getZoom(), region === 'india' ? 7 : 4), duration: 900, offset: isMobileMap() ? [0, -map.getContainer().clientHeight * 0.17] : [0, 0] })
+  }
+  const rowOfNote = (n) => index.find((r) => r.layer === n.layer && placeKey(r.props) === n.key)
+  function openNote(n) {
+    const row = rowOfNote(n)
+    if (row) focus(row)
+    else openInfo({ layer: n.layer, props: { id: n.key.split('::')[0] || undefined, name: n.name } })
+  }
+  // "already on the map": go there, with what was typed so far
+  function goExisting(x, draft) {
+    setAdding(null)
+    if (x.mine) openMine(x.mine)
+    else focus(x.row, draft.trim())
   }
 
   function pickByName(name) {
@@ -596,7 +645,7 @@ export default function MapsPage() {
     const map = mapRef.current
     if (!map || !ready) return
     const p = selected?.props
-    highlight(map, items, p ? { layer: selected.layer, key: p.id ? 'id' : 'name', value: p.id ?? p.name } : null)
+    highlight(map, items, p && !selected.mine ? { layer: selected.layer, key: p.id ? 'id' : 'name', value: p.id ?? p.name } : null)
   }, [selected, ready, items, data])
 
   // search index across loaded features
@@ -623,7 +672,11 @@ export default function MapsPage() {
         let bbox = bboxOf((poly || f).geometry)
         const cb = coreBox.get(p.id)
         if (cb) bbox = [Math.min(bbox[0], cb[0]), Math.min(bbox[1], cb[1]), Math.max(bbox[2], cb[2]), Math.max(bbox[3], cb[3])]
-        out.push({ layer: it.id, layerLabel: it.label, color: it.color, props: p, bbox })
+        out.push({ layer: it.id, layerLabel: it.label, color: it.color, props: p, bbox,
+          // where it is, to notice that a place being added is on the map already (regions and borders are too wide for that)
+          pt: f.geometry.type === 'Point' && !it.label_only && !it.base && !it.timeSlider ? f.geometry.coordinates : null,
+          path: /Line/.test(f.geometry.type) && !it.refLine ? f.geometry : null,
+          area: !it.base && !it.timeSlider && /Polygon/.test((poly || f).geometry.type) ? (poly || f).geometry : null })
       }
     }
     return out.sort((a, b) => a.props.name.localeCompare(b.props.name))
@@ -692,12 +745,12 @@ export default function MapsPage() {
     return (matches.length ? matches : index.filter((r) => fuzzyName(r.props.name, q))).slice(0, 40)
   }, [query, index])
 
-  function focus(r) {
+  function focus(r, draft) {
     const map = mapRef.current
     if (isMobileMap()) setPanelOpen(false)
     setVisible((v) => ({ ...v, [r.layer]: true }))
     if (hidden[r.layer]?.[rowKey(r.props)]) toggleFeature(r, true)
-    openInfo({ layer: r.layer, props: r.props })
+    openInfo({ layer: r.layer, props: r.props, draft })
     if (!map) return
     const [x0, y0, x1, y1] = r.bbox
     const padding = mapPadding(map, { top: 80, bottom: 80, left: panelOpen ? 380 : 60, right: 400 }, 0.36)  // the place card opens on the right
@@ -706,6 +759,10 @@ export default function MapsPage() {
       map.flyTo({ center: [x0, y0], zoom: Math.max(map.getZoom(), 8), duration: 900, offset })
     } else map.fitBounds([[x0, y0], [x1, y1]], { padding, maxZoom: 10, duration: 900 })
   }
+
+  const q = query.trim().toLowerCase()
+  const mineFound = q.length < 2 ? [] : mine.places.filter((p) => p.name.toLowerCase().includes(q) || p.text.toLowerCase().includes(q))
+  const selectedMine = selected?.mine && mine.places.find((p) => p.id === selected.mine)
 
   const counts = useMemo(() => {
     const c = {}
@@ -761,7 +818,7 @@ export default function MapsPage() {
   }, [jump, tab, indexLayers.length])
 
   return (
-    <div ref={atlasRef} className={`atlas${region === 'india' && selStates.length ? ' has-states' : ''}${panelOpen ? ' has-browser' : ''}${selected ? ' has-info' : ''}`}>
+    <div ref={atlasRef} className={`atlas${region === 'india' && selStates.length ? ' has-states' : ''}${panelOpen ? ' has-browser' : ''}${selected || adding ? ' has-info' : ''}`}>
       <div className="atlas__mobile-tools" role="group" aria-label="Map controls">
         <div className="seg" aria-label="Map region" role="group">
           <button aria-pressed={region === 'india'} className={region === 'india' ? 'is-on' : ''} onClick={() => navigate('/essentials/maps/india')}>India</button>
@@ -786,8 +843,15 @@ export default function MapsPage() {
           </div>
         </div>
 
-        {results.length > 0 ? (
+        {results.length > 0 || mineFound.length > 0 ? (
           <div className="results">
+            {mineFound.map((p) => (
+              <button key={p.id} className="result" onClick={() => openMine(p)}>
+                <span className="dot" style={{ background: MINE_COLOR }} />
+                <span className="result__name">{p.name}</span>
+                <span className="result__meta">Your place</span>
+              </button>
+            ))}
             {results.map((r, i) => (
               <button key={i} className="result" onClick={() => focus(r)}>
                 <span className="dot" style={{ background: r.color }} />
@@ -797,7 +861,9 @@ export default function MapsPage() {
             ))}
           </div>
         ) : query.trim().length >= 2 ? (
-          <p className="empty">No matches.</p>
+          <div className="empty">No matches.
+            <button type="button" className="mine__new" onClick={() => startAdding()}><PinIcon plus /> Add your own place</button>
+          </div>
         ) : (
           <>
             <div className="tabs">
@@ -806,6 +872,8 @@ export default function MapsPage() {
             </div>
             {tab === 'layers' ? (
               <div className="layers">
+                <MyPlacesList places={mine.places} notes={mine.notes.filter((n) => n.r === region)} shown={mineShown} setShown={setMineShown}
+                  onAdd={() => startAdding()} onPlace={openMine} onNote={openNote} />
                 {groups.map((g) => {
                   const onCount = g.items.filter((it) => visible[it.id]).length
                   const all = onCount === g.items.length
@@ -942,13 +1010,25 @@ export default function MapsPage() {
         </button>
       )}
 
-      {selected && <InfoCard sel={selected} items={items} onClose={closeInfo} onBack={returnTo.current ? backFromInfo : null}
-        onState={region === 'india' && selected.layer === 'states' ? () => openState(selected.props.name) : null} />}
+      {ready && !adding && (
+        <button type="button" className="mine__open" onClick={() => startAdding()} title="Add your own place"><PinIcon size={18} plus /><span>Add a place</span></button>
+      )}
+      {adding && (
+        <AddPlace key={`${region}${adding.edit?.id || ''}`} map={mapRef.current} region={region} tapRef={tapRef} index={index} places={mine.places} edit={adding.edit}
+          onClose={() => setAdding(null)} onUse={goExisting} onSaved={(id) => { setAdding(null); openInfo({ mine: id }) }} />
+      )}
+      {selectedMine && <InfoCard key={selectedMine.id} sel={{ props: {} }} items={items} onClose={closeInfo} onBack={returnTo.current ? backFromInfo : null}>
+        <MyPlace place={selectedMine} onEdit={() => startAdding(selectedMine)} onDeleted={closeInfo} />
+      </InfoCard>}
+      {selected && !selected.mine && <InfoCard sel={selected} items={items} onClose={closeInfo} onBack={returnTo.current ? backFromInfo : null}
+        onState={region === 'india' && selected.layer === 'states' ? () => openState(selected.props.name) : null}
+        note={<MyNote key={`${noteId(region, selected.layer, selected.props)}${selected.draft || ''}`} region={region} layer={selected.layer} p={selected.props} notes={mine.notes} draft={selected.draft} />} />}
     </div>
   )
 }
 
-function InfoCard({ sel, items, onClose, onBack, onState }) {
+// children: a card of its own content (the user's places). note: the user's description, under the map's facts
+function InfoCard({ sel, items, onClose, onBack, onState, note, children }) {
   const p = sel.props
   const it = items.find((i) => i.id === sel.layer)
   const dock = useDragDock('upscatlas.infoPos', 'Move the place details (drag, or arrow keys). Double-click to put it back.')
@@ -965,9 +1045,14 @@ function InfoCard({ sel, items, onClose, onBack, onState }) {
         <span className="info__grip" {...dock.handleProps}><i /><i /><i /><i /><i /><i /></span>
         <button className="info__x" onClick={onClose} aria-label="Close place details">×</button>
       </div>
-      <span className="info__kind" style={{ color: it?.color }}>{it?.label || p.type}</span>
-      <h2>{p.name}</h2>
-      <PlaceFacts p={p} />
+      {children || (
+        <>
+          <span className="info__kind" style={{ color: it?.color }}>{it?.label || p.type}</span>
+          <h2>{p.name}</h2>
+          <PlaceFacts p={p} />
+        </>
+      )}
+      {note}
       {onState && <button className="btn btn--primary info__state" onClick={onState}>View state profile</button>}
       {onState && <p className="info__hint">Tip: double-click (or double-tap) states to select one or more; their profiles open on the right.</p>}
     </div>

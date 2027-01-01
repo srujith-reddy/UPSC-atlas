@@ -1,0 +1,74 @@
+/* The About page. The contact form, What's cooking and the chai button are in styles.css */
+.ab-hero { position: relative; overflow: hidden; min-height: 560px; display: flex; align-items: center; border-radius: 24px; background: #050a14; color: #fff; isolation: isolate; }
+.ab-hero picture { position: absolute; inset: 0; z-index: -1; }
+.ab-hero img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%; }
+.ab-hero picture::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(4 8 16 / .94) 12%, rgb(4 8 16 / .72) 38%, transparent 66%); }
+.ab-hero__text { width: min(380px, 42%); margin-left: 40px; padding: 40px 0 52px; }
+.ab-hero .eyebrow { margin: 0 0 16px; color: #6ee7b7; }
+.ab-hero h1 { margin: 0 0 18px; font: 750 clamp(30px, 3.9vw, 42px)/1.1 var(--display); letter-spacing: -.03em; color: #fff; text-wrap: balance; }
+.ab-hero__text > p:not(.eyebrow) { margin: 0 0 26px; font-size: 16.5px; line-height: 1.6; color: rgb(255 255 255 / .84); }
+.ab-hero .btn, .ab-hero small { text-decoration: none; }
+.ab-hero .btn { min-height: 46px; padding: 0 20px; gap: 9px; }
+.ab-hero small { position: absolute; right: 16px; bottom: 10px; font-size: 11.5px; color: rgb(255 255 255 / .62); }
+
+.ab-in { margin-top: 64px; }
+.ab-in > h2 { margin: 0 0 22px; font-size: clamp(26px, 3.6vw, 34px); letter-spacing: -.02em; text-wrap: balance; }
+.ab-show { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.ab-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line-2); border-radius: 20px; background: var(--surface); color: var(--text); transition: border-color .2s; }
+.ab-card:hover { border-color: var(--accent); }
+.ab-card--wide { grid-column: 1 / -1; }
+.ab-card > img { display: block; width: 100%; height: 340px; object-fit: cover; }
+.ab-card > div:last-child { padding: 20px 24px 24px; }
+.ab-card h3 { margin: 0 0 6px; font-size: 20px; letter-spacing: -.01em; }
+.ab-card > div:last-child p { margin: 0; color: var(--text-2); font-size: 15px; line-height: 1.55; }
+.ab-sheet, .ab-ten { height: 270px; overflow: hidden; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--accent) 8%, var(--bg-2)); }
+.ab-sheet { padding: 26px 26px 0; }
+.ab-sheet img { display: block; width: 100%; height: auto; border-radius: 10px 10px 0 0; box-shadow: 0 10px 30px rgb(0 0 0 / .28); transition: transform .3s ease; }
+.ab-card:hover .ab-sheet img { transform: translateY(-6px); }
+.ab-ten { display: flex; flex-direction: column; justify-content: center; gap: 9px; padding: 20px 28px; }
+.ab-ten__bar { display: flex; gap: 5px; margin-bottom: 8px; }
+.ab-ten__bar i { flex: 1; height: 4px; border-radius: 4px; background: var(--line-2); }
+.ab-ten__bar .is-done { background: var(--accent); }
+.ab-ten p { margin: 0 0 4px; font-size: 16.5px; font-weight: 600; }
+.ab-ten span { display: flex; align-items: center; justify-content: space-between; min-height: 40px; padding: 0 14px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--bg-2); color: var(--text-2); font-size: 14.5px; }
+.ab-ten .is-right { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, var(--bg-2)); color: var(--text); font-weight: 600; }
+
+.ab-more { display: grid; grid-template-columns: 1fr 1.9fr 1fr; gap: 40px; margin-top: 48px; }
+.ab-more h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; font-size: 18px; }
+.ab-more h3 svg { color: var(--accent-2); }
+.ab-more ul { margin: 0; padding: 0; list-style: none; }
+.ab-more div:nth-child(2) ul { columns: 2; column-gap: 32px; }
+.ab-more li { break-inside: avoid; }
+.ab-more a { display: block; padding: 7px 0; color: var(--text-2); font-size: 15px; line-height: 1.45; }
+.ab-more a:hover { color: var(--accent-2); }
+
+@media (max-width: 820px) {
+  .ab-more { grid-template-columns: 1fr 1fr; gap: 32px 28px; }
+  .ab-more div:nth-child(2) { grid-column: 1 / -1; order: 3; }
+}
+@media (max-width: 700px) {
+  /* the picture on top, the words under it */
+  .ab-hero { display: block; min-height: 0; border-radius: 20px; }
+  .ab-hero picture { position: relative; display: block; inset: auto; }
+  .ab-hero img { display: block; height: auto; aspect-ratio: 860 / 700; object-position: 50% 30%; }
+  .ab-hero picture::after { background: linear-gradient(transparent 62%, #050a14); }
+  .ab-hero__text { width: auto; margin: -28px 0 0; padding: 0 20px 20px; }
+  .ab-hero h1 { font-size: 32px; }
+  .ab-hero .eyebrow { margin-bottom: 10px; }
+  .ab-hero__text > p:not(.eyebrow) { font-size: 16px; margin-bottom: 20px; }
+  .ab-hero small { position: static; display: block; padding: 0 20px 16px; }
+  .ab-in { margin-top: 48px; }
+  .ab-show { grid-template-columns: 1fr; }
+  .ab-card > img { height: 200px; }
+  .ab-sheet, .ab-ten { height: 240px; }
+  .ab-sheet { padding: 20px 20px 0; }
+  .ab-ten { padding: 16px 20px; }
+  .ab-card > div:last-child { padding: 18px 20px 20px; }
+  .ab-more a { padding: 10px 0; }
+}
+@media (max-width: 480px) {
+  .ab-more { grid-template-columns: 1fr; gap: 28px; }
+  .ab-more div:nth-child(2) { order: 0; }
+  .ab-more ul, .ab-more div:nth-child(2) ul { columns: 2; column-gap: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .ab-sheet img { transition: none; } }

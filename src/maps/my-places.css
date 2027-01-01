@@ -1,0 +1,89 @@
+/* Own places and descriptions on the Atlas maps (MyPlaces.jsx) */
+.mine__open { position: absolute; z-index: 5; right: 54px; bottom: 10px; display: inline-flex; align-items: center; gap: 7px; height: 40px; padding: 0 14px 0 11px;
+  border-radius: 11px; border: 1px solid var(--line-2); background: var(--k9); backdrop-filter: blur(14px); color: var(--text); font: 600 13px var(--sans); box-shadow: 0 10px 30px var(--k8); transition: right .2s; }
+.mine__open:hover { border-color: #f43f5e; }
+.mine__open svg { color: #f43f5e; }
+.atlas.has-info .mine__open { right: 346px; }
+.atlas.has-states .mine__open { right: 430px; }
+.atlas:has(.mx) .mine__open { display: none; }
+
+/* the command cube would sit on the form */
+body:has(.info.mine) .cmd-cube { visibility: hidden; }
+.mine { width: 340px; }
+.mine__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.mine .mine__head h2 { margin: 0; font-size: 18px; }
+.mine .mine__head .info__x { position: static; flex: none; margin: -4px -6px -4px 0; }
+.mine__how { width: 100%; margin-bottom: 10px; }
+.mine__how button { flex: 1; min-height: 36px; white-space: nowrap; }
+.mine__tip { margin: 0 0 10px; font-size: 13px; line-height: 1.5; color: var(--text-2); }
+.mine__tip b { color: var(--text); font-weight: 600; }
+.mine__two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 8px; }
+.mine__two label, .mine__field { display: grid; gap: 5px; font-size: 12.5px; font-weight: 600; color: var(--text-2); }
+.mine__field { margin-bottom: 12px; }
+.mine__two input, .mine__field :is(input, textarea) { width: 100%; min-width: 0; box-sizing: border-box; padding: 9px 11px; border-radius: 9px; border: 1px solid var(--line-2); background: var(--surface); color: var(--text); font: 400 14px/1.5 var(--sans); }
+.mine__field textarea { resize: vertical; min-height: 84px; }
+:is(.mine__two, .mine__field) :is(input, textarea):focus-visible { outline: 2px solid var(--accent-2); outline-offset: 0; border-color: transparent; }
+.mine__two input[aria-invalid="true"] { border-color: #f43f5e; }
+.mine__error { margin: 0 0 10px; font-size: 13px; line-height: 1.5; color: #fb7185; }
+[data-theme="light"] .mine__error { color: #be123c; }
+.mine__link { padding: 0; border: 0; background: none; color: var(--accent-2); font: 600 13px var(--sans); text-decoration: underline; text-underline-offset: 3px; }
+.mine__small { margin: 10px 0 0; font-size: 12px; line-height: 1.5; color: var(--text-3); }
+.mine__small a { color: var(--accent-2); }
+.mine__save { width: 100%; justify-content: center; height: 42px; }
+
+.mine__alike { margin-bottom: 12px; padding: 11px 12px 6px; border-radius: 11px; border: 1px solid var(--line-2); background: var(--surface); }
+.mine__alike > b { font-size: 13.5px; }
+.mine__alike p { margin: 2px 0 6px; font-size: 12.5px; color: var(--text-2); }
+.mine__alike button { display: flex; align-items: baseline; gap: 9px; width: 100%; padding: 8px 0; border: 0; border-top: 1px solid var(--line); background: none; color: var(--text); font: 600 13.5px/1.35 var(--sans); text-align: left; }
+.mine__alike button:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.mine__alike i { flex: none; width: 8px; height: 8px; border-radius: 50%; }
+.mine__alike small { display: block; font-weight: 400; font-size: 12px; color: var(--text-2); }
+
+.mine__text { margin: 0 0 12px; font-size: 14px; line-height: 1.6; color: var(--text); white-space: pre-wrap; overflow-wrap: anywhere; }
+.mine__row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; font-size: 13px; }
+.mine__row .btn { height: 38px; }
+.mine__row .mine__del { background: #be123c; border-color: #be123c; color: #fff; }
+.mine__note { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.mine__note > b { display: block; margin-bottom: 5px; font-size: 12.5px; color: var(--text-2); }
+.mine__note .mine__text { margin-bottom: 6px; }
+.mine__note .mine__field { margin-bottom: 0; }
+.mine__addnote { width: 100%; min-height: 40px; margin-top: 12px; border: 1px dashed var(--line-2); border-radius: 10px; background: none; color: var(--accent-2); font: 600 13px var(--sans); }
+.mine__addnote:hover { border-color: var(--accent-2); }
+.mine__new { display: flex; align-items: center; gap: 9px; width: 100%; min-height: 38px; padding: 0 8px; border: 0; border-radius: 9px; background: none; color: var(--text); font: 600 13.5px var(--sans); text-align: left; }
+.mine__new:hover { background: var(--surface); }
+.mine__new svg { color: #f43f5e; }
+.mine__dot { background: none; border: 2px solid #f43f5e; }
+
+@media (max-width: 820px) {
+  /* within reach of the thumb; an icon under the zoom buttons while something else uses the bottom of the map */
+  .mine__open { left: 50%; right: auto; transform: translateX(-50%); bottom: max(16px, env(safe-area-inset-bottom)); height: 48px; padding: 0 20px 0 16px; border-radius: 24px; font-size: 15px; white-space: nowrap; }
+  .atlas.has-browser .mine__open { display: none; }
+  .atlas:is(.has-info, .has-states, :has(.mx, .mx-tab, .state-tab)) .mine__open { display: inline-flex; top: 156px; left: auto; right: 8px; bottom: auto; transform: none; width: 46px; height: 46px; padding: 0; justify-content: center; border-radius: 11px; }
+  .atlas:is(.has-info, .has-states, :has(.mx, .mx-tab, .state-tab)) .mine__open span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  /* Save stays in view at the foot of the card while the rest scrolls */
+  .atlas .mine__foot { position: sticky; bottom: -16px; z-index: 1; margin: 10px -18px -16px; padding: 10px 18px 14px; background: var(--bg-2); border-top: 1px solid var(--line); }
+  .atlas .info:has(.mine__foot) { scroll-padding: 34px 0 88px; } /* a field brought into view stops above Save and below the grip */
+  .mine__foot .mine__save { height: 48px; font-size: 15px; }
+  .mine__foot .mine__error { margin-bottom: 8px; }
+  .mine__small { margin-top: 0; }
+  .mine__alike button:nth-of-type(n + 3) { display: none; }
+  /* the keyboard is open: the card sits on top of it */
+  .atlas.is-typing .info { bottom: calc(var(--kb) + 4px) !important; max-height: max(190px, calc(var(--seen) - 124px)) !important; }
+  .atlas.is-typing .info .mine__small { display: none; }
+  .atlas.is-typing .mine .mine__head { margin-bottom: 6px; }
+  .atlas .info.mine { max-height: 58%; }
+  .atlas .info:has(> .mine__row) { max-height: 48%; }
+  .atlas:has(.info.mine) .mode-switch { display: none; } /* room for the map while choosing the place */
+  .atlas .info:has(.mine__note textarea) { max-height: 62%; }
+  .atlas .mine .mine__head .info__x { position: static; width: 44px; height: 44px; margin: -10px -8px -10px 0; }
+  .mine__how button, .mine__new { min-height: 44px; }
+  .mine__two input, .mine__field :is(input, textarea) { font-size: 16px; }
+  .mine__row .btn, .mine__addnote { height: auto; min-height: 44px; }
+  .mine__alike button { min-height: 44px; }
+}
+/* short screens (the browser inside X): Name fits above Save */
+@media (max-width: 820px) and (max-height: 620px) {
+  .atlas .info.mine { max-height: 66%; }
+  .atlas .mine .mine__head { margin-bottom: 6px; }
+  .mine__foot .mine__save { height: 44px; }
+}

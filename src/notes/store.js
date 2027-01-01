@@ -122,6 +122,13 @@ export function deletePage(id) {
   return gone
 }
 
+// A hidden record kept among the pages for another part of the site (the user's own map places, src/maps/mine.js), so that
+// it is saved and synced like a page but never shows in the page tree. record null: removed
+export function putHidden(id, record) {
+  const u = Date.now()
+  commit({ ...state, pages: { ...state.pages, [id]: record ? { ...record, hidden: true, u } : { del: true, u } } }, { pages: [id] })
+}
+
 // undoes a deletion: the records taken before deletePage are put back, dated now so the account takes them too
 export function restorePages(records) {
   const now = Date.now()

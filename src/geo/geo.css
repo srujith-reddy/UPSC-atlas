@@ -69,7 +69,6 @@
 .geo-quiz .geo-why { margin-top: 8px; } .geo-quiz .is-ok { color: #6ee7a8; } .geo-quiz .is-no { color: #ff9b8d; }
 .geo-score { display: flex; align-items: center; justify-content: space-between; font: 800 22px var(--display); }
 .geo .ec-pyq { display: flex; flex-wrap: wrap; gap: 10px; } .geo .ec-pyq span { display: none; } .geo .ec-pyq a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 13px; background: rgba(255, 155, 61, .16); color: #ffd3a5; font-weight: 700; text-decoration: none; } .geo .ec-pyq a:hover { background: rgba(255, 155, 61, .28); }
-.app:has(.geo) .cmd-cube { display: none; }
 .geo-bodies { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 24px; align-items: center; } .geo-bodies svg, .geo-map svg { display: block; width: 100%; border-radius: 20px; }
 .geo-bodies svg { background: linear-gradient(#2f78c4, #a9d3ee 16%); } .geo-bodies text { font: 800 19px var(--sans); fill: #fff; paint-order: stroke; stroke: rgba(10, 5, 4, .85); stroke-width: 5px; cursor: pointer; } .geo-bodies text.is-on { fill: #ffe2b8; }
 .geo-pick { display: grid; gap: 8px; } .geo-pick button { min-height: 52px; padding: 8px 16px; border: 0; border-radius: 14px; background: rgba(255, 255, 255, .07); color: #d9cfcb; font: 500 15px/1.4 var(--sans); text-align: left; } .geo-pick b { display: block; font-size: 16.5px; color: #fff; }

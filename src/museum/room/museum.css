@@ -193,4 +193,3 @@
   .mu-title p:not(.mu-where), .mu-hello p { font-size: 17px; }
 }
 @media (prefers-reduced-motion: reduce) { .mu * { animation: none !important; transition: none !important; } }
-.app--full:has(.mu) ~ .cmd-cube, body:has(.mu) .cmd-cube { display: none; } /* the search button at the top of the page still opens search */

@@ -436,6 +436,7 @@ export default function CommandBar() {
     return clampPos({ x: window.innerWidth - CUBE - 22, y: window.innerHeight - CUBE - 150 })
   })
 
+  const [cube, setCube] = useState(() => { try { return localStorage.getItem(HIDE_KEY) !== '1' } catch { return true } }) // the floating button, unless they hid it
   const [beside, setBeside] = useState(pos) // where the cube was when it opened the bar
   const [value, setValue] = useState('')
   const [docked, setDocked] = useState(true) // true: at the top of the screen; false: beside the cube
@@ -465,7 +466,7 @@ export default function CommandBar() {
   }, [])
   useEffect(() => {
     if (!msg) return
-    const t = setTimeout(() => setMsg(null), 2800)
+    const t = setTimeout(() => setMsg(null), msg.long ? 5000 : 2800)
     return () => clearTimeout(t)
   }, [msg])
 
@@ -555,6 +556,13 @@ export default function CommandBar() {
     if (!r.features) setMsg({ tone: 'ok', text: r.text })  // feature results come back from the map
   }
 
+  function switchCube() {
+    const on = !cube
+    setCube(on); setOpen(false)
+    try { if (on) localStorage.removeItem(HIDE_KEY); else localStorage.setItem(HIDE_KEY, '1') } catch { /* kept until the page is closed */ }
+    setMsg({ tone: 'ok', text: on ? 'The cube button is back' : 'Cube hidden. Use the search icon at the top to bring it back', long: !on })
+  }
+
   function onKeyDown(e) {
     if (e.key === 'ArrowDown') { e.preventDefault(); setPick((p) => Math.min(p + 1, sugg.length - 1)) }
     else if (e.key === 'ArrowUp') { e.preventDefault(); setPick((p) => Math.max(p - 1, -1)) }
@@ -606,12 +614,13 @@ export default function CommandBar() {
             <div className="cmdk__foot">
               <span><kbd>↑</kbd><kbd>↓</kbd> pick</span>{!words && <span><kbd>Tab</kbd> complete</span>}<span><kbd>↵</kbd> {words ? 'open' : 'run'}</span>
               {words ? <span>Type <code>/</code> for map and timer commands</span> : <span><code>/help</code> all commands · <code>+</code> show · <code>-</code> hide</span>}
+              <button type="button" className="cmdk__cube" onClick={switchCube}>{cube ? 'Hide the cube button' : 'Show the cube button'}</button>
             </div>
           </div>
         </div>
       )}
       {msg && <div className={`cmdk-toast cmdk-toast--${msg.tone}`}>{msg.text}</div>}
-      <Cube pos={pos} setPos={setPos} open={open} onOpen={(at) => { setBeside(at); setValue(''); setPick(-1); setDocked(false); setOpen(true) }} />
+      {cube && <Cube pos={pos} setPos={setPos} open={open} onOpen={(at) => { setBeside(at); setValue(''); setPick(-1); setDocked(false); setOpen(true) }} />}
     </>
   )
 }
@@ -633,6 +642,7 @@ function barPlacement(cube) {
 // Floating cube that opens the command bar. Drag it anywhere; the spot is remembered.
 const CUBE = 44
 const POS_KEY = 'prepverse.cmdCube'
+const HIDE_KEY = 'upscatlas.hideCube'
 function clampPos(p) {
   return { x: Math.min(Math.max(p.x, 6), window.innerWidth - CUBE - 6), y: Math.min(Math.max(p.y, 6), window.innerHeight - CUBE - 6) }
 }

@@ -64,7 +64,7 @@ export const coffeeClicked = payStarted
 // One row for each click (table coffee_clicks). The visitor is a random number kept in this browser, so people can be counted, not named.
 function countClick(link) {
   if (!supabase || !counted()) return
-  const place = link?.closest('.support') ? 'card' : link?.closest('.site-footer') ? 'footer' : link?.closest('.topbar') ? 'top bar' : 'phone menu'
+  const place = link?.closest('.support') ? 'card' : link?.closest('.site-footer, .about__chai') ? 'footer' : link?.closest('.topbar') ? 'top bar' : 'phone menu'
   supabase.from('coffee_clicks').insert({ visitor: visitorId(), place }).then(() => {}, () => {}) // counting must never get in the way
 }
 
