@@ -23,6 +23,8 @@ const PAGES = [
   [/^\/prelims\/practice\/which-box/, 'BoxGame', () => import('./practice/BoxGame.jsx')],
   [/^\/prelims\/open-mocks/, 'OpenMocksPage', () => import('./openMocks/OpenMocksPage.jsx')],
   [/^\/mains/, 'MainsPage', () => import('./mains/MainsPage.jsx'), ['/data/mains/mains.json']],
+  [/^\/essentials\/maps\/learn$/, 'MapLearn', () => import('./mapLearn/MapLearn.jsx')],
+  [/^\/essentials\/maps\/learn\/./, 'MapLesson', () => import('./mapLearn/MapLearn.jsx').then((m) => ({ default: m.MapLesson }))],
   [/^\/essentials\/maps\/[^/]+\/practice/, 'MapPractice', () => import('./practice/MapPractice.jsx')],
   [/^\/essentials\/maps\/india\/3d/, 'TerrainPage', () => import('./terrain/TerrainPage.jsx')],
   [/^\/essentials\/maps(\/[^/]+)?$/, 'MapsPage', () => import('./maps/MapsPage.jsx')],

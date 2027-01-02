@@ -12,6 +12,7 @@ export default function ModeSwitch({ region, mode }) {
   }, [region, mode])
   return (
     <nav className="mode-switch" aria-label="Map mode">
+      <Link to="/essentials/maps/learn"><Icon name="compass" size={15} /> Learn</Link>
       <Link to={`/essentials/maps/${region}`} className={mode === 'read' ? 'is-on' : ''} aria-current={mode === 'read' ? 'page' : undefined}>
         <Icon name="book" size={15} /> Read
       </Link>

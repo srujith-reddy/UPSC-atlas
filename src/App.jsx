@@ -33,7 +33,7 @@ import { recordPage } from './recents.js'
 
 const {
   Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatCheck, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, RevisePage, SpeciesPage, OpenMocksPage, MainsPage,
-  MapPractice, MapsPage, TerrainPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About, Privacy, SupportPage,
+  MapLearn, MapLesson, MapPractice, MapsPage, TerrainPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About, Privacy, SupportPage,
 } = Page
 
 // Geography is listed under Essentials but has its own address
@@ -64,7 +64,7 @@ export default function App() {
   useNotesSync(user?.id)
   useStudyTimer(user?.id)
   const notes = pathname === '/notes' || pathname.startsWith('/notes/')
-  const fullBleed = pathname.startsWith('/essentials/maps') || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/essentials/museum') || pathname.startsWith('/prelims/active-recall/')
+  const fullBleed = (pathname.startsWith('/essentials/maps') && (!/^\/essentials\/maps\/learn(\/((india|world)\.[\w-]+|seas|countries|rivers|passes))?$/.test(pathname) || pathname.endsWith('-test'))) || pathname.startsWith('/essentials/timeline') || pathname.startsWith('/essentials/environment') || pathname.startsWith('/essentials/modern-history') || pathname.startsWith('/essentials/museum') || pathname.startsWith('/prelims/active-recall/')
   const geo = pathname.startsWith('/geography/') // full width, but it scrolls
   const tabs = useTabBar(pathname, fullBleed || notes || geo)
   // Focus mode: a timeline fills the whole screen, without the site's bar, its own bars or the browser's.
@@ -255,6 +255,8 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/prelims/practice/which-box" element={<BoxGame />} />
           <Route path="/essentials/practice" element={<Navigate to="/prelims/practice" replace />} />
           <Route path="/essentials/practice/polity" element={<Navigate to="/prelims/practice/polity" replace />} />
+          <Route path="/essentials/maps/learn" element={<MapLearn />} />
+          <Route path="/essentials/maps/learn/:lesson" element={<MapLesson />} />
           <Route path="/essentials/maps/:region/practice" element={<MapPractice />} />
           <Route path="/essentials/practice/map/:region" element={<OldGameRedirect />} />
           <Route path="/essentials/games" element={<Navigate to="/prelims/practice" replace />} />

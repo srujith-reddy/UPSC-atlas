@@ -13,14 +13,15 @@ async function fetchFile(file, signal) {
   return (await cache.get(file)).features
 }
 
-export async function loadFeatures(layer, signal) {
+// all: also the places whose position is only approximate (the lessons show them, the games do not ask for them)
+export async function loadFeatures(layer, signal, all = false) {
   const files = [...new Set(['poly', 'line', 'pts', 'label_only'].map((key) => layer[key]).filter(Boolean))]
   const sources = await Promise.all(files.map((file) => fetchFile(file, signal)))
   const questions = new Map()
   for (const feature of sources.flat()) {
     const properties = feature.properties
     if (!properties?.name || !feature.geometry?.coordinates?.length) continue
-    if (properties.src === 'approx') continue
+    if (!all && properties.src === 'approx') continue
     if (layer.where && !layer.where.values.includes(properties[layer.where.key])) continue
     const name = properties.name.trim()
     const question = questions.get(name) ?? { name, shapes: [], points: [], states: new Set(), names: new Set([name]), desc: '' }

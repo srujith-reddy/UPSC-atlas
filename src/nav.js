@@ -22,6 +22,7 @@ export const NAV = [
   ] },
   { to: '/essentials', label: 'Essentials', hint: 'Maps, timelines, defence', items: [
     ['/geography', 'Geography in 3D', 'Plates, volcanoes, earthquakes, latitude'],
+    ['/essentials/maps/learn', 'Learn the map', 'A few places at a time, then tested'],
     ['/essentials/maps/india', 'India Atlas', 'States, rivers, parks, passes'],
     ['/essentials/maps/world', 'World Atlas', 'Countries, straits, seas, places in news'],
     ['/essentials/timeline', 'Ancient & Medieval timeline', 'Kingdoms with maps'],
@@ -69,6 +70,7 @@ const WORDS = {
   '/prelims/planner': 'planner tracker plan timetable revision today schedule progress',
   '/prelims/syllabus': 'syllabus optional topics',
   '/mains': 'mains answer writing gs1 gs2 gs3 gs4 ethics',
+  '/essentials/maps/learn': 'map maps mapping lessons learn seas straits countries rivers passes step by step',
   '/essentials/maps/india': 'map maps atlas rivers national parks states passes ramsar tiger reserves dams',
   '/essentials/maps/world': 'map maps atlas countries straits seas places in news',
   '/essentials/timeline': 'history timeline dynasties kings kingdoms mughal gupta maurya',
