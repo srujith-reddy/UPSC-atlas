@@ -1,6 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import { supabase } from '../supabase.js'
-import { applyRemote, getPlanner, onPlannerChange } from './store.js'
+import { applyRemote, getPlanner, mergeChecks, onPlannerChange } from './store.js'
 
 // Keeps the planner in this browser and in the signed-in user's account (planner_nodes, planner_settings in
 // supabase/schema.sql) in step. On sign-in both copies are merged: for each subtopic the record changed last wins,
@@ -32,7 +32,7 @@ async function pull() {
   return { nodes, settings }
 }
 
-const settingsOf = (s) => ({ daily: s.daily, tests: s.tests, day: s.day, custom: s.custom || {}, auto: s.auto || null, su: s.su || 0 })
+const settingsOf = (s) => ({ daily: s.daily, tests: s.tests, day: s.day, custom: s.custom || {}, auto: s.auto || null, ck: s.ck || [], su: s.su || 0 })
 
 async function pushNodes(userId, ids) {
   const nodes = getPlanner().nodes
@@ -77,8 +77,11 @@ function merge(userId, remote) {
   const custom = { ...(foreign ? {} : local.custom) }
   for (const [id, c] of Object.entries(rs?.custom || {})) if (!custom[id] || (custom[id].u || 0) < (c.u || 0)) custom[id] = c
   const customChanged = Object.entries(custom).some(([id, c]) => rs?.custom?.[id]?.u !== c.u)
+  // CSAT checks from both
+  const ck = mergeChecks(rs?.ck, foreign ? [] : local.ck)
+  const ckChanged = JSON.stringify(ck) !== JSON.stringify(rs?.ck || [])
   const next = {
-    ...local, nodes, tests, custom, owner: userId,
+    ...local, nodes, tests, custom, ck, owner: userId,
     daily: useRemote ? { ...local.daily, ...rs.daily } : local.daily,
     su: useRemote ? remoteSu : localSu < 0 ? 0 : localSu,
     day: useRemote ? rs.day ?? null : foreign ? null : local.day,
@@ -86,7 +89,7 @@ function merge(userId, remote) {
     auto: useRemote && 'auto' in rs ? rs.auto : foreign ? null : local.auto ?? null,
   }
   applyRemote(next)
-  return { nodes: [...push], settings: !useRemote || testsChanged || customChanged }
+  return { nodes: [...push], settings: !useRemote || testsChanged || customChanged || ckChanged }
 }
 
 function isMissing(error) { return MISSING.has(error?.code) || /planner_(nodes|settings)/.test(error?.message || '') && /not find|does not exist/.test(error?.message || '') }

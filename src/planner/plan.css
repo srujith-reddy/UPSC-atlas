@@ -213,3 +213,8 @@
   .planner .pl-stats { gap: 12px 28px; }
 }
 @media (max-width: 370px) { .pw-choice button { padding: 0 8px; font-size: 13px; } .pw-step button { width: 38px; } .pw-step b { min-width: 60px; } .pl-sub { font-size: 13px; } }
+.pw-check { margin: 6px 0 8px; color: var(--text-3); font-size: 14px; line-height: 1.5; } .pw-check a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.pw-take { justify-content: center; margin: 8px 0 10px; min-height: 44px; }
+.pw-strip2 { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; margin: 0 0 22px; padding: 14px 18px; border: 1px solid var(--line-2); border-radius: 16px; background: var(--surface); } .pw-strip2 > p { margin: 0; } .pw-strip2 b { display: block; font-size: 15.5px; } .pw-strip2 span { display: block; margin-top: 2px; color: var(--text-3); font-size: 14px; line-height: 1.45; } .pw-strip2 > div { flex: none; display: flex; align-items: center; gap: 14px; }
+.pw-marks { margin: 0; } .pw-marks div { display: flex; justify-content: space-between; padding: 4px 0; font-size: 14.5px; } .pw-marks dt { color: var(--text-2); } .pw-marks dd { margin: 0; font-variant-numeric: tabular-nums; }
+@media (max-width: 720px) { .pw-strip2 { display: block; } .pw-strip2 > div { margin-top: 12px; } .pw-take { width: 100%; } }

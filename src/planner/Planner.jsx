@@ -14,6 +14,7 @@ import {
 } from './store.js'
 import { PlanFull, PlanSetup, PlanToday } from './Plan.jsx'
 import { isDone, makePlan, nextDates, priorityOf, sizeMinutes, sizeOf } from './week.js'
+import { CheckStrip } from '../csatCheck/CheckStrip.jsx'
 import AnalysisView from './Analysis.jsx'
 import './plan.css'
 import { usePlannerSyncStatus } from './sync.js'
@@ -150,6 +151,7 @@ export default function Planner() {
           onCancel={setup || !auto ? () => { setSetup(false); if (!auto) setAuto({ on: false }) } : null}
           onStop={auto?.on ? () => { setAuto({ ...auto, on: false }); setSetup(false); go({ v: null }) } : null} />
       )}
+      {!settingUp && view === 'today' && <CheckStrip />}
       {!settingUp && view === 'plan' && <PlanFull computed={computed} auto={auto} actions={actions} say={say} onChange={change} />}
       {!settingUp && view === 'today' && auto?.on && <PlanToday computed={computed} auto={auto} actions={actions} say={say} onChange={change}
         onFull={() => { go({ v: 'plan' }); window.scrollTo(0, 0) }} picker={<Picker picks={today.picks.map((e) => e.node.id)} computed={computed} closed />} />}

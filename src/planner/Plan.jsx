@@ -1,7 +1,9 @@
 import { useDeferredValue, useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { EXAM_DATE, NODES, PAPERS, addDays, daysBetween, pyqLink, recallFor, recallLink } from './engine.js'
-import { getPlanner, logRevision, quickLook, restoreNode, setAuto, setPriority, setStage } from './store.js'
+import { getPlanner, logRevision, quickLook, restoreNode, setAuto, setPriority, setStage, usePlanner } from './store.js'
+import { EACH, levelsOf } from '../csatCheck/sets.js'
+import { CheckMarks } from '../csatCheck/CheckStrip.jsx'
 import { CSAT_PARTS, DEFAULTS, csatHours, csatLevel, hoursOn, inLastWeek, isDone, isEve, isTest, LAST_WEEK, lookMinutes, makePlan, minutesFor, newsMinutes, pyqMinutes, priorityOf, pyqTopic, quickMinutes, remake, rollOver, sameForAll, usualDay, shorter, subjectOf, TEST_MINUTES, testPaper, timeOf } from './week.js'
 
 // Today (the week and the list of a day), Plan (every week till Prelims, the calendar, the last week) and the set-up.
@@ -187,7 +189,8 @@ function Choice({ name, value, options, onChange }) {
 }
 
 export function PlanSetup({ auto, computed, picked = [], onDone, onCancel, onStop }) {
-  const [a, setA] = useState(() => ({ ...DEFAULTS, ...auto }))
+  const check = usePlanner().ck?.at(-1) // their last CSAT check
+  const [a, setA] = useState(() => ({ ...DEFAULTS, ...auto, ...(check && !auto?.on ? { cw: levelsOf(check) } : {}) }))
   const both = !a.papers || a.papers === 'both'
   const set = (change) => setA((x) => ({ ...x, ...change }))
   const slow = useDeferredValue(a) // the buttons answer at once, the plan follows
@@ -234,8 +237,9 @@ export function PlanSetup({ auto, computed, picked = [], onDone, onCancel, onSto
           <p className="pw-quiet pw-dyn">Nothing here is fixed. Change it on any day, and the plan moves around what you have finished.</p>
           <Field name="Plan for"><Choice name="What the plan is for" value={a.papers || 'both'} options={[['both', 'GS and CSAT'], ['gs', 'GS'], ['csat', 'CSAT']]} onChange={(papers) => set({ papers })} /></Field>
           {a.papers !== 'gs' && <div className="pw-csat"><p>In CSAT, how good are you at</p>
-            {CSAT_PARTS.map(([part, name]) => <Field key={part} name={name} hint={score(part)}><Choice name={`${name} for me`} value={csatLevel(a, part)} options={[['hard', 'Weak'], ['normal', 'Okay'], ['easy', 'Strong']]}
-              onChange={(level) => set({ cw: { ...Object.fromEntries(CSAT_PARTS.map(([k]) => [k, csatLevel(a, k)])), [part]: level } })} /></Field>)}</div>}
+            {CSAT_PARTS.map(([part, name]) => <Field key={part} name={name} hint={[check && `${check.r[part].known} of ${EACH} on ${day(check.d)}`, score(part)].filter(Boolean).join('. ')}><Choice name={`${name} for me`} value={csatLevel(a, part)} options={[['hard', 'Weak'], ['normal', 'Okay'], ['easy', 'Strong']]}
+              onChange={(level) => set({ cw: { ...Object.fromEntries(CSAT_PARTS.map(([k]) => [k, csatLevel(a, k)])), [part]: level } })} /></Field>)}
+            <Link className="btn pw-take" to="/prelims/csat/check">{check ? 'Take the CSAT check again' : 'Not sure? Take the CSAT check'}</Link></div>}
           <Field name="Weekdays"><Step name="hours on weekdays" value={a.hw} min={0} max={12} unit={few(a.hw, 'hour')} onChange={(hw) => set({ hw })} /></Field>
           <Field name="Saturday and Sunday"><Step name="hours on Saturday and Sunday" value={a.he} min={0} max={14} unit={few(a.he, 'hour')} onChange={(he) => set({ he })} /></Field>
           <Field name="Reading one topic" hint="A normal one. Big ones get more."><Step name="minutes to read a topic" value={a.mins} min={15} max={120} by={15} unit={`${a.mins} min`} onChange={(mins) => set({ mins })} /></Field>
@@ -518,6 +522,7 @@ export function PlanToday({ computed, auto, actions, say, onChange, onFull, pick
           <h3>Coming up</h3>
           <ul>{coming.map(([d, text]) => <li key={text}><span>{day(d)}</span>{text}</li>)}</ul>
         </div>
+        <CheckMarks />
         <div className="pw-side__acts">
           <button type="button" className="pw-add" onClick={onFull}>See every day</button>
           <button type="button" className="pw-add" onClick={onChange}>Change my plan</button>

@@ -11,7 +11,7 @@ import { useSyncExternalStore } from 'react'
 // local copy was last synced with.
 
 const KEY = 'upscatlas.planner.v1'
-const EMPTY = { v: 1, exam: '', daily: { fresh: 2, revise: 5, pyq: 10 }, nodes: {}, tests: {}, day: null, custom: {}, auto: null }
+const EMPTY = { v: 1, exam: '', daily: { fresh: 2, revise: 5, pyq: 10 }, nodes: {}, tests: {}, day: null, custom: {}, auto: null, ck: [] }
 
 export const STAGES = ['Not started', 'Read', 'Notes made', 'Revised ×1', 'Revised ×2', 'Revised ×3']
 export const STAGE_SHORT = ['', 'Read', 'Notes', 'Rev 1', 'Rev 2', 'Rev 3']
@@ -187,6 +187,11 @@ export function recordTestAnswers(answers) {
   }
   if (changed) commit({ ...state, tests }, { settings: true })
 }
+
+// Finished CSAT checks (csatCheck/CsatCheck.jsx), oldest first: { at, d, k: which one, r: { part: marks }, lv?: levels chosen after it }.
+// They are kept apart from the plan, so that a check taken signed out never replaces a plan waiting in the account.
+export const mergeChecks = (...lists) => [...new Map(lists.flat().filter(Boolean).sort((x, y) => (x.lv ? 1 : 0) - (y.lv ? 1 : 0)).map((x) => [x.at, x])).values()].sort((x, y) => x.at - y.at).slice(-12)
+export const saveCheck = (check) => commit({ ...state, ck: mergeChecks(state.ck, [check]) }, { settings: true })
 
 export function exportPlan() { return JSON.stringify(state, null, 1) }
 export function importPlan(text) {

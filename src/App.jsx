@@ -32,7 +32,7 @@ import { Page } from './pageLoaders.js'
 import { recordPage } from './recents.js'
 
 const {
-  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, RevisePage, SpeciesPage, OpenMocksPage, MainsPage,
+  Pyq, ActiveRecall, Tricks, PrelimsAnalysis, CsatGuide, CsatCheck, CsatLesson, CsatFacts, Planner, Syllabus, PracticeHub, PolityPractice, BoxGame, DailyPage, RevisePage, SpeciesPage, OpenMocksPage, MainsPage,
   MapPractice, MapsPage, TerrainPage, TimelinePage, EnvTimeline, ModernTimeline, DefencePage, EconomyPage, MuseumPage, PolityPage, GeoHome, GeoWorld, LookalikesPage, NotesPage, GroupsPage, Account, About, Privacy, SupportPage,
 } = Page
 
@@ -225,6 +225,7 @@ const Pages = memo(function Pages({ shown, plain }) {
           <Route path="/prelims/analysis" element={<PrelimsAnalysis />} />
           <Route path="/prelims/csat" element={<CsatGuide />} />
           <Route path="/prelims/csat/facts" element={<CsatFacts />} />
+          <Route path="/prelims/csat/check" element={<CsatCheck />} />
           <Route path="/prelims/csat/learn/:id" element={<CsatLesson />} />
           {/* current affairs was removed (Dec 2026): old links go to Essentials */}
           <Route path="/essentials/current-affairs/*" element={<Navigate to="/essentials" replace />} />

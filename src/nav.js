@@ -109,6 +109,7 @@ export const SITE_PAGES = [
   { to: '/geography/volcano-types', title: 'Kinds of volcano', note: 'Geography in 3D', words: 'types volcanoes shield composite cinder cone lava dome caldera fissure deccan traps basalt' },
   { to: '/geography/magma-bodies', title: 'Magma below the ground', note: 'Geography in 3D', words: 'intrusive landforms batholith dyke sill laccolith lopolith phacolith granite igneous' },
   { to: '/account', title: 'My progress', note: 'Tests, accuracy, streaks, leaderboards', words: 'account sign in login profile streak leaderboard rank' },
+  { to: '/prelims/csat/check', title: 'CSAT check', note: '15 questions, a level for each part', words: 'csat test level weak strong maths reasoning comprehension diagnostic' },
   { to: '/prelims/csat/facts', title: 'CSAT facts to know by heart', note: 'Primes, squares, digit counts, clocks, cubes', words: 'csat formula formulas shortcuts maths tables fractions percentages prime numbers calendar' },
   ...CSAT_LESSONS.map(([id, title]) => ({ to: `/prelims/csat/learn/${id}`, title, note: 'CSAT lesson', words: 'csat lesson' })),
 ]

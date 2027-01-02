@@ -89,6 +89,7 @@ export default function CsatGuide() {
         )}</p>
         {last && <Link className="cs-m__last" to={`/prelims/csat/learn/${last[0]}`}><small>{say('Continue where you left off', 'जहाँ छोड़ा था, वहीं से आगे पढ़ें')}</small><b>{tr(last[1])} →</b></Link>}
         <LessonList cards={data.cards} />
+        <Link className="cs__learn cs__learn--facts" to="/prelims/csat/check"><b>{say('CSAT check', 'CSAT जाँच')}</b><span>{say('15 recent questions at exam pace, to see how good you are at comprehension, maths and reasoning', 'परीक्षा की गति से 15 हाल के प्रश्न। इनसे पता चलता है कि गद्यांश, गणित और तर्कशक्ति में आप कैसे हैं')}</span></Link>
         <Link className="cs__learn cs__learn--facts" to="/prelims/csat/facts"><b>{say('Facts to know by heart', 'याद रखने योग्य तथ्य')}</b><span>{say('Primes, digit counts, squares, fractions, clock angles, painted cubes: the lists that save time in the exam, all on one page', 'अभाज्य संख्याएँ, अंकों की गिनती, वर्ग, भिन्न, घड़ी के कोण, रंगे हुए घन: परीक्षा में समय बचाने वाली सभी सूचियाँ एक ही पेज पर')}</span></Link>
       </section>
 
