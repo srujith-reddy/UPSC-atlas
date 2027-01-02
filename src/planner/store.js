@@ -11,7 +11,7 @@ import { useSyncExternalStore } from 'react'
 // local copy was last synced with.
 
 const KEY = 'upscatlas.planner.v1'
-const EMPTY = { v: 1, exam: '', daily: { fresh: 2, revise: 5, pyq: 10 }, nodes: {}, tests: {}, day: null, custom: {} }
+const EMPTY = { v: 1, exam: '', daily: { fresh: 2, revise: 5, pyq: 10 }, nodes: {}, tests: {}, day: null, custom: {}, auto: null }
 
 export const STAGES = ['Not started', 'Read', 'Notes made', 'Revised ×1', 'Revised ×2', 'Revised ×3']
 export const STAGE_SHORT = ['', 'Read', 'Notes', 'Rev 1', 'Rev 2', 'Rev 3']
@@ -66,6 +66,7 @@ export function setStage(id, to) {
   const before = state.nodes[id] || { s: 0 }
   setNode(id, (n) => {
     const out = { ...n, s: to }
+    delete out.q
     if (to >= 1) out.read = n.read || date; else delete out.read
     if (to >= 2) out.notes_at = n.notes_at || date; else delete out.notes_at
     const revs = [...(n.rev || [])]
@@ -78,6 +79,8 @@ export function setStage(id, to) {
   })
   return before
 }
+/** A quick look (week.js): seen once in a few minutes, which is less than reading it. Marked q on the record. */
+export function quickLook(id) { setNode(id, (n) => ({ ...n, s: Math.max(1, n.s || 0), read: n.read || today(), q: true })) }
 export const tapStage = (id, step) => setStage(id, Math.min(5, (state.nodes[id]?.s || 0)) === step ? step - 1 : step)
 
 export function setTested(id, on) {
@@ -95,14 +98,24 @@ export function logRevision(id) {
   setNode(id, (n) => {
     const s = Math.min(5, n.s || 0)
     const out = { ...n, rev: [...(n.rev || []), date], read: n.read || date, s: Math.min(5, Math.max(3, s + 1)) }
+    delete out.q
     if (n.s === 6) { out.s = 5; out.tested = n.tested || date }
     return out
   })
 }
 
+// the student's own priority for a topic: 'must', 'normal' or 'skip' (week.js). One left out also leaves today's list.
+/** How big a topic is for this student: 'small', 'normal' or 'big'. */
+export const setSize = (id, z) => setNode(id, { z })
+export function setPriority(id, p) {
+  setNode(id, { p })
+  const day = planDay()
+  if (p === 'skip' && day?.items.some(([x]) => x === id)) setAuto(withToday(day.items.filter(([x]) => x !== id)))
+}
+
 export const restoreNode = (id, record) => setNode(id, () => ({ ...record }))
 // a cleared subtopic keeps an empty, dated record, so the clearing reaches the account too
-export const resetNode = (id) => setNode(id, () => ({ s: 0 }))
+export const resetNode = (id) => setNode(id, (n) => ({ s: 0, ...(n.p ? { p: n.p } : {}), ...(n.z ? { z: n.z } : {}) }))
 export const updateNode = (id, change) => setNode(id, change)
 
 export function addScore(id, correct, total, label) {
@@ -120,8 +133,18 @@ export function addCurrentAffair(id, item) {
 
 export const setDaily = (daily) => commit({ ...state, daily: { ...state.daily, ...daily }, su: Date.now() }, { settings: true })
 // the subtopics the student chose to study today (their choice; the planner never picks them)
+// With a plan running (auto), "today" is the plan's own list, so a topic added by hand joins it there.
+const roundNext = (r) => ((r?.s || 0) >= 1 ? Math.max(r.rev?.length || 0, r.s - 2, 0) + 1 : 0)
+const planDay = () => (state.auto?.on && state.auto.day?.d === today() ? state.auto.day : null)
+const withToday = (items) => ({ ...state.auto, day: { ...state.auto.day, items } })
 export function togglePick(id) {
   const date = today()
+  const day = planDay()
+  if (day) {
+    const has = day.items.some(([x]) => x === id)
+    setAuto(withToday(has ? day.items.filter(([x]) => x !== id) : [...day.items, [id, roundNext(state.nodes[id])]]))
+    return
+  }
   const picks = state.day?.date === date ? state.day.picks || [] : []
   const next = picks.includes(id) ? picks.filter((p) => p !== id) : [...picks, id]
   commit({ ...state, day: { date, picks: next }, su: Date.now() }, { settings: true })
@@ -135,14 +158,20 @@ export function addCustom({ sub, topic, label }) {
   const date = today()
   const picks = state.day?.date === date ? state.day.picks || [] : []
   const def = { sub: sub || '', topic: String(topic || '').trim().slice(0, 120), label: name, u: Date.now() }
-  commit({ ...state, custom: { ...state.custom, [id]: def }, day: { date, picks: [...picks, id] }, su: Date.now() }, { settings: true })
+  const day = planDay()
+  commit({ ...state, custom: { ...state.custom, [id]: def }, ...(day ? { auto: withToday([...day.items, [id, 0]]) } : { day: { date, picks: [...picks, id] } }), su: Date.now() }, { settings: true })
   return id
 }
 export function removeCustom(id) {
   const date = today()
   const picks = (state.day?.date === date ? state.day.picks || [] : []).filter((p) => p !== id)
-  commit({ ...state, custom: { ...state.custom, [id]: { del: true, u: Date.now() } }, day: { date, picks }, su: Date.now() }, { settings: true })
+  commit({ ...state, custom: { ...state.custom, [id]: { del: true, u: Date.now() } }, day: { date, picks }, auto: planDay() ? withToday(planDay().items.filter(([x]) => x !== id)) : state.auto, su: Date.now() }, { settings: true })
 }
+
+// The plan that makes itself (week.js). `quiet` is for the list of a new day: each device works it out the same way
+// from the same records, so it is not an edit and must not win over a newer copy in the account.
+export const setAuto = (auto, { quiet = false } = {}) =>
+  commit({ ...state, auto, su: quiet ? state.su : Date.now() }, quiet ? undefined : { settings: true })
 
 export const todaysPicks = () => (state.day?.date === today() ? state.day.picks || [] : [])
 

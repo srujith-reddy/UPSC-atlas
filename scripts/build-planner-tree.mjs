@@ -88,9 +88,9 @@ for (const paper of PAPERS) {
   let subjects = catalog.papers[paper.id].filter((s) => s.id !== 'gs/before-csat')
   if (paper.order) subjects = paper.order.map((id) => subjects.find((s) => s.id === id)).filter(Boolean)
 
-  // priority: questions since 2011 count in full, older ones at half weight, the last five years at double weight
+  // priority: the number of questions from 2011 to now; older papers do not count
   const leaves = []
-  const score = (qs) => qs.reduce((n, [, , y]) => n + (y >= lastYear - 4 ? 2 : y >= 2011 ? 1 : 0.5), 0)
+  const score = (qs) => qs.filter(([, , y]) => y >= 2011).length
   const p = add({ id: paper.id, label: paper.label, full: paper.full, parent: null, kids: [] })
   for (const s of subjects) {
     const sn = add({ id: s.id, label: SUBJECT_LABELS[s.id] || s.label, parent: p.id, kids: [] })
@@ -108,9 +108,9 @@ for (const paper of PAPERS) {
       }
     }
   }
-  // high: about the top quarter of subtopics by weighted questions; low: the bottom third (including never asked)
+  // high: about the top quarter of subtopics by questions since 2011; low: the bottom third (including never asked)
   const sorted = leaves.map((l) => l.w).sort((a, b) => b - a)
-  const cuts = [Math.max(1, quantile(sorted, 0.25)), Math.max(0.5, quantile(sorted, 0.62))]
+  const cuts = [Math.max(1, quantile(sorted, 0.25)), Math.max(1, quantile(sorted, 0.62))]
   for (const l of leaves) { l.pr = priorityOf(l.w, cuts); delete l.w }
 }
 

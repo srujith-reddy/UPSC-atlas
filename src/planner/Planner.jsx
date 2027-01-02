@@ -9,8 +9,13 @@ import {
 import {
   usePlanner, restoreNode, setStage, tapStage, setTested, logRevision, updateNode, resetNode, addScore, addCurrentAffair,
   setDaily, togglePick, addCustom, removeCustom, STAGES, STAGE_SHORT, exportPlan, importPlan,
-  today as todayStr,
+  setAuto, setPriority,
+  setSize,
 } from './store.js'
+import { PlanSetup, PlanToday } from './Plan.jsx'
+import { isDone, makePlan, nextDates, priorityOf, sizeMinutes, sizeOf } from './week.js'
+import AnalysisView from './Analysis.jsx'
+import './plan.css'
 import { usePlannerSyncStatus } from './sync.js'
 
 // Prelims syllabus tracker and study planner (/prelims/planner).
@@ -18,7 +23,7 @@ import { usePlannerSyncStatus } from './sync.js'
 // ?n=<subtopic id> opens a subtopic's page over the view, so Back closes it.
 
 const EXAM_LABEL = new Date(`${EXAM_DATE}T00:00:00`).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
-const VIEWS = [['today', 'Today'], ['syllabus', 'Syllabus'], ['coverage', 'Coverage']]
+const VIEWS = [['today', 'Today'], ['analysis', 'Analysis'], ['syllabus', 'Syllabus'], ['coverage', 'Coverage']]
 const COLOR_LABEL = { green: 'Strong', yellow: 'In progress', red: 'Weak or overdue', none: 'Not started' }
 const PR_LABEL = { high: 'High', medium: 'Medium', low: 'Low' }
 
@@ -65,7 +70,12 @@ export default function Planner() {
   const { user, practice } = useAccount()
   const [guestPyq] = useState(readGuestPyq)
   const pyqAnswers = user ? practice : guestPyq
-  const computed = useMemo(() => computeAll(plan, pyqAnswers), [plan, pyqAnswers])
+  // while a plan runs, its own days are the only revision dates shown anywhere on these pages
+  const computed = useMemo(() => {
+    const plain = computeAll(plan, pyqAnswers)
+    if (!plan.auto?.on) return plain
+    return computeAll(plan, pyqAnswers, nextDates(makePlan(plan.auto, plain, plain.now, plan.auto.day?.d === plain.now ? plan.auto.day.items.filter((x) => !isDone(x, plain)) : null)))
+  }, [plan, pyqAnswers])
   const today = useMemo(() => planToday(plan, computed), [plan, computed])
   const [toast, setToast] = useState(null)
   // the open branches belong to the history entry, so Back from another page finds the tree as it was (and its scroll fits)
@@ -97,25 +107,30 @@ export default function Planner() {
     logRevision(id)
     setToast({ key: Date.now(), msg: `Revision logged: ${NODES.get(id).label}`, undo: () => restoreNode(id, before) })
   }
+  const { all } = computed
+  const say = (msg, undo) => setToast({ key: Date.now(), msg, undo })
+  const [setup, setSetup] = useState(false)
+  const used = all.started > 0 || today.picks.length > 0 || CUSTOM.length > 0 // someone who knows the planner: their page first
+  const auto = plan.auto
+  const { bank: analysisBank } = useBank(view === 'analysis' && params.get('a') === 'answers') // question texts, only where they are needed
   useEffect(() => {
     if (!toast) return
     const t = setTimeout(() => setToast(null), 5000)
     return () => clearTimeout(t)
   }, [toast])
 
-  const { all } = computed
   const actions = { tap, revise, openNode }
 
   return (
     <div className="page planner">
-      <header className="pl-head">
+      <header className={`pl-head${view === 'syllabus' ? '' : ' is-slim'}`}>
         <div>
-          <h1 className="pl-title">Syllabus tracker</h1>
+          <h1 className="pl-title">Planner</h1>
           <p className="pl-sub">
             <strong>{all.complete}</strong> of {all.total} subtopics complete ({pct(all)}%)
             {' · '}<strong>{today.daysLeft >= 0 ? plural(today.daysLeft, 'day') : 'Prelims 2027 is over'}</strong>{today.daysLeft >= 0 && <> to Prelims ({EXAM_LABEL})</>}
-            {all.due > 0 && <> · <span className="pl-warn">{plural(all.due, 'revision')} due</span></>}
-            {all.red > 0 && <> · <span className="pl-bad">{all.red} weak</span></>}
+            {!auto?.on && all.due > 0 && <> · <span className="pl-warn">{plural(all.due, 'revision')} due</span></>}
+            {!auto?.on && all.red > 0 && <> · <span className="pl-bad">{all.red} weak</span></>}
           </p>
         </div>
         <Search onOpen={openNode} onShow={showInTree} />
@@ -126,19 +141,31 @@ export default function Planner() {
         {VIEWS.map(([v, label]) => (
           <button key={v} type="button" aria-pressed={view === v} onClick={() => go({ v: v === 'today' ? null : v })}>
             {label}
-            {v === 'today' && today.due.length > 0 && <span className="pl-count">{today.due.length}</span>}
+            {v === 'today' && !auto?.on && today.due.length > 0 && <span className="pl-count">{today.due.length}</span>}
           </button>
         ))}
       </nav>
       <SyncNote signedIn={Boolean(user)} />
       </div>
 
-      {view === 'today' && <TodayView today={today} computed={computed} actions={actions} pyqAnswers={pyqAnswers} tests={plan.tests} />}
+      {view === 'today' && (setup || (!auto && !used)) && (
+        <PlanSetup key={auto?.on ? 'edit' : 'new'} auto={auto} picked={auto?.on ? [] : today.picks.map((e) => e.node.id)} computed={computed}
+          onDone={(next) => { setAuto(next); setSetup(false); window.scrollTo(0, 0) }}
+          onCancel={setup || !auto ? () => { setSetup(false); if (!auto) setAuto({ on: false }) } : null}
+          onStop={auto?.on ? () => { setAuto({ ...auto, on: false }); setSetup(false) } : null} />
+      )}
+      {view === 'today' && !setup && auto?.on && <PlanToday computed={computed} auto={auto} actions={actions} say={say} onChange={() => { setSetup(true); window.scrollTo(0, 0) }} />}
+      {view === 'today' && !setup && !auto?.on && (auto || used) && (
+        <div className="pw-invite"><p><b>Let the planner make your plan.</b> Tell it your hours and how many revisions you want.</p><button type="button" className="btn btn--primary" onClick={() => setSetup(true)}>Make my plan</button></div>
+      )}
+      {view === 'analysis' && <AnalysisView plan={plan} computed={computed} practice={pyqAnswers} bank={analysisBank} picks={today.picks.map((e) => e.node.id)} openNode={openNode} showInTree={showInTree} toToday={() => go({ v: null })} />}
+      {view === 'today' && !setup && auto?.on && <section className="pw-own"><Picker picks={today.picks.map((e) => e.node.id)} computed={computed} closed /></section>}
+      {view === 'today' && !setup && !auto?.on && (auto || used) && <TodayView today={today} computed={computed} actions={actions} pyqAnswers={pyqAnswers} tests={plan.tests} />}
       {view === 'syllabus' && <TreeView computed={computed} expanded={expanded} setExpanded={setExpanded} actions={actions} />}
       {view === 'coverage' && <CoverageView plan={plan} today={today} computed={computed} actions={actions} />}
 
       {openId && NODES.get(openId) && !NODES.get(openId).kids && (
-        <NodeSheet id={openId} st={computed.leaf.get(openId)} pyqAnswers={pyqAnswers} plan={plan} onClose={closeNode} onShowInTree={() => showInTree(openId)} actions={actions} />
+        <NodeSheet id={openId} picked={today.picks.some((e) => e.node.id === openId)} st={computed.leaf.get(openId)} pyqAnswers={pyqAnswers} plan={plan} onClose={closeNode} onShowInTree={() => showInTree(openId)} actions={actions} />
       )}
 
       {toast && (
@@ -337,23 +364,29 @@ function CustomForm({ subject, onDone }) {
   )
 }
 
+// one tap makes a topic a priority of the student's own, another tap takes it back
+function Star({ id, st }) {
+  const on = priorityOf(id, st.record) === 'must'
+  return <button type="button" className="pw-star" aria-pressed={on} title={on ? 'Must do: goes first in your plan' : 'Mark as must do'} aria-label={`Must do: ${NODES.get(id).label}`} onClick={() => setPriority(id, on ? 'normal' : 'must')}>{on ? '★' : '☆'}</button>
+}
+
 function PickButton({ id, picked }) {
   return <button type="button" className={`pl-btn${picked ? ' is-on' : ''}`} aria-pressed={picked} onClick={() => togglePick(id)}>{picked ? '✓ Today' : '+ Today'}</button>
 }
 
 // choose subtopics for today: a subject, then tick subtopics, or type to find one
-function Picker({ picks, computed }) {
+function Picker({ picks, computed, closed = false }) {
   const subjects = PAPERS.flatMap((p) => p.kids.map((k) => NODES.get(k)))
   const [subject, setSubject] = useState('')
   const [q, setQ] = useState('')
-  const [open, setOpen] = useState(picks.length === 0)
+  const [open, setOpen] = useState(!closed && picks.length === 0)
   const [own, setOwn] = useState(false)
   const query = norm(q.trim())
   const mine = CUSTOM.filter((c) => (query.length >= 2 ? query.split(/\s+/).every((w) => norm(`${c.label} ${c.topic}`).includes(w)) : c.parent === subject))
   const shown = [...mine, ...(query.length >= 2
     ? SEARCHABLE.filter((s) => !s.n.kids && query.split(/\s+/).every((w) => s.text.includes(w))).slice(0, 30).map((s) => s.n)
     : subject ? leavesUnder(subject) : [])]
-  if (!open) return <button type="button" className="pl-btn pl-add" onClick={() => setOpen(true)}>+ Add subtopics for today</button>
+  if (!open) return <button type="button" className="pl-btn pl-add" onClick={() => setOpen(true)}>{closed ? '+ Add any topic, or your own' : '+ Add subtopics for today'}</button>
   return (
     <div className="pl-picker">
       <div className="pl-picker__bar">
@@ -366,7 +399,7 @@ function Picker({ picks, computed }) {
           ))}
         </select>
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="or type: Buddhism, GST, repo rate…" aria-label="Find a subtopic" />
-        {picks.length > 0 && <button type="button" className="pl-btn" onClick={() => setOpen(false)}>Done</button>}
+        {(closed || picks.length > 0) && <button type="button" className="pl-btn" onClick={() => setOpen(false)}>Done</button>}
       </div>
       {shown.length > 0 && (
         <ul className="pl-picker__list">
@@ -413,8 +446,8 @@ function TreeView({ computed, expanded, setExpanded, actions }) {
     if (!n.kids) {
       const st = computed.leaf.get(id)
       if (!keep(st, n)) return null
-      return <LeafRow key={id} node={n} st={st} actions={actions}
-        extra={<><Pr pr={n.pr} />{st.tested && <span className="pl-good"> Tested ✓ ·</span>}{n.q.length ? ` ${n.q.length} PYQs${n.last ? ` · last ${n.last}` : ''}` : ' No PYQs yet'}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null}{st.nextDue && (st.due ? <> · <span className={st.neglected ? 'pl-bad' : 'pl-warn'}>{st.overdue ? `revision ${plural(st.overdue, 'day')} overdue` : 'revision due today'}</span></> : <> · next {fmtDate(st.nextDue)}</>)}</>} />
+      return <LeafRow key={id} node={n} st={st} actions={actions} after={<Star id={id} st={st} />}
+        extra={<>{priorityOf(id, st.record) === 'skip' ? 'Left out · ' : ''}<Pr pr={n.pr} />{st.tested && <span className="pl-good"> Tested ✓ ·</span>}{n.q.length ? ` ${n.q.length} PYQs${n.last ? ` · last ${n.last}` : ''}` : ' No PYQs yet'}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null}{st.nextDue && (st.due ? <> · <span className={st.neglected ? 'pl-bad' : 'pl-warn'}>{st.overdue ? `revision ${plural(st.overdue, 'day')} overdue` : 'revision due today'}</span></> : <> · next {fmtDate(st.nextDue)}</>)}</>} />
     }
     const r = computed.roll.get(id)
     const kids = (expanded.has(id) || filtering) ? n.kids.map((k) => render(k, depth + 1)).filter(Boolean) : null
@@ -454,7 +487,7 @@ function TreeView({ computed, expanded, setExpanded, actions }) {
               </button>
               {open && <ul>{kids.map((c) => {
                 const st = computed.leaf.get(c.id)
-                return <LeafRow key={c.id} node={c} st={st} actions={actions} extra={<>{crumbs(c.id)}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null}</>} />
+                return <LeafRow key={c.id} node={c} st={st} actions={actions} after={<Star id={c.id} st={st} />} extra={<>{crumbs(c.id)}{st.acc.total ? <> · <Acc acc={st.acc} /></> : null}</>} />
               })}</ul>}
             </li>
           )
@@ -644,7 +677,7 @@ function Search({ onOpen, onShow }) {
 
 // ——— Subtopic page ————————————————————————————————————————————————
 
-function NodeSheet({ id, st, pyqAnswers, plan, onClose, onShowInTree, actions }) {
+function NodeSheet({ id, st, picked, pyqAnswers, plan, onClose, onShowInTree, actions }) {
   const node = NODES.get(id)
   const r = st.record
   const { bank, failed } = useBank(true)
@@ -683,16 +716,36 @@ function NodeSheet({ id, st, pyqAnswers, plan, onClose, onShowInTree, actions })
               <input type="checkbox" checked={st.tested} disabled={st.tested && !st.manualTested} onChange={(e) => setTested(id, e.target.checked)} />
               Tested{st.acc.total > 0 ? ` (${st.acc.total} answers recorded)` : ''}
             </label>
-            <PickButton id={id} picked={plan.day?.date === todayStr() && (plan.day.picks || []).includes(id)} />
+            <PickButton id={id} picked={picked} />
           </div>
           <p className="pl-leaf__meta">{st.complete ? 'Complete: read, revised and tested.' : 'Complete once revised (Rev 1 or more) and tested.'}</p>
         </section>
+
+        <section className="pl-sec">
+          <h3>Your priority</h3>
+          <ol className="pl-ladder">
+            {[['must', 'Must do'], ['normal', 'Normal'], ['skip', 'Leave out']].map(([p, name]) => (
+              <li key={p}><button type="button" aria-pressed={priorityOf(id, r) === p} onClick={() => setPriority(id, p)}>{name}</button></li>
+            ))}
+          </ol>
+          <p className="pl-leaf__meta">“Must do” topics go first in your plan. “Leave out” keeps one away from it.</p>
+        </section>
+
+        {plan.auto?.on && <section className="pl-sec">
+          <h3>Time it needs</h3>
+          <ol className="pl-ladder">
+            {[['small', 'Small'], ['normal', 'Usual'], ['big', 'Big']].map(([z, name]) => (
+              <li key={z}><button type="button" aria-pressed={sizeOf(id, r) === z} onClick={() => setSize(id, z)}>{name} · {sizeMinutes(plan.auto.mins, z)} min</button></li>
+            ))}
+          </ol>
+          <p className="pl-leaf__meta">{r.z ? 'Chosen by you.' : 'Our guess, from how often it is asked. Change it if the topic is longer or shorter for you.'}</p>
+        </section>}
 
         <section className="pl-sec pl-grid2">
           <div>
             <h3>Revision</h3>
             <p>Last: <strong>{st.lastRev ? fmtDate(st.lastRev) : '—'}</strong>{r.rev?.length ? ` · revised ${plural(r.rev.length, 'time')}` : ''}</p>
-            <p>Next due: <strong className={st.neglected ? 'pl-bad' : st.due ? 'pl-warn' : ''}>{st.nextDue ? fmtDate(st.nextDue) : 'after you read it'}</strong>{st.overdue > 0 && ` (${plural(st.overdue, 'day')} overdue)`}</p>
+            <p>Next due: <strong className={st.neglected ? 'pl-bad' : st.due ? 'pl-warn' : ''}>{st.nextDue ? fmtDate(st.nextDue) : st.stage >= 1 ? 'no more in your plan' : 'after you read it'}</strong>{st.overdue > 0 && ` (${plural(st.overdue, 'day')} overdue)`}</p>
             {st.stage >= 1 && <button type="button" className="pl-btn" onClick={() => actions.revise(id)}>Revised today</button>}
           </div>
           <div>

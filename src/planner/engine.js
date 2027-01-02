@@ -37,7 +37,8 @@ export const leavesUnder = (id) => {
 }
 
 const DAY = 86400000
-const toTime = (d) => new Date(`${d}T00:00:00`).getTime()
+const times = new Map() // the plan compares the same few hundred dates many thousand times
+const toTime = (d) => { let t = times.get(d); if (t === undefined) times.set(d, t = new Date(`${d}T00:00:00`).getTime()); return t }
 export const daysBetween = (a, b) => Math.round((toTime(b) - toTime(a)) / DAY)
 export const addDays = (d, n) => today(new Date(toTime(d) + n * DAY))
 
@@ -68,7 +69,8 @@ export function accuracyOf(leaf, record, pyqAnswers, tests) {
     rate: t ? c / t : null, counts: attempted >= MIN_ATTEMPTS || mt > 0, wrong }
 }
 
-export function leafStatus(leaf, record, pyqAnswers, tests, now = today()) {
+// planned: while a plan runs, the day it brings this topic back (null when it does not); it replaces the gaps here
+export function leafStatus(leaf, record, pyqAnswers, tests, now = today(), planned = undefined) {
   const r = record || { s: 0 }
   const stage = Math.min(5, r.s || 0)
   const acc = accuracyOf(leaf, r, pyqAnswers, tests)
@@ -77,7 +79,8 @@ export function leafStatus(leaf, record, pyqAnswers, tests, now = today()) {
   const revs = r.rev || []
   const lastRev = revs.length ? revs[revs.length - 1] : r.read || null
   let nextDue = null; let overdue = 0
-  if (stage >= 1 && lastRev) {
+  if (planned !== undefined) nextDue = stage >= 1 ? planned : null
+  else if (stage >= 1 && lastRev) {
     let gap = GAPS[Math.min(revs.length, GAPS.length - 1)] * (CONF_FACTOR[r.conf] || 1)
     if (acc.counts && acc.rate < WEAK) gap *= 0.5
     nextDue = addDays(lastRev, Math.max(1, Math.round(gap)))
@@ -99,11 +102,11 @@ export function leafStatus(leaf, record, pyqAnswers, tests, now = today()) {
 }
 
 // status of every subtopic, and the roll-up for every topic, subject and paper
-export function computeAll(plan, pyqAnswers) {
+export function computeAll(plan, pyqAnswers, dates = null) {
   const now = today()
   registerCustom(plan.custom)
   const leaf = new Map()
-  for (const l of [...LEAVES, ...CUSTOM]) leaf.set(l.id, leafStatus(l, plan.nodes[l.id], pyqAnswers, plan.tests, now))
+  for (const l of [...LEAVES, ...CUSTOM]) leaf.set(l.id, leafStatus(l, plan.nodes[l.id], pyqAnswers, plan.tests, now, dates ? dates.get(l.id) ?? null : undefined))
   const roll = new Map()
   const visit = (n) => {
     if (!n.kids) {
@@ -154,7 +157,7 @@ export function planToday(plan, computed) {
   // pace: new subtopics a day to start everything a month before the exam, leaving that month for revision
   const daysLeft = daysBetween(now, EXAM_DATE)
   const needed = daysLeft > 0 ? Math.ceil(untouched / Math.max(1, daysLeft - 30)) : null
-  const picks = (plan.day?.date === now ? plan.day.picks || [] : [])
+  const picks = (plan.auto?.on ? (plan.auto.day?.d === now ? plan.auto.day.items.map(([id]) => id) : []) : plan.day?.date === now ? plan.day.picks || [] : [])
     .map((id) => ({ node: NODES.get(id), st: leaf.get(id) })).filter((e) => e.node)
   return { due, dueShown: due.slice(0, plan.daily.revise), weak, picks, untouched, daysLeft, needed }
 }

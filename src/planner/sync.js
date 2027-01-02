@@ -32,7 +32,7 @@ async function pull() {
   return { nodes, settings }
 }
 
-const settingsOf = (s) => ({ daily: s.daily, tests: s.tests, day: s.day, custom: s.custom || {}, su: s.su || 0 })
+const settingsOf = (s) => ({ daily: s.daily, tests: s.tests, day: s.day, custom: s.custom || {}, auto: s.auto || null, su: s.su || 0 })
 
 async function pushNodes(userId, ids) {
   const nodes = getPlanner().nodes
@@ -82,6 +82,8 @@ function merge(userId, remote) {
     daily: useRemote ? { ...local.daily, ...rs.daily } : local.daily,
     su: useRemote ? remoteSu : localSu < 0 ? 0 : localSu,
     day: useRemote ? rs.day ?? null : foreign ? null : local.day,
+    // a copy saved by a page opened before the plan existed has no `auto` at all: it must not remove the plan
+    auto: useRemote && 'auto' in rs ? rs.auto : foreign ? null : local.auto ?? null,
   }
   applyRemote(next)
   return { nodes: [...push], settings: !useRemote || testsChanged || customChanged }
