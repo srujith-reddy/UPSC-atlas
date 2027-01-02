@@ -1,5 +1,5 @@
 import { hardOf } from '../pages/hard.js'
-import { isLate, makePlan, priorityOf } from './week.js'
+import { askedScore, isLate, makePlan, priorityOf } from './week.js'
 import { EXAM_DATE, NODES, PAPERS, LEAVES, leavesUnder, addDays, daysBetween, WEAK, STRONG } from './engine.js'
 
 // What the student's records say about their preparation. Every question of a GS paper belongs to one topic of the
@@ -47,7 +47,7 @@ export function analyse(plan, computed, practice = {}) {
     }
     return p
   })
-  // what is asked most is judged on 2011 to now, like the plan and the High, Medium and Low labels
+  // these are plain counts since 2011; what to read next goes by askedScore, like the plan and the High, Medium, Low labels
   const recent = (l) => l.q.filter(([, , y]) => y >= 2011).length
   const PAPER_COUNT = YEARS.at(-1) - 2011 + 1
 
@@ -70,8 +70,8 @@ export function analyse(plan, computed, practice = {}) {
     return s
   }).sort((a, b) => b.open - a.open || b.perPaper - a.perPaper)
 
-  const unread = GS.filter((l) => leaf.get(l.id).stage < 1 && priorityOf(l.id, leaf.get(l.id).record) !== 'skip').map((l) => ({ node: l, asked: recent(l) }))
-    .filter((x) => x.asked).sort((a, b) => b.asked - a.asked).slice(0, 6)
+  const unread = GS.filter((l) => leaf.get(l.id).stage < 1 && priorityOf(l.id, leaf.get(l.id).record) !== 'skip').map((l) => ({ node: l, asked: recent(l), late: l.q.filter(([, , y]) => y >= 2020).length, score: askedScore(l) }))
+    .filter((x) => x.asked).sort((a, b) => b.score - a.score).slice(0, 6)
 
   // how well it is being kept: topics by the number of revisions, and the ones slipping
   const begun = LEAVES.map((l) => ({ node: l, st: leaf.get(l.id) })).filter((x) => x.st.stage >= 1)

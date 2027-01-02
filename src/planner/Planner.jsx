@@ -12,18 +12,18 @@ import {
   setAuto, setPriority,
   setSize,
 } from './store.js'
-import { PlanSetup, PlanToday } from './Plan.jsx'
+import { PlanFull, PlanSetup, PlanToday } from './Plan.jsx'
 import { isDone, makePlan, nextDates, priorityOf, sizeMinutes, sizeOf } from './week.js'
 import AnalysisView from './Analysis.jsx'
 import './plan.css'
 import { usePlannerSyncStatus } from './sync.js'
 
 // Prelims syllabus tracker and study planner (/prelims/planner).
-// Views: Today (what to do now), Syllabus (the tree with one-tap status) and Coverage (heatmap and exam countdown).
+// Views: Today (what to do now), Plan (every day till Prelims), Syllabus (the tree with one-tap status) and Analysis (with Coverage).
 // ?n=<subtopic id> opens a subtopic's page over the view, so Back closes it.
 
-const EXAM_LABEL = new Date(`${EXAM_DATE}T00:00:00`).toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
-const VIEWS = [['today', 'Today'], ['analysis', 'Analysis'], ['syllabus', 'Syllabus'], ['coverage', 'Coverage']]
+const EXAM_LABEL = new Date(`${EXAM_DATE}T00:00:00`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long' })
+const VIEWS = [['today', 'Today'], ['plan', 'Plan'], ['syllabus', 'Syllabus'], ['analysis', 'Analysis']]
 const COLOR_LABEL = { green: 'Strong', yellow: 'In progress', red: 'Weak or overdue', none: 'Not started' }
 const PR_LABEL = { high: 'High', medium: 'Medium', low: 'Low' }
 
@@ -64,7 +64,7 @@ const crumbs = (id) => {
 
 export default function Planner() {
   const [params, setParams] = useSearchParams()
-  const view = VIEWS.some(([v]) => v === params.get('v')) ? params.get('v') : 'today'
+  const view = params.get('v') === 'coverage' ? 'analysis' : VIEWS.some(([v]) => v === params.get('v')) ? params.get('v') : 'today' // coverage was a view of its own
   const openId = params.get('n')
   const plan = usePlanner()
   const { user, practice } = useAccount()
@@ -112,6 +112,8 @@ export default function Planner() {
   const [setup, setSetup] = useState(false)
   const used = all.started > 0 || today.picks.length > 0 || CUSTOM.length > 0 // someone who knows the planner: their page first
   const auto = plan.auto
+  const settingUp = (view === 'today' || view === 'plan') && (setup || (view === 'plan' ? !auto?.on : !auto && !used))
+  const change = () => { setSetup(true); window.scrollTo(0, 0) }
   const { bank: analysisBank } = useBank(view === 'analysis' && params.get('a') === 'answers') // question texts, only where they are needed
   useEffect(() => {
     if (!toast) return
@@ -123,46 +125,43 @@ export default function Planner() {
 
   return (
     <div className="page planner">
-      <header className={`pl-head${view === 'syllabus' ? '' : ' is-slim'}`}>
+      <header className="pl-head">
         <div>
           <h1 className="pl-title">Planner</h1>
           <p className="pl-sub">
-            <strong>{all.complete}</strong> of {all.total} subtopics complete ({pct(all)}%)
-            {' · '}<strong>{today.daysLeft >= 0 ? plural(today.daysLeft, 'day') : 'Prelims 2027 is over'}</strong>{today.daysLeft >= 0 && <> to Prelims ({EXAM_LABEL})</>}
+            <strong>{today.daysLeft >= 0 ? plural(today.daysLeft, 'day') : 'Prelims 2027 is over'}</strong>{today.daysLeft >= 0 && <> to Prelims, {EXAM_LABEL}</>}
             {!auto?.on && all.due > 0 && <> · <span className="pl-warn">{plural(all.due, 'revision')} due</span></>}
             {!auto?.on && all.red > 0 && <> · <span className="pl-bad">{all.red} weak</span></>}
           </p>
         </div>
-        <Search onOpen={openNode} onShow={showInTree} />
+        <nav className="pl-tabs" aria-label="Planner views">
+          {VIEWS.map(([v, label]) => (
+            <button key={v} type="button" aria-pressed={view === v} onClick={() => { setSetup(false); go({ v: v === 'today' ? null : v, a: null }) }}>
+              {label}
+              {v === 'today' && !auto?.on && today.due.length > 0 && <span className="pl-count">{today.due.length}</span>}
+            </button>
+          ))}
+        </nav>
       </header>
 
-      <div className="pl-viewbar">
-      <nav className="pl-tabs" aria-label="Planner views">
-        {VIEWS.map(([v, label]) => (
-          <button key={v} type="button" aria-pressed={view === v} onClick={() => go({ v: v === 'today' ? null : v })}>
-            {label}
-            {v === 'today' && !auto?.on && today.due.length > 0 && <span className="pl-count">{today.due.length}</span>}
-          </button>
-        ))}
-      </nav>
-      <SyncNote signedIn={Boolean(user)} />
-      </div>
-
-      {view === 'today' && (setup || (!auto && !used)) && (
+      {settingUp && (
         <PlanSetup key={auto?.on ? 'edit' : 'new'} auto={auto} picked={auto?.on ? [] : today.picks.map((e) => e.node.id)} computed={computed}
-          onDone={(next) => { setAuto(next); setSetup(false); window.scrollTo(0, 0) }}
+          onDone={(next) => { setAuto(next); setSetup(false); go({ v: null }); window.scrollTo(0, 0) }}
           onCancel={setup || !auto ? () => { setSetup(false); if (!auto) setAuto({ on: false }) } : null}
-          onStop={auto?.on ? () => { setAuto({ ...auto, on: false }); setSetup(false) } : null} />
+          onStop={auto?.on ? () => { setAuto({ ...auto, on: false }); setSetup(false); go({ v: null }) } : null} />
       )}
-      {view === 'today' && !setup && auto?.on && <PlanToday computed={computed} auto={auto} actions={actions} say={say} onChange={() => { setSetup(true); window.scrollTo(0, 0) }} />}
-      {view === 'today' && !setup && !auto?.on && (auto || used) && (
-        <div className="pw-invite"><p><b>Let the planner make your plan.</b> Tell it your hours and how many revisions you want.</p><button type="button" className="btn btn--primary" onClick={() => setSetup(true)}>Make my plan</button></div>
+      {!settingUp && view === 'plan' && <PlanFull computed={computed} auto={auto} actions={actions} say={say} onChange={change} />}
+      {!settingUp && view === 'today' && auto?.on && <PlanToday computed={computed} auto={auto} actions={actions} say={say} onChange={change}
+        onFull={() => { go({ v: 'plan' }); window.scrollTo(0, 0) }} picker={<Picker picks={today.picks.map((e) => e.node.id)} computed={computed} closed />} />}
+      {!settingUp && view === 'today' && !auto?.on && (
+        <div className="pw-invite"><p><b>Let the planner make your plan.</b> Tell it your hours and how many revisions you want.</p><button type="button" className="btn btn--primary" onClick={change}>Make my plan</button></div>
       )}
-      {view === 'analysis' && <AnalysisView plan={plan} computed={computed} practice={pyqAnswers} bank={analysisBank} picks={today.picks.map((e) => e.node.id)} openNode={openNode} showInTree={showInTree} toToday={() => go({ v: null })} />}
-      {view === 'today' && !setup && auto?.on && <section className="pw-own"><Picker picks={today.picks.map((e) => e.node.id)} computed={computed} closed /></section>}
-      {view === 'today' && !setup && !auto?.on && (auto || used) && <TodayView today={today} computed={computed} actions={actions} pyqAnswers={pyqAnswers} tests={plan.tests} />}
+      {view === 'analysis' && <AnalysisView plan={plan} computed={computed} practice={pyqAnswers} bank={analysisBank} picks={today.picks.map((e) => e.node.id)} openNode={openNode} showInTree={showInTree} toToday={() => go({ v: null, a: null })}
+        coverage={<CoverageView plan={plan} computed={computed} actions={actions} />} />}
+      {!settingUp && view === 'today' && !auto?.on && <TodayView today={today} computed={computed} actions={actions} pyqAnswers={pyqAnswers} tests={plan.tests} />}
+      {view === 'syllabus' && <Search onOpen={openNode} onShow={showInTree} />}
       {view === 'syllabus' && <TreeView computed={computed} expanded={expanded} setExpanded={setExpanded} actions={actions} />}
-      {view === 'coverage' && <CoverageView plan={plan} today={today} computed={computed} actions={actions} />}
+      <SyncNote signedIn={Boolean(user)} />
 
       {openId && NODES.get(openId) && !NODES.get(openId).kids && (
         <NodeSheet id={openId} picked={today.picks.some((e) => e.node.id === openId)} st={computed.leaf.get(openId)} pyqAnswers={pyqAnswers} plan={plan} onClose={closeNode} onShowInTree={() => showInTree(openId)} actions={actions} />
@@ -471,7 +470,7 @@ function TreeView({ computed, expanded, setExpanded, actions }) {
           <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}>{l}</button>
         ))}
       </div>
-      <p className="pl-hint">Each subtopic has five steps: Read, Notes, Rev 1, Rev 2, Rev 3. Tap a step to mark it; tap it again to undo. A subtopic is complete once revised and tested; tested comes from PYQs you answer, test scores you add, or marking it on the subtopic page. Topic, subject and paper percentages are the share of complete subtopics.</p>
+      <p className="pl-hint">Tap a step to mark it, and again to undo. Tap ☆ to put a topic first in your plan. The percentages count topics that are revised and tested.</p>
       <ul className="pl-root">
         {PAPERS.map((p) => render(p.id, 0))}
         {CUSTOM.length > 0 && (() => {
@@ -499,27 +498,16 @@ function TreeView({ computed, expanded, setExpanded, actions }) {
 
 // ——— Coverage ——————————————————————————————————————————————————————
 
-function CoverageView({ plan, today, computed, actions }) {
+function CoverageView({ plan, computed, actions }) {
   const { all, leaf, roll } = computed
-  const left = all.total - all.complete
-  const untouched = today.untouched
   return (
     <div className="pl-coverage">
       <section className="pl-stats">
-        <div><span>Prelims 2027</span><strong className="pl-examdate">{EXAM_LABEL}</strong><small>UPSC CSE Preliminary Examination</small></div>
-        <div><span>Days remaining</span><strong>{Math.max(0, today.daysLeft)}</strong></div>
-        <div><span>Syllabus remaining</span><strong>{left}</strong><small>of {all.total} subtopics not complete; {untouched} untouched</small></div>
-        <div><span>Pace needed</span><strong>{today.needed === null ? '—' : today.daysLeft > 0 ? `${today.needed}/day` : '—'}</strong><small>new subtopics a day, starting everything a month early</small></div>
-        <div><span>Test accuracy</span><strong className={all.attempted ? (all.correct / all.attempted < WEAK ? 'pl-bad' : '') : ''}>{all.attempted ? `${Math.round((all.correct / all.attempted) * 100)}%` : '—'}</strong><small>{all.attempted ? `${all.correct} of ${all.attempted} right` : 'no PYQs or tests yet'}</small></div>
-        <div><span>Revisions due</span><strong className={all.due ? 'pl-warn' : ''}>{all.due}</strong><small>{all.red} subtopics weak or neglected</small></div>
+        <div><strong>{pct(all)}%</strong><span>complete</span></div>
+        <div><strong>{all.started}</strong><span>of {all.total} begun</span></div>
+        <div><strong className={all.attempted && all.correct / all.attempted < WEAK ? 'pl-bad' : ''}>{all.attempted ? `${Math.round((all.correct / all.attempted) * 100)}%` : '–'}</strong><span>{all.attempted ? `right, of ${all.attempted}` : 'no answers yet'}</span></div>
+        {!plan.auto?.on && <div><strong className={all.due ? 'pl-warn' : ''}>{all.due}</strong><span>revisions due</span></div>}
       </section>
-
-      {today.daysLeft > 0 && (
-        <div className="pl-race" aria-label="Time used against syllabus covered">
-          <div><span>Syllabus complete</span><i style={{ width: `${pct(all)}%` }} /><b>{pct(all)}%</b></div>
-          <div><span>Started</span><i className="y" style={{ width: `${Math.round((all.started / all.total) * 100)}%` }} /><b>{Math.round((all.started / all.total) * 100)}%</b></div>
-        </div>
-      )}
 
       <div className="pl-legend">
         {['green', 'yellow', 'red', 'none'].map((c) => <span key={c}><Dot color={c} />{COLOR_LABEL[c]} <b>{c === 'none' ? all.total - all.started : all[c]}</b></span>)}
@@ -558,7 +546,7 @@ function CoverageView({ plan, today, computed, actions }) {
         <p className="pl-hint">Signed in, your progress is saved to your account; signed out, it stays in this browser. A backup file works either way.</p>
         <Backup />
       </section>
-      <p className="pl-hint">Priority comes from UPSC CSE Prelims questions {PYQ_YEARS[0]}–{PYQ_YEARS[1]} tagged to each subtopic: questions from the last five years count double, those before 2011 count half. Linked PYQs and accuracy use UPSC CSE questions only.</p>
+      <p className="pl-hint">Priority comes from UPSC CSE Prelims questions {PYQ_YEARS[0]}–{PYQ_YEARS[1]} tagged to each subtopic: questions since 2020 count three times, those from 2011 to 2019 once, and older ones not at all. Linked PYQs and accuracy use UPSC CSE questions only.</p>
     </div>
   )
 }

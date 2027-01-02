@@ -12,7 +12,7 @@ import { togglePick } from './store.js'
 
 const few = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`
 const STATE = { weak: 'Weak', none: 'Not started', untested: 'Needs questions', strong: 'Strong', going: 'Going on' }
-const PARTS = [['all', 'Overall'], ['subjects', 'Subjects'], ['answers', 'Answers'], ['habits', 'Memory and habits']]
+const PARTS = [['all', 'Overall'], ['subjects', 'Subjects'], ['answers', 'Answers'], ['habits', 'Habits'], ['coverage', 'Coverage']]
 const KNOWLEDGE = new Set(['concept', 'facts', 'confused']) // the other reasons are about care in the exam, not study
 const per = (n) => (n < 1 ? 'under 1' : Math.round(n))
 const pc = (x) => `${Math.round(x * 100)}%`
@@ -36,12 +36,12 @@ function Row({ node, note, picked, onOpen }) {
   )
 }
 
-export default function AnalysisView({ plan, computed, practice, bank, picks, openNode, showInTree, toToday }) {
+export default function AnalysisView({ plan, computed, practice, bank, picks, openNode, showInTree, toToday, coverage }) {
   const a = useMemo(() => analyse(plan, computed, practice), [plan, computed, practice])
   const kinds = useMemo(() => (bank ? byKind(a.answers, bank) : null), [a.answers, bank])
   const [params, setParams] = useSearchParams()
-  const part = PARTS.some(([id]) => id === params.get('a')) ? params.get('a') : 'all'
-  const setPart = (id) => { const next = new URLSearchParams(params); if (id === 'all') next.delete('a'); else next.set('a', id); setParams(next, { replace: true }) }
+  const part = params.get('v') === 'coverage' ? 'coverage' : PARTS.some(([id]) => id === params.get('a')) ? params.get('a') : 'all'
+  const setPart = (id) => { const next = new URLSearchParams(params); next.set('v', 'analysis'); if (id === 'all') next.delete('a'); else next.set('a', id); setParams(next, { replace: true }) }
   const notes = useNotes()
   const mistakes = liveMistakes(notes).map(([, m]) => m).filter((m) => m.kind === 'pyq' && !m.done)
   const wrong = mistakes.filter((m) => !m.lucky)
@@ -57,13 +57,15 @@ export default function AnalysisView({ plan, computed, practice, bank, picks, op
   const paper = a.papers.find((p) => p.year === year)
   const inPicks = (id) => picks.includes(id)
 
+  const nav = <nav className="pa2-parts" aria-label="Parts of the analysis">{PARTS.map(([id, name]) => <button key={id} type="button" aria-pressed={part === id} onClick={() => setPart(id)}>{name}</button>)}</nav>
+  if (part === 'coverage') return <div className="pa2-wrap">{nav}{coverage}</div>
   if (a.empty) return (
-    <div className="pa2-empty">
+    <div className="pa2-wrap">{nav}<div className="pa2-empty">
       <div className="pa2-paper" aria-hidden>{Array.from({ length: 100 }, (_, i) => <i key={i} />)}</div>
       <h2>Your analysis starts with your first topic</h2>
       <p>These are the 100 questions of a real paper. Each topic you read fills in the questions it was behind.</p>
       <button type="button" className="btn btn--primary" onClick={toToday}>Go to today</button>
-    </div>
+    </div></div>
   )
 
   const weak = [...a.subjects].filter((s) => s.state === 'weak').sort((x, y) => y.perPaper * (1 - y.rate) - x.perPaper * (1 - x.rate))[0]
@@ -86,7 +88,8 @@ export default function AnalysisView({ plan, computed, practice, bank, picks, op
 
   return (
     <div className="pa2-wrap">
-      <nav className="pa2-parts" aria-label="Parts of the analysis">{PARTS.map(([id, name]) => <button key={id} type="button" aria-pressed={part === id} onClick={() => setPart(id)}>{name}</button>)}</nav>
+      {nav}
+      <div className={`pa2-body is-${part}`}>
 
       {part === 'all' && <>
         <section className="pa2-top">
@@ -142,7 +145,7 @@ export default function AnalysisView({ plan, computed, practice, bank, picks, op
         </Part>
         {(() => { const cold = a.subjects.filter((s) => s.away > 14).sort((x, y) => y.away - x.away); return cold.length > 0 && <Part title="Left alone for long"><p className="pa2-line">{cold.slice(0, 4).map((s, i) => <span key={s.id}>{i > 0 && ', '}<b>{s.label}</b> ({s.away} days)</span>)}. A short revision now saves a full reading later.</p></Part> })()}
         {a.unread.length > 0 && <Part title="Read these next">
-          <ul className="pw-list pa2-rows">{a.unread.map((x) => <Row key={x.node.id} node={x.node} note={`${few(x.asked, 'question')} since 2011`} picked={inPicks(x.node.id)} onOpen={openNode} />)}</ul>
+          <ul className="pw-list pa2-rows">{a.unread.map((x) => <Row key={x.node.id} node={x.node} note={`${few(x.asked, 'question')} since 2011, ${x.late} of them since 2020`} picked={inPicks(x.node.id)} onOpen={openNode} />)}</ul>
         </Part>}
       </>}
 
@@ -196,6 +199,7 @@ export default function AnalysisView({ plan, computed, practice, bank, picks, op
           <p className="pw-quiet">How many of the last eight of each day you studied on.</p>
         </Part>}
       </>}
+      </div>
     </div>
   )
 }

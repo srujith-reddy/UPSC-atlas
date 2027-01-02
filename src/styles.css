@@ -2251,7 +2251,7 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 
 @media (max-width: 370px) { .topbar :is(.theme-switch, .focus-switch, .menu-switch) { width: 32px; height: 32px; } }
 
-/* the coffee button: words on wide screens, only the cup on narrower ones; on phones it is in the menu */
+/* the coffee button: words on wide screens, only the cup on narrower ones; phones with room say Chai */
 .coffee-link {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: none; height: 36px; padding: 0 14px; border-radius: 999px;
   color: var(--text); background: color-mix(in srgb, var(--accent-2) 7%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-2) 38%, transparent);
@@ -2261,7 +2261,8 @@ kbd { font: 500 10.5px var(--mono); padding: 2px 5px; border-radius: 5px; border
 .coffee-link:hover { background: color-mix(in srgb, var(--accent-2) 17%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-2) 60%, transparent); }
 .coffee-link:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 @media (max-width: 1240px) { .topbar .topnav__tools > .coffee-link { width: 36px; padding: 0; } .topnav__tools > .coffee-link span { display: none; } }
-@media (max-width: 800px) { .topbar .topnav__tools > .coffee-link { display: none; } }
+@media (min-width: 380px) and (max-width: 720px) { .topbar .topnav__tools > .coffee-link { width: auto; padding: 0 12px; gap: 6px; } .topnav__tools > .coffee-link::after { content: 'Chai'; } }
+@media (max-width: 335px) { .topbar .topnav__tools > .coffee-link { display: none; } }
 @media (max-width: 720px) { .mnav__coffee { height: 46px; margin: 8px 2px 2px; font-size: 15px; } }
 
 /* the bar's parts are small and light beside the page; on phones they stay finger-sized */
