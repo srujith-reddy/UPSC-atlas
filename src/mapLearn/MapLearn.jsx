@@ -6,7 +6,7 @@ import { useTheme } from '../theme.js'
 import { useQuiet } from '../support.js'
 import { useAnswerKeys } from '../practice/kit.jsx'
 import { LESSONS, MODULES, axisOf } from './course.js'
-import { setIdOf, useIndex, usePictures, useSet } from './sets.js'
+import { setIdOf, useIndex, useMore, usePictures, useSet } from './sets.js'
 import { alsoWords, loadPlaces } from './places.js'
 import { again, seededSteps, groupName, isQuestion, testSteps } from './steps.js'
 import { getHalf, saveDone, saveHalf, useDone, useHalf, useHelp } from './progress.js'
@@ -184,6 +184,7 @@ function Run({ path, lesson, module, theme, onRepeat }) {
   const panel = useRef(null)
   const seen = useRef({}) // what was answered at each step, for going back
   const [params, setParams] = useSearchParams()
+  const { value: more } = useMore(!module.built) // the hand-written lessons keep theirs in one file
   const { state } = useLocation()
   const facts = !!lesson && params.has('facts')
   const [picked, setPicked] = useState(null) // the place looked at in the facts
@@ -224,6 +225,15 @@ function Run({ path, lesson, module, theme, onRepeat }) {
     return { show: help, on: p?.near || null, hide: !!view.built && asking && step.kind !== 'order' }
   }, [facts, picked, step, place, asking, view, help])
 
+  // in the testing parts an answered question moves on by itself; a wrong answer stays long enough to read what was right
+  const [auto, setAuto] = useState(0)
+  const goNow = useRef(null)
+  useEffect(() => {
+    if (!auto || facts) return
+    const t = setTimeout(() => goNow.current(), auto)
+    return () => clearTimeout(t)
+  }, [auto, facts])
+
   const go = () => {
     if (i + 1 >= steps.length && score.of) saveDone(path, score.right, score.of)
     move(i + 1)
@@ -237,7 +247,7 @@ function Run({ path, lesson, module, theme, onRepeat }) {
     }
     seen.current[i] = { answer, placed, note }
     const was = seen.current[to]
-    setI(to); setAnswer(was?.answer || null); setPlaced(was?.placed || []); setNote(was?.note || '')
+    setAuto(0); setI(to); setAnswer(was?.answer || null); setPlaced(was?.placed || []); setNote(was?.note || '')
     panel.current?.scrollTo(0, 0)
   }
   // only the first try of each question counts
@@ -245,7 +255,7 @@ function Run({ path, lesson, module, theme, onRepeat }) {
   const reply = (given) => {
     if (answer) return
     const ok = given === (step.right || place)
-    setAnswer({ ok, given }); setNote('')
+    setAnswer({ ok, given }); setNote(''); setAuto(ok ? 1000 : 3200)
     count(ok, place)
     if (!ok) setSteps((s) => again(s, i))
   }
@@ -255,7 +265,7 @@ function Run({ path, lesson, module, theme, onRepeat }) {
     if (!places.includes(p)) { setNote(`${p.label} is not a member.`); setAnswer({ slip: true }); return }
     const now = [...placed, p]
     setPlaced(now); setNote('')
-    if (now.length === places.length) count(!answer?.slip)
+    if (now.length === places.length) { count(!answer?.slip); setAuto(2000) }
   }
   const tap = (p) => { if (step.kind === 'members') pick(p); else if (p && (!step.seen || step.seen.includes(p))) reply(p); else setNote('Nothing there. Tap on a dot, or right beside it.') }
   const put = (p) => {
@@ -265,12 +275,13 @@ function Run({ path, lesson, module, theme, onRepeat }) {
     const now = [...placed, p]
     // the last one has only one place left
     setPlaced(now.length === step.row.length - 1 ? step.row : now); setNote('')
-    if (now.length >= step.row.length - 1) count(!answer?.slip)
+    if (now.length >= step.row.length - 1) { count(!answer?.slip); setAuto(2600) }
   }
   const ordered = (step?.kind === 'order' && placed.length === step.row.length) || (step?.kind === 'members' && placed.length === places.length)
   const canGo = step && (!isQuestion(step) || ordered || (answer && !answer.slip))
   useAnswerKeys(step?.options ? step.options.length : 0, (k) => !facts && step?.options && reply(step.options[k]), canGo && !facts ? go : null, true)
 
+  goNow.current = go
   const nextLesson = lesson && module.lessons[index + 1]
   if (failed) return <div className="ml-sorry"><p>{failed}</p><Leave className="btn" to={home}>All lessons</Leave></div>
   const groups = [...new Set(steps.map((s) => s.g))]
@@ -292,7 +303,7 @@ function Run({ path, lesson, module, theme, onRepeat }) {
           {lesson && <button type="button" className="ml-step is-text" aria-pressed={facts} onClick={() => showFacts(!facts)}>{facts ? 'Lesson' : 'Facts'}</button>}
         </div>
         <div className="ml-body" ref={panel}>
-          {facts && <AllFacts {...{ lesson, places, picked, setPicked }} />}
+          {facts && <AllFacts {...{ lesson, places, picked, setPicked, more }} />}
           {!facts && <>
           <p className="ml-kicker">{lesson ? lesson.title : `${module.title}: test`}{step && lesson && groups.length > 1 && <span>{groupName(step.g)}</span>}</p>
 
@@ -305,7 +316,7 @@ function Run({ path, lesson, module, theme, onRepeat }) {
           {step?.kind === 'members' && <><h1>{ordered ? 'All found' : `Tap every member of ${lesson.title}`}</h1><p className="ml-say">{placed.length} of {places.length} found.</p></>}
           {step?.kind === 'member' && <h1>Is {place.label} a member of {view.title}?</h1>}
 
-          {step?.kind === 'fact' && <><h1>{place.label}</h1><ul className="ml-facts">{place.facts.map((f) => <li key={f}>{f}</li>)}</ul></>}
+          {step?.kind === 'fact' && <><h1>{place.label}</h1><ul className="ml-facts">{place.facts.map((f) => <li key={f}>{f}</li>)}</ul><MoreFacts facts={place.more || more?.[place.key]} /></>}
 
           {step?.kind === 'order' && <>
             <h1>{ordered ? 'In order' : `Put them in order, ${axisOf(view)[0]}`}</h1>
@@ -331,7 +342,8 @@ function Run({ path, lesson, module, theme, onRepeat }) {
           {nextLesson ? <Link className="btn" replace state={state} to={`${HOME}/${nextLesson.path}?facts=1`}>Next facts: {nextLesson.title}</Link> : <Leave className="btn" to={home}>All lessons</Leave>}
         </div>}
         {step && !facts && <div className="ml-foot">
-          {canGo ? <button type="button" className="btn btn--primary" onClick={go}>{i + 1 === steps.length ? 'Finish' : 'Next'}</button>
+          {auto ? <i className="ml-auto" key={i} aria-hidden><i style={{ animationDuration: `${auto}ms` }} /></i>
+            : canGo ? <button type="button" className="btn btn--primary" onClick={go}>{i + 1 === steps.length ? 'Finish' : 'Next'}</button>
             : ['find', 'order', 'members'].includes(step.kind) ? null : <span>Choose an answer</span>}
         </div>}
       </section>
@@ -342,14 +354,23 @@ function Run({ path, lesson, module, theme, onRepeat }) {
 const Chevron = ({ left }) => <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden><path d={left ? 'm10 3-5 5 5 5' : 'm6 3 5 5-5 5'} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
 
 // the facts of a lesson alone, without questions; a tap on a place marks it on the map
-function AllFacts({ lesson, places, picked, setPicked }) {
+/** What else is known: one sentence a line, or a label with its value. */
+function MoreFacts({ facts, fold }) {
+  if (!facts?.length) return null
+  const list = (
+      <ul>{facts.map((f) => { const at = f.search(/: /), label = at > 0 && at < 62 && !/[.;!?]/.test(f.slice(0, at)) ? f.slice(0, at) : ''; return <li key={f}>{label ? <><b>{label}</b>{f.slice(at + 2).replace(/\.$/, '').replace(/^./, (c) => c.toUpperCase())}</> : f}</li> })}</ul>
+  )
+  return fold ? <details className="ml-more"><summary>More facts<span>{facts.length}</span></summary>{list}</details> : <div className="ml-more"><h2>More facts</h2>{list}</div>
+}
+
+function AllFacts({ lesson, places, picked, setPicked, more }) {
   return (
     <>
       <p className="ml-kicker">{lesson.title}</p>
       {lesson.kind === 'group' && <><h1>{lesson.full || lesson.title}</h1><ul className="ml-facts">{lesson.facts.map((f) => <li key={f}>{f}</li>)}</ul><p className="ml-missed">Members: <b>{places.map((p) => p.label).join(', ')}</b></p></>}
       {lesson.kind !== 'group' && <div className="ml-all">{places.map((p, n) => (
-        <button key={p.key} id={`ml-f${n}`} type="button" aria-pressed={p === picked} onClick={() => setPicked(p)}>
-          <b>{p.label}</b>{p.where && <span>{p.where}</span>}{p.facts.filter((f) => f !== p.where).map((f) => <span key={f}>{f}</span>)}</button>))}</div>}
+        <div key={p.key}><button id={`ml-f${n}`} type="button" aria-pressed={p === picked} onClick={() => setPicked(p)}>
+          <b>{p.label}</b>{p.where && <span>{p.where}</span>}{p.facts.filter((f) => f !== p.where).map((f) => <span key={f}>{f}</span>)}</button><MoreFacts fold facts={p.more || more?.[p.key]} /></div>))}</div>}
     </>
   )
 }

@@ -6,6 +6,7 @@ import { INDIA_LAYERS, WORLD_LAYERS } from '../src/maps/config.js'
 import { LESSONS, MODULES } from '../src/mapLearn/course.js'
 import { labelPoint, loadPlaces } from '../src/mapLearn/places.js'
 import { FACTS } from './map_learn_facts.mjs'
+import { MORE } from './map_learn_more.mjs'
 import { distanceToFeature, focusBox, loadFeatures } from '../src/maps/mapGameData.js'
 
 const PUB = new URL('../public/data/', import.meta.url)
@@ -92,7 +93,7 @@ function hide(text, item) {
   for (const w of words(item.name)) t = t.split(/([\p{L}\p{M}]+)/u).map((x) => (low(x).startsWith(w.slice(0, Math.max(3, w.length > 5 ? w.length - 1 : w.length))) ? '____' : x)).join('')
   return t.replace(/____(?:[\s–-]+____)+/g, '____')
 }
-const sentences = (s) => String(s || '').replace(/\s+/g, ' ').trim().split(/(?<=[a-z0-9)”’'%][.!?])\s+(?=[A-Z“‘'"0-9])/).map((x) => x.trim()).filter(Boolean)
+const sentences = (s) => String(s || '').replace(/\s+/g, ' ').trim().replace(/\b(St|Mt|c|Dr|No|vs)\. /g, '$1.\u00a0').split(/(?<=[a-z0-9)”’'%][.!?])\s+(?=[A-Z“‘'"0-9])/).map((x) => x.replace(/\u00a0/g, ' ').trim()).filter(Boolean)
 const list = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`)
 const num = (n) => Number(n).toLocaleString('en-IN')
 const the = (c) => (/^(United|Netherlands|Philippines|Maldives|Democratic|Republic|Central African|Dominican Rep|Solomon|Marshall|Federated|Czech|Seychelles|Comoros|People's)/.test(c) ? `the ${c}` : c)
@@ -113,6 +114,18 @@ function labelOf(layer, name) {
 
 const used = new Set()
 const info = json('india/states_info.json')
+const borders = json('india/states_geo.json')
+const UT = new Set(['Chandigarh', 'Delhi', 'Ladakh', 'Jammu & Kashmir', 'Puducherry', 'Lakshadweep', 'Andaman & Nicobar', 'Dadra and Nagar Haveli and Daman and Diu'])
+function bordersOf(name) {
+  const g = borders[name], near = g.neighbours.map((n) => (n.startsWith('Dadra') ? 'Dadra & Nagar Haveli and Daman & Diu' : n)), far = g.countries.map((c) => c.replace("People's Republic of China", 'China')).sort()
+  const states = near.filter((n) => !UT.has(n) && !n.startsWith('Dadra')), uts = near.filter((n) => !states.includes(n))
+  const join = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`)
+  return [
+    near.length === 1 ? `It borders only one State, ${near[0]}.` : states.length ? `It borders ${states.length > 1 ? `${states.length} States` : 'one State'}: ${join(states)}.` : 'It does not border any State.',
+    uts.length ? `It also borders ${uts.length > 1 ? 'the Union Territories' : 'the Union Territory of'} ${join(uts)}.` : '',
+    far.length ? `It has an international border with ${join(far)}.` : '',
+  ].filter(Boolean)
+}
 const CAP = { 'Andaman & Nicobar': 'Port Blair (now Sri Vijaya Puram)', Karnataka: 'Bengaluru' }
 /** What the map already says about a place, as short plain sentences: the special ones first. */
 function factsOf(layer, p, name) {
@@ -121,9 +134,10 @@ function factsOf(layer, p, name) {
   const add = (v, s) => { if (v !== undefined && v !== null && v !== '' && v !== '—') f.push(s) }
   if (layer === 'states') {
     const i = info[name]
+    f.push(...bordersOf(name))
     add(i?.capital, `Its capital is ${CAP[name] || String(i?.capital).split(';').map((x) => x.replace(/\((.*)\)/, (_, a) => `(${a.toLowerCase()})`).trim()).join(' and ')}.`)
-    add(i?.highest_point, `Its highest point is ${i?.highest_point}${i?.highest_point_m ? `, ${num(i.highest_point_m)} m` : ''}.`)
-    add(i?.animal, `Its state animal is the ${low(String(i?.animal)).replace(/^the /, '')}.`)
+    add(i?.highest_point, `Its highest point is ${/^unnamed/i.test(i?.highest_point) ? 'an unnamed peak' : i?.highest_point}${i?.highest_point_m ? `, ${num(i.highest_point_m)} m` : ''}.`)
+    add(i?.animal, `Its state animal is the ${low(String(i?.animal)).replace(/^the /, '').replace(/\b(indian|nilgiri|asian|himalayan|kashmir|malabar|bengal)\b/g, (x) => x[0].toUpperCase() + x.slice(1))}.`)
     return f
   }
   if (layer === 'countries') {
@@ -278,7 +292,128 @@ async function placesOf(region, layer) {
     if (layer.id === 'confluences' && it.name !== 'Tandi' && item.near.length < 2) problems.push(`${it.name}: its two rivers are not drawn`)
     out.push(item)
   }
+  addMore(region, layer, out)
   return out
+}
+
+// ------------------------------------------------------------ more facts
+// Everything else the map files know about a place, put together across layers. Shown after its key facts.
+const P = (f) => json(`india/${f}.geojson`).features.map((x) => x.properties)
+const short = (n) => String(n).replace(/ (National Park( & Tiger Reserve)?|Tiger Reserve|Biosphere Reserve|Elephant Reserve|Wildlife Sanctuary|Bird Sanctuary|Hydroelectric Projects?)$/, '')
+const sky = (v) => (v >= 100 ? num(Math.round(v)) : String(+(+v).toFixed(1)))
+const some = (a, n = 12) => (a.length > n ? `${a.slice(0, n).join(', ')} and ${a.length - n} more` : list(a))
+const river = (v) => { const t = low(String(v || '')).replace(/\(.*?\)/g, ''); return (n) => new RegExp(`(^|[^a-z])${low(n).replace(/ \(.*/, '')}($|[^a-z])`).test(t) }
+const INDIAN = { rivers: P('rivers'), dams: P('dams'), hydro: P('hydro'), np: P('np_pts'), tr: P('tr_pts'), br: P('br_pts'), ramsar: P('ramsar_pts'), er: P('er_pts'), species: P('species'), falls: P('waterfalls'), gorges: P('gorges'), meets: P('confluences'), lakes: P('lakes_pts'), passes: P('passes'), peaks: P('peaks'), ranges: P('ranges'), ports: [...P('ports_major'), ...P('ports_minor')], whs: P('whs_sites') }
+const ART = [['classical dance', P('dance_classical')], ['folk dances', P('dance_folk')], ['theatre and puppetry', P('theatre')], ['paintings', P('paintings')], ['martial arts', P('martial_arts')]]
+const PARKS = { np: 'National Park', tr: 'Tiger Reserve', br: 'Biosphere Reserve', ramsar: 'Ramsar site', er: 'Elephant Reserve' }
+const marine = json('world/marine.geojson').features.map((f) => f.properties)
+const groupings = json('world/groupings.json').groups
+const capitals = new Map()
+for (const c of countries) capitals.set(c.name, propsOf.get(c.name)?.capital)
+const inState = (p, n) => String(p.st || p.state || '').replace('Jammu and Kashmir', 'Jammu & Kashmir').split(/[|,]|\s\/\s/).map((x) => x.trim()).includes(n)
+const perState = new Map(), usedMore = new Set()
+
+function moreOf(region, layer, p, name, item) {
+  const m = [], say = (k, v) => { if (v !== undefined && v !== null && v !== '' && v !== '—' && String(v) !== '0') m.push(`${k}: ${v}`) }
+  const area = () => { const n = p.notified_km2 || p.area_km2; if (n) say('Area', `${sky(n)} sq km`) }
+  if (region === 'india') {
+    if (layer === 'states') {
+      const i = info[name], g = borders[name], n = (a) => some((a || []).map((x) => short(x.name)), 40), rank = (v) => String(v || '').replace(' of ', ' of the ').replace(/^(\d+) of the (\d+)$/, (_, a, b) => `number ${a} of ${b}`)
+      say('Formed on', i.formed); say('Area', `${num(i.area_km2)} sq km, ${rank(i.area_rank)} by size`); say('Population in 2011', `${num(i.population)}, ${rank(i.population_rank)}`)
+      say('Official languages', i.languages); say('Largest city', i.largest_city !== i.capital ? i.largest_city : '')
+      say('Seats', [i.lok_sabha && `${i.lok_sabha} in the Lok Sabha`, i.rajya_sabha && `${i.rajya_sabha} in the Rajya Sabha`, i.assembly_seats && `${i.assembly_seats} in the Assembly`].filter(Boolean).join(', '))
+      if (/^Yes/.test(i.council)) m.push('It has a Legislative Council, so its legislature has two Houses.')
+      if (/^Yes/.test(i.fifth_schedule)) m.push('It has Scheduled Areas under the Fifth Schedule.')
+      if (/^Yes/.test(i.sixth_schedule)) m.push('It has tribal areas under the Sixth Schedule.')
+      say('High Court', String(i.high_court || '').replace(' — seat: ', ', at ').replace('; bench: ', ', bench at '))
+      say('State bird', i.bird); say('State tree', i.tree); say('State flower', i.flower)
+      say('Classical dance', i.classical_dance); say('Coastline', i.coastline_km ? `${num(Math.round(i.coastline_km))} km` : '')
+      say('Major ports', list(i.ports_major || [])); say('World Heritage Sites', list(i.whs || []))
+      say('National Parks', n(g.national_parks)); say('Tiger Reserves', n(g.tiger_reserves)); say('Biosphere Reserves', n(g.biosphere_reserves)); say('Ramsar sites', n(g.ramsar_sites))
+      say('Main rivers', some((g.rivers || []).map((x) => x.name.replace(/ \(.*/, '')), 12)); say('Passes', some((g.passes || []).map((x) => x.name), 12)); say('Ranges and hills', some([...(g.ranges || []), ...(g.hills || [])].map((x) => x.name.replace(/ ?(\(|:).*/, '')).filter((x, k, a) => a.indexOf(x) === k), 12))
+      say('Lakes', some((g.lakes || []).map((x) => x.name.replace(/ \(.*/, '')), 10)); say('Dams', some((g.dams || []).map((x) => x.name.replace(/ \(.*/, '')), 10))
+      return m
+    }
+    if (PARKS[layer]) {
+      area(); if (p.size_rank) say('Size', `${p.size_rank} of India`.replace(' of India of', ' of').replace(/^(\d+\w\w) largest of (\d+) (.*) of India$/, '$1 largest of the $2 $3 of India').replace(/^1st largest of the/, 'largest of the'))
+      if (layer === 'er') { say('Notified in', p.notified); say('Protected areas in it', p.pas); say('Districts', p.districts); say('Next to it', p.adjacent) }
+      if (layer === 'br' && p.mab) m.push('It is in the UNESCO World Network of Biosphere Reserves (Man and the Biosphere).')
+      const also = Object.keys(PARKS).filter((k) => k !== layer && INDIAN[k].some((x) => low(short(x.name)) === low(short(name))))
+      if (also.length) m.push(`It is also ${list(also.map((k) => `${k === 'er' ? 'an' : 'a'} ${PARKS[k]}`))}.`)
+      const animals = INDIAN.species.filter((x) => String(x.protected_area || '').split(/,|;/).some((q) => low(q).includes(low(short(name))))).map((x) => x.name.replace(/ \(.*/, '')); if (layer !== 'ramsar' && animals.length) say('Known for', list(animals))
+    }
+    if (layer === 'rivers') {
+      say('Length', p.length_km ? `about ${num(p.length_km)} km` : ''); say('River system', p.system); say('Flows through', p.flows_through)
+      const t = INDIAN.rivers.filter((x) => String(x.tributary_of || '').split(/,|\//).map((q) => q.trim()).includes(name)).sort((a, b) => b.length_km - a.length_km).map((x) => x.name.replace(/ \(.*/, '')); say(t.length > 1 ? 'Tributaries on this map' : 'Tributary on this map', some(t, 14))
+      const on = (k) => INDIAN[k].filter((x) => river(x.river || x.rivers)(name) && !/\(/.test(name)).map((x) => x.name.replace(/ \(.*/, ''))
+      say('Dams on it', some(on('dams'), 10)); say('Waterfalls and gorges on it', some([...on('falls'), ...on('gorges')], 8)); say('Confluences on it', some(on('meets'), 10))
+    }
+    if (layer === 'dams') {
+      const first = INDIAN.rivers.filter((x) => low(x.name) === low(String(p.river).replace(/ \(.*/, '')))[0]
+      if (first) { say(`The ${first.name} begins`, first.rises); say(`The ${first.name} ends`, String(first.mouth).replace(/^Joins/, 'it joins').replace(/^Flows/, 'it flows')); const o = INDIAN.dams.filter((x) => x.name !== name && low(String(x.river).replace(/ \(.*/, '')) === low(first.name)).map((x) => x.name); say(`Other dams on the ${first.name}`, some(o, 8)) }
+      const w = low(name.replace(/ (Dam|Barrage).*| \(.*/g, '')), h = INDIAN.hydro.find((x) => low(x.name).startsWith(w)); if (h) say('Its power station', `${h.short || h.name}, ${num(h.capacity_mw)} MW`)
+    }
+    if (layer === 'confluences') for (const n of String(p.rivers).split(/\s*\+\s*/)) { const x = INDIAN.rivers.filter((q) => q.name.replace(/ \(.*/, '') === n); if (x.length === 1) say(`The ${n} begins`, x[0].rises) }
+    if (layer === 'confluences') for (const q of sentences(p.note)) m.push(q.replace(/ \+ /g, ' and '))
+    if (layer === 'passes') { say('Height', p.ele_m ? `${num(p.ele_m)} m` : ''); say('Where', p.region) }
+    if (layer === 'peaks') { const same = INDIAN.peaks.filter((x) => x.ele_m && p.range && x.range === p.range).sort((a, b) => b.ele_m - a.ele_m); if (same.length > 2 && p.ele_m) say(`Peaks of ${p.range} on this map, highest first`, some(same.slice(0, 6).map((x) => x.name), 6)) }
+    if (/^(ranges|hills)$/.test(layer)) {
+      const key = low(name.replace(/ (Range|Hills|Mountains).*| \(.*/g, '')), tops = (/^(lesser|great|shiwalik)/.test(key) ? [] : INDIAN.peaks).filter((x) => low(x.range).includes(key)).sort((a, b) => (b.ele_m || 0) - (a.ele_m || 0)); say('Peaks', some(tops.slice(0, 6).map((x) => `${x.name}${x.ele_m ? ` (${num(x.ele_m)} m)` : ''}`), 6))
+      const parts = INDIAN.ranges.filter((x) => x.name !== name && String(x.parent || '').split(' › ').includes(name.replace(/ \(.*/, ''))).map((x) => x.name.replace(/ \(.*/, '')); say('Its parts on this map', some(parts, 10))
+      const from = INDIAN.rivers.filter((x) => !/^(lesser|great|shiwalik)/.test(key) && low(x.rises).includes(key)).map((x) => x.name.replace(/ \(.*/, '')); say('Rivers that begin here', some(from, 10))
+    }
+    if (layer === 'lakes') { if (p.area_km2) say('Area', `about ${sky(p.area_km2)} sq km`); const base = low(name.replace(/ (Lake|Tso|Tal|Beel).*| \(.*/g, '')), q = INDIAN.ramsar.find((x) => base.length > 3 && low(x.name).split(/[^a-z]+/).includes(base) && inState(x, item.area[0])); if (q) { say('Ramsar site', `${q.name}, ${sky(q.notified_km2)} sq km`); for (const f of sentences(q.desc)) m.push(f) } }
+    if (layer === 'species') { say('Lives in', p.habitat); say('Protection', p.protection); say('Protected area', p.protected_area); say('Group', { Fauna: 'animal', Flora: 'plant' }[p.kind] || p.kind) }
+    if (/nuclear|hydro|thermal|solar|^wind$/.test(layer)) { say('Run by', p.operator); say('Units', p.units); say('Status', p.status); say('Started in', p.year) }
+    if (/^crops/.test(layer)) { say('Season', p.season); say('Main States for it', p.major_states); say('Region', p.region) }
+    if (/^ports/.test(layer)) { say('Year', p.year); say('Status', p.status); say('Run by', p.operator); const s = item.area[0]; const o = INDIAN.ports.filter((x) => x.name !== name && inState(x, s)).map((x) => x.name); if (s) say(`Other ports of ${s}`, some(o, 8)) }
+    if (/^whs/.test(layer)) say('Kind', p.category ? `${low(p.category)} site` : '')
+    if (/^(dance|theatre|paintings|martial)/.test(layer)) { say('Comes from', p.origin && !inState({ st: p.origin }, item.area[0]) ? p.origin : ''); say('Form', p.form); say('UNESCO', p.unesco); if (p.gi) m.push('It has a Geographical Indication (GI) tag.'); const s = item.area[0]; if (item.area.length === 1) for (const [k, all] of ART) { const o = all.filter((x) => x.name !== name && inState(x, s)).map((x) => x.name.replace(/ \(.*/, '')); say(`Other art of ${s}, ${k}`, some(o, 8)) } }
+    if (/ores|coalfields|minerals|oil-gas|crit-min/.test(layer)) say('Status', p.status)
+    if (/waterfalls/.test(layer)) say('Height', p.height_m ? `about ${p.height_m} m` : '')
+    if (/mangroves|volcanoes/.test(layer)) { say('Kind', p.kind && low(p.kind)); say('River', p.river); say('State of activity', p.activity && low(p.activity)); say('Height', p.ele_m ? `${num(p.ele_m)} m` : '') }
+    if (layer === 'h-ashoka' && !/aramaic|greek/i.test(p.desc)) say('Kind of edict', String(p.edict || '').replace(/ \(\d+\)/, ''))
+    if (layer === 'h-factories') say('Company', p.site)
+    if (layer === 'waterways') { say('States', p.states); say('Status', p.status) }
+    if (layer === 'pa-new') { say('Kind', p.category); say('Declared in', p.year) }
+    // the others of the same kind in the same State
+    if (item.area.length === 1 && !/^(states|h-|dance|theatre|paintings|martial|ports|crops|soils|lines|ref|rivers|plateaus|plains|deserts|coasts|lowlands)/.test(layer)) { const o = perState.get(`${layer}|${item.area[0]}`).filter((x) => x !== name).map((x) => short(x).replace(/ \(.*/, '')); if (o.length) say(`Also in ${item.area[0]}`, some([...new Set(o)], 10)) }
+    return m
+  }
+  if (layer === 'countries') {
+    const near = String(p.neighbours || '').split(', ').filter((n) => n && !NOT_COUNTRIES.has(n)).map(shortWorld); if (near.length > 6) say('Its neighbours', list(near))
+    if (!near.length && !NOT_COUNTRIES.has(name)) m.push('It has no land border with another country.')
+    const w = String(p.waters || '').split(', ').filter(Boolean).map((x) => labelOf('w-oceans', x)); if (w.length > 4) say('Waters around it', list(w)); if (!w.length && near.length) m.push('It has no coast on the open sea: it is landlocked.')
+    const st = marine.filter((x) => x.kind === 'strait' && String(x.coast_countries || '').split(', ').includes(name)).map((x) => x.name); say('Straits on its coast', some(st, 10))
+    const gr = groupings.filter((g) => g.members?.includes(p.code)).map((g) => g.name); say('Member of', some(gr, 30))
+    return m
+  }
+  const sea = marine.find((x) => x.name === name && /^(w-(seas|gulfs|bays|straits|channels|oceans|other-water))$/.test(layer))
+  if (sea) {
+    const c = String(sea.coast_countries || '').split(', ').filter(Boolean).map(shortWorld); if (c.length > 4) say('Countries on it', some(c, 30)); else if (c.length) say(c.length > 1 ? 'Countries on it' : 'Country on it', list(c))
+    const a = String(sea.adjoining || '').split(', ').filter(Boolean); say('Next to it', some(a, 14))
+    const joins = marine.filter((x) => x.name !== name && x.connects && low(x.connects).includes(low(name))).map((x) => x.name); say('Straits and channels that lead to it', some(joins, 12))
+    if (/straits|channels/.test(layer) && !/straits/.test(layer)) say('Joins', sea.connects)
+  }
+  if (layer === 'w-lakes' || layer === 'w-rivers') { const rest = (layer === 'w-lakes' ? json('world/rivers.geojson') : json('world/lakes.geojson')).features.map((f) => f.properties).filter((x) => new RegExp(`(^|[^a-z])${low(name).replace(/[^a-z ]/g, '.')}($|[^a-z])`).test(low(x.desc))).map((x) => x.name); say(layer === 'w-lakes' ? 'Rivers linked with it' : 'Lakes linked with it', some(rest, 6)) }
+  if (/^w-/.test(layer)) { say('Kind', /rare|current|wind|cell|mineral|pipeline|corridor/.test(layer) && p.type ? low(p.type).replace(' · ', ', ') : ''); say('Status', p.status); say('Season', p.season); if (p.mineral) say('Mineral', p.mineral) }
+  const land = p.country && propsOf.has(p.country) ? p.country : item.isPoint && !/wind|belt|cell|monsoon|flyway/.test(layer) ? holder(countries, item.dot) : null
+  if (land && !NOT_COUNTRIES.has(land)) { say('Country', `${shortWorld(land)}${capitals.get(land) ? `, capital ${clean(capitals.get(land))}` : ''}`) }
+  return m
+}
+/** More facts as plain sentences or "Label: value." lines, without what the key facts already say. */
+function addMore(region, layer, items) {
+  for (const i of items) for (const a of i.area) { const k = `${layer.id}|${a}`; perState.set(k, [...(perState.get(k) || []), i.name]) }
+  for (const i of items) {
+    const setId = JOIN[region].find((x) => x[2].includes(layer.id))?.[0] || layer.id
+    const extra = MORE.get(`${setId}|${i.name}`) || []; if (extra.length) usedMore.add(`${setId}|${i.name}`)
+    const said = [] // a sentence that says again what is already there is left out
+    const big = (x) => low(x).replace(/[^\p{L}\p{N} ]/gu, ' ').split(' ').filter((w) => w.length > 3 && !/^(with|from|that|this|into|near|lies|it)$/.test(w)).map((w) => w.replace(/(ies|es|s)$/, '').slice(0, 7))
+    const again = (x) => { const w = big(x), have = new Set(said.flatMap(big)); return w.length > 0 && w.filter((v) => have.has(v)).length >= w.length * 0.7 }
+    const key = i.facts.slice(0, 3), all = [...i.facts.slice(3), ...extra, ...moreOf(region, layer.id, i.p, i.name, i)].map((x) => x.trim()).map((x) => (/[.!?”]$/.test(x) ? x : `${x}.`))
+    said.push(...key)
+    i.more = [...new Set(all)].filter((x) => { if (/^[^:.]{3,60}: /.test(x)) return true; if (again(x)) return false; said.push(x); return true }).filter((x) => !key.includes(x) && !(/^[^:]{3,60}: /.test(x) && key.some((k) => low(k).includes(low(x.split(': ').slice(1).join(': ').replace(/\.$/, '')))))).map((x) => x[0].toUpperCase() + x.slice(1))
+  }
 }
 
 // ------------------------------------------------------------ lessons
@@ -348,7 +483,8 @@ function lessonOf(items, region, id, by) {
     let clue = ok[0] || ''
     if (ok[1] && clue.length + ok[1].length < 200) clue += ` ${ok[1]}`
     const facts = [...new Set(it.facts)].reduce((a, s) => (a.length < 3 && a.join('').length + s.length < 420 ? [...a, s] : a), [])
-    return { layer: it.layer, name: it.name, ...(it.label !== it.name && { label: it.label }), ...(it.where && { where: it.where }), facts, ...(clue && { clue }), ...(near(it).length && { near: near(it) }), dot: it.dot, ...(!keep.includes(i) && { skip: 1 }), ...(tight[i] && { tight: 1 }) }
+    const more = [...it.facts.slice(0, 3).filter((x) => !facts.includes(x)), ...(it.more || [])]
+    return { layer: it.layer, name: it.name, ...(it.label !== it.name && { label: it.label }), ...(it.where && { where: it.where }), facts, ...(more.length && { more }), ...(clue && { clue }), ...(near(it).length && { near: near(it) }), dot: it.dot, ...(!keep.includes(i) && { skip: 1 }), ...(tight[i] && { tight: 1 }) }
   })
   for (const c of places.filter((p) => p.clue)) { clues++; if (places.some((o) => o !== c && o.clue === c.clue)) problems.push(`${id}: two places share a clue: ${c.name}`) }
   count += places.length
@@ -486,7 +622,12 @@ const at = await loadPlaces(LESSONS)
 index.first = Object.fromEntries(LESSONS.map((l) => [l.path, l.places.map((p) => flat(at.get(p.key).dot))]))
 for (const m of MODULES) pictures[m.region][m.id] = await picture(m.region, m.lessons.flatMap((l) => l.places.map((p) => ({ ...p, dot: at.get(p.key).dot }))))
 for (const region of ['india', 'world']) { const { box, land } = MAPS[region]; fs.writeFileSync(new URL(`pictures-${region}.json`, OUT), JSON.stringify({ box, land, sets: pictures[region] })) }
+// the hand-written first lessons show what the map knows as well
+const known = new Map()
+for (const x of sets) for (const l of json(`map-learn/${x.id}.json`).lessons) for (const q of l.places) known.set(`${x.id.split('.')[0]}|${q.layer}|${q.name}`, [...q.facts, ...(q.more || [])])
+fs.writeFileSync(new URL('first-more.json', OUT), JSON.stringify(Object.fromEntries(MODULES.flatMap((m) => m.lessons.flatMap((l) => l.places.map((q) => [q.key, known.get(`${m.region}|${q.layer}|${q.name}`)]))).filter(([, v]) => v))))
 fs.writeFileSync(new URL('index.json', OUT), JSON.stringify(index))
+for (const k of MORE.keys()) if (!usedMore.has(k)) problems.push(`map_learn_more.mjs: no place called ${k}`)
 console.log(`${sets.length} sets, ${sets.reduce((n, s) => n + s.lessons, 0)} lessons, ${count} places, ${clues} with a clue`)
 for (const k of FACTS.keys()) if (!used.has(k) && !/^(deserts|plains)\|Rann/.test(k)) problems.push(`facts for a place that is not on the map: ${k}`)
 if (problems.length) { console.log(problems.join('\n')); process.exit(1) }

@@ -36,6 +36,7 @@ function useLoaded(fn, key) {
 }
 export const useIndex = () => useLoaded(load, 'index')
 export const usePictures = (region) => useLoaded(load, `pictures-${region}`)
+export const useMore = (on) => useLoaded(load, on ? 'first-more' : '')
 export const useSet = (id) => useLoaded(loadSet, id)
 /** "india.passes.3" and "india.passes-test" belong to "india.passes". */
 export const setIdOf = (path) => /^(india|world)\.[\w-]+?(?=\.\d+$|-test$|$)/.exec(path)?.[0] || ''
