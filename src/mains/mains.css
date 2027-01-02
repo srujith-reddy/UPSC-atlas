@@ -88,6 +88,22 @@
 .mq__chip { padding: 1px 8px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line-2); color: var(--text-2); }
 .mq__chip--micro { background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 35%, var(--line-2)); color: var(--text); }
 
+/* value addition */
+.va__btn { justify-self: start; padding: 5px 12px; border-radius: 8px; border: 1px solid var(--line-2); background: var(--surface); color: var(--accent-2); font: 500 13px var(--sans); cursor: pointer; }
+.mains[lang="hi"] .va__btn { font-family: var(--hindi); }
+.va__btn:hover { background: var(--surface-2); }
+.va { display: grid; gap: 14px; margin-top: 4px; padding: 14px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line-2); }
+.va p { margin: 0; }
+.va__key { color: var(--text-2); font-size: 12.5px; }
+.va__kind h4 { margin: 0 0 6px; color: var(--accent-2); font: 600 13px var(--sans); }
+.va__kind ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.va__kind li { font: 400 14px/1.55 var(--sans); overflow-wrap: anywhere; }
+.va__kind li > p { max-width: 78ch; }
+.va__top { display: inline-block; margin-left: 8px; padding: 0 7px; border-radius: 999px; background: var(--accent-solid); color: var(--on-accent); font-size: 11px; font-weight: 600; line-height: 18px; white-space: nowrap; }
+.va__key .va__top { margin-left: 0; }
+.va__src { color: var(--text-3); font-size: 12px; }
+.va__src a { color: var(--text-2); text-decoration: underline; text-underline-offset: 2px; }
+
 @media (max-width: 640px) {
   .mains__bar { top: 52px; }
   .mains__bar .lb__tabs, .mains__papers { max-width: 100%; overflow-x: auto; }
